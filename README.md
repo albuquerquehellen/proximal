@@ -30,6 +30,7 @@ step, then goes deeper: trends, breakdowns by department, area, team, level or d
 and a table or CSV behind every chart.
 
 ![Pulse page](docs/pulse.png)
+
 ![Access page](docs/access.png)
 
 ## Privacy, built in
