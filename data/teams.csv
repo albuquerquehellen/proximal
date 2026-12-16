@@ -1,0 +1,28 @@
+department,area,team,manager_id
+Learning Experience,Curriculum,Course Design,E00004
+Learning Experience,Curriculum,Assessment Design,E00014
+Learning Experience,Learning Science,Learner Research,E00028
+Learning Experience,Learning Science,Efficacy Studies,E00033
+Technology,Platform,Core Platform,E00045
+Technology,Platform,Cloud Operations,E00055
+Technology,Applications,Web App,E00071
+Technology,Applications,Mobile App,E00086
+Technology,Applications,Classroom Tools,E00108
+Technology,Data,Data Engineering,E00118
+Technology,Data,Learning Insights,E00135
+Learner Success,Coaching,Onboarding Coaches,E00161
+Learner Success,Coaching,Study Coaches,E00181
+Learner Success,Help Desk,Tier A,E00205
+Learner Success,Help Desk,Tier B,E00250
+Partnerships,Institutions,Universities,E00282
+Partnerships,Institutions,Corporate Programs,E00290
+Partnerships,Community,Alumni Network,E00295
+Partnerships,Community,Ambassadors,E00300
+Outreach,Brand and Content,Editorial,E00322
+Outreach,Brand and Content,Campaigns,E00332
+People and Culture,Talent,Recruiting,E00343
+People and Culture,Workplace,Culture and Events,E00350
+People and Culture,Workplace,Workplace Operations,E00359
+Finance and Legal,Finance,Accounting,E00368
+Finance and Legal,Finance,Planning,E00376
+Finance and Legal,Legal,Contracts,E00384

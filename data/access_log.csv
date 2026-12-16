@@ -1,0 +1,15 @@
+date,actor,action,group_id,employee_id,change,reason
+2025-11-20,SYSTEM,Added to group,G-PA,E00364,,Set up at launch
+2025-12-04,E00364,Added to group,G-HR-T,E00344,,HR partner for Technology
+2025-12-08,E00364,Added to group,G-HR-LS,E00345,,HR partner for Learner Success
+2025-12-22,E00364,Added to group,G-PA,E00360,,Joined the People Analytics team
+2026-01-07,E00364,Added to group,G-HR-LE,E00346,,HR partner for Learning Experience
+2026-01-12,E00364,Added to group,G-FIN,E00380,,Cover during planning season
+2026-01-14,E00364,Added to group,G-PA,E00363,,Joined the People Analytics team
+2026-02-01,E00364,Added to group,G-FIN,E00379,,Headcount planning for 2026 budget
+2026-02-17,E00364,Added to group,G-FIN,E00378,,Headcount planning for 2026 budget
+2026-03-02,E00360,Changed group,G-FIN,,"Modules: Org Design, Turnover → Org Design",Finance only needs headcount; exits stay with HR
+2026-04-14,E00364,Changed group,G-LEAD,,"Modules: Org Design, Turnover → Org Design, Turnover, Pulse",Leaders get their team's Pulse results from the April survey
+2026-05-04,E00364,Granted exception,,E00160,Turnover for Learner Success until 30 Sep 2026,Retention review across Learner Success
+2026-06-30,E00364,Removed from group,G-FIN,E00380,,Planning season over
+2026-10-20,E00360,Granted exception,,E00361,Pulse for the whole company until 31 Jan 2027,Engagement action plan after the October survey

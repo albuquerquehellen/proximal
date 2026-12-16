@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local Claude settings
+.claude/settings.local.json
+
+# Internal working notes (kept locally, not published)
+docs/HANDOFF.md

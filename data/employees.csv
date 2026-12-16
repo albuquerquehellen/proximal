@@ -1,0 +1,387 @@
+employee_id,full_name,email,department,area,team,level,job_title,manager_id,hire_date,status,termination_date,termination_type,termination_reason,gender,age_band,country,last_rating
+E00001,Imogen Dekker,imogen.dekker@proximal-demo.example,Executive,Executive,Executive Office,C-Level,Chief Executive Officer,,2018-02-01,Active,,,,Man,35-44,United Kingdom,Solid
+E00002,Lena Lindqvist,lena.lindqvist@proximal-demo.example,Learning Experience,Department Leadership,Learning Experience Leadership,VP,VP of Learning Experience,E00001,2022-04-25,Active,,,,Woman,45-54,United Kingdom,High
+E00003,Beatrix Abbott,beatrix.abbott@proximal-demo.example,Learning Experience,Curriculum,Curriculum Leadership,Director,Director of Curriculum,E00002,2021-10-15,Active,,,,Man,35-44,United States,Solid
+E00004,Yusuf Thornton,yusuf.thornton@proximal-demo.example,Learning Experience,Curriculum,Course Design,Manager,Course Design Manager,E00003,2022-10-25,Active,,,,Woman,45-54,Netherlands,High
+E00005,Chloe Kessler,chloe.kessler@proximal-demo.example,Learning Experience,Curriculum,Course Design,Mid-level,Mid-level Learning Designer,E00004,2022-05-16,Active,,,,Woman,35-44,Spain,Solid
+E00006,Priya Zielinski,priya.zielinski@proximal-demo.example,Learning Experience,Curriculum,Course Design,Lead,Lead Learning Designer,E00004,2024-07-04,Active,,,,Non-binary,35-44,United Kingdom,Developing
+E00007,Liam Keane,liam.keane@proximal-demo.example,Learning Experience,Curriculum,Course Design,Junior,Junior Learning Designer,E00004,2021-02-21,Active,,,,Woman,35-44,Netherlands,Solid
+E00008,Emeka Vandermeer,emeka.vandermeer@proximal-demo.example,Learning Experience,Curriculum,Course Design,Senior,Senior Learning Designer,E00004,2024-12-15,Active,,,,Woman,35-44,United Kingdom,Solid
+E00009,Esme Hoffmann,esme.hoffmann@proximal-demo.example,Learning Experience,Curriculum,Course Design,Lead,Lead Learning Designer,E00004,2024-04-22,Active,,,,Woman,25-34,United Kingdom,Solid
+E00010,Kofi Ingram,kofi.ingram@proximal-demo.example,Learning Experience,Curriculum,Course Design,Mid-level,Mid-level Learning Designer,E00004,2026-04-28,Terminated,2026-08-23,Voluntary,Moved to another city,Man,35-44,Germany,Too new
+E00011,Magnus Grayson,magnus.grayson@proximal-demo.example,Learning Experience,Curriculum,Course Design,Expert,Expert Learning Designer,E00004,2022-06-30,Terminated,2022-09-10,Voluntary,Career progression,Woman,25-34,Germany,Too new
+E00012,Wren Tennant,wren.tennant@proximal-demo.example,Learning Experience,Curriculum,Course Design,Mid-level,Mid-level Learning Designer,E00004,2021-08-23,Terminated,2024-01-06,Voluntary,Joined another company,Woman,25-34,Germany,Developing
+E00013,Bianca Reyes,bianca.reyes@proximal-demo.example,Learning Experience,Curriculum,Course Design,Lead,Lead Learning Designer,E00004,2020-09-19,Terminated,2023-09-14,Voluntary,Career progression,Woman,35-44,United Kingdom,Solid
+E00014,Dmitri Callahan,dmitri.callahan@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Manager,Assessment Design Manager,E00003,2022-08-20,Active,,,,Woman,25-34,Netherlands,Solid
+E00015,Freya Kowalski,freya.kowalski@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Mid-level,Mid-level Learning Designer,E00014,2021-10-18,Active,,,,Man,35-44,United States,Solid
+E00016,Maeve Ingram,maeve.ingram@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Junior,Junior Learning Designer,E00014,2024-10-08,Active,,,,Woman,18-24,Poland,Solid
+E00017,Cian Delgado,cian.delgado@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Senior,Senior Learning Designer,E00014,2024-12-31,Active,,,,Man,25-34,United States,Solid
+E00018,Anders Ellison,anders.ellison@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Junior,Junior Learning Designer,E00014,2021-06-23,Active,,,,Woman,35-44,United Kingdom,Solid
+E00019,Emeka Stroud,emeka.stroud@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Junior,Junior Learning Designer,E00014,2018-06-19,Active,,,,Woman,25-34,United Kingdom,Solid
+E00020,Tomasz Marsh,tomasz.marsh@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Lead,Lead Learning Designer,E00014,2023-08-31,Active,,,,Man,25-34,Germany,Solid
+E00021,Greta Hoffmann,greta.hoffmann@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Mid-level,Mid-level Learning Designer,E00014,2022-01-28,Active,,,,Woman,25-34,United Kingdom,Solid
+E00022,Nils Keane,nils.keane@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Mid-level,Mid-level Learning Designer,E00014,2022-08-05,Active,,,,Woman,25-34,Netherlands,Developing
+E00023,Orla Hoffmann,orla.hoffmann@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Junior,Junior Learning Designer,E00014,2024-12-15,Terminated,2025-05-02,Voluntary,Career progression,Woman,35-44,Poland,Too new
+E00024,Dmitri Thornton,dmitri.thornton@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Senior,Senior Learning Designer,E00014,2018-01-01,Terminated,2023-12-23,Involuntary,Restructuring,Woman,25-34,Canada,Developing
+E00025,Magnus Hoffmann,magnus.hoffmann@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Junior,Junior Learning Designer,E00014,2021-03-31,Terminated,2023-01-26,Voluntary,Joined another company,Man,35-44,United States,High
+E00026,Chloe Kowalski,chloe.kowalski@proximal-demo.example,Learning Experience,Curriculum,Assessment Design,Senior,Senior Learning Designer,E00014,2018-01-01,Terminated,2022-03-03,Voluntary,Relationship with manager,Woman,25-34,Poland,High
+E00027,Dominik Fairweather,dominik.fairweather@proximal-demo.example,Learning Experience,Learning Science,Learning Science Leadership,Director,Director of Learning Science,E00002,2019-07-24,Active,,,,Woman,45-54,United States,Solid
+E00028,Greta Jansen,greta.jansen@proximal-demo.example,Learning Experience,Learning Science,Learner Research,Manager,Learner Research Manager,E00027,2025-04-25,Active,,,,Woman,25-34,United States,Solid
+E00029,Magnus Ibsen,magnus.ibsen@proximal-demo.example,Learning Experience,Learning Science,Learner Research,Junior,Junior Researcher,E00028,2021-05-26,Active,,,,Man,35-44,Canada,High
+E00030,Bianca Novak,bianca.novak@proximal-demo.example,Learning Experience,Learning Science,Learner Research,Senior,Senior Researcher,E00028,2018-10-11,Active,,,,Man,18-24,United Kingdom,High
+E00031,Quentin Tennant,quentin.tennant@proximal-demo.example,Learning Experience,Learning Science,Learner Research,Senior,Senior Researcher,E00028,2021-11-06,Active,,,,Woman,35-44,Canada,Developing
+E00032,Stefan Keane,stefan.keane@proximal-demo.example,Learning Experience,Learning Science,Learner Research,Lead,Lead Researcher,E00028,2025-02-17,Active,,,,Woman,35-44,Germany,Developing
+E00033,Nadia Bauer,nadia.bauer@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Manager,Efficacy Studies Manager,E00027,2023-10-18,Active,,,,Woman,45-54,United Kingdom,Solid
+E00034,Lars Holt,lars.holt@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Junior,Junior Researcher,E00033,2022-10-10,Active,,,,Woman,25-34,Netherlands,Developing
+E00035,Tomasz Novak,tomasz.novak@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Lead,Lead Researcher,E00033,2026-04-18,Active,,,,Woman,18-24,Spain,Solid
+E00036,Magnus Whitlock,magnus.whitlock@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Senior,Senior Researcher,E00033,2026-05-02,Active,,,,Man,35-44,Germany,Solid
+E00037,Wren Unger,wren.unger@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Lead,Lead Researcher,E00033,2025-05-08,Active,,,,Man,35-44,Netherlands,Solid
+E00038,Hector Osei,hector.osei@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Mid-level,Mid-level Researcher,E00033,2025-08-24,Active,,,,Man,35-44,Canada,Developing
+E00039,Yusuf Underhill,yusuf.underhill@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Mid-level,Mid-level Researcher,E00033,2021-02-05,Active,,,,Woman,18-24,United States,Developing
+E00040,Niamh Ingram,niamh.ingram@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Lead,Lead Researcher,E00033,2020-05-13,Active,,,,Woman,25-34,Netherlands,Solid
+E00041,Kofi Abbott,kofi.abbott@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Lead,Lead Researcher,E00033,2019-07-01,Terminated,2022-01-23,Voluntary,Further studies,Woman,35-44,Germany,Solid
+E00042,Aaron Quill,aaron.quill@proximal-demo.example,Learning Experience,Learning Science,Efficacy Studies,Mid-level,Mid-level Researcher,E00033,2024-12-13,Terminated,2026-06-03,Voluntary,Pay and benefits,Woman,25-34,Netherlands,Solid
+E00043,Zane Nakamura,zane.nakamura@proximal-demo.example,Technology,Department Leadership,Technology Leadership,VP,VP of Technology,E00001,2019-02-20,Active,,,,Man,35-44,United Kingdom,Solid
+E00044,Ravi Radcliffe,ravi.radcliffe@proximal-demo.example,Technology,Platform,Platform Leadership,Director,Director of Platform,E00043,2022-10-27,Active,,,,Man,35-44,United States,Solid
+E00045,Hana Schneider,hana.schneider@proximal-demo.example,Technology,Platform,Core Platform,Manager,Core Platform Manager,E00044,2022-03-08,Active,,,,Woman,25-34,Poland,Solid
+E00046,Tomasz Marsh,tomasz.marsh2@proximal-demo.example,Technology,Platform,Core Platform,Lead,Lead Software Engineer,E00045,2020-01-24,Active,,,,Man,35-44,Netherlands,Solid
+E00047,Edith Delgado,edith.delgado@proximal-demo.example,Technology,Platform,Core Platform,Senior,Senior Software Engineer,E00045,2024-07-15,Active,,,,Woman,35-44,Canada,Solid
+E00048,Saoirse Whitlock,saoirse.whitlock@proximal-demo.example,Technology,Platform,Core Platform,Senior,Senior Software Engineer,E00045,2020-08-05,Active,,,,Man,25-34,Canada,High
+E00049,Alina Pemberton,alina.pemberton@proximal-demo.example,Technology,Platform,Core Platform,Lead,Lead Software Engineer,E00045,2020-03-09,Active,,,,Man,25-34,Ireland,Solid
+E00050,Viktor Unger,viktor.unger@proximal-demo.example,Technology,Platform,Core Platform,Senior,Senior Software Engineer,E00045,2025-10-08,Active,,,,Man,25-34,United States,High
+E00051,Dmitri Fairweather,dmitri.fairweather@proximal-demo.example,Technology,Platform,Core Platform,Senior,Senior Software Engineer,E00045,2025-09-24,Active,,,,Non-binary,35-44,United Kingdom,Solid
+E00052,Leila Ellison,leila.ellison@proximal-demo.example,Technology,Platform,Core Platform,Mid-level,Mid-level Software Engineer,E00045,2023-03-12,Active,,,,Man,35-44,United Kingdom,Solid
+E00053,Priya Ahmed,priya.ahmed@proximal-demo.example,Technology,Platform,Core Platform,Lead,Lead Software Engineer,E00045,2018-01-01,Terminated,2023-10-27,Voluntary,Joined another company,Man,35-44,Poland,Solid
+E00054,Saoirse Okafor,saoirse.okafor@proximal-demo.example,Technology,Platform,Core Platform,Lead,Lead Software Engineer,E00045,2023-11-22,Terminated,2026-10-03,Voluntary,Workload and balance,Woman,35-44,Germany,High
+E00055,Alina Quill,alina.quill@proximal-demo.example,Technology,Platform,Cloud Operations,Manager,Cloud Operations Manager,E00044,2020-11-07,Active,,,,Man,25-34,United States,Solid
+E00056,Kasia Lowell,kasia.lowell@proximal-demo.example,Technology,Platform,Cloud Operations,Senior,Senior Software Engineer,E00055,2019-08-08,Active,,,,Woman,25-34,United States,Solid
+E00057,Rosa Haverty,rosa.haverty@proximal-demo.example,Technology,Platform,Cloud Operations,Mid-level,Mid-level Software Engineer,E00055,2025-05-23,Active,,,,Man,18-24,United Kingdom,Solid
+E00058,Chloe Dekker,chloe.dekker@proximal-demo.example,Technology,Platform,Cloud Operations,Expert,Expert Software Engineer,E00055,2021-02-05,Active,,,,Man,25-34,United Kingdom,Solid
+E00059,Rhys Lowell,rhys.lowell@proximal-demo.example,Technology,Platform,Cloud Operations,Junior,Junior Software Engineer,E00055,2024-10-15,Active,,,,Man,25-34,Canada,Developing
+E00060,Cian Novak,cian.novak@proximal-demo.example,Technology,Platform,Cloud Operations,Senior,Senior Software Engineer,E00055,2020-03-24,Active,,,,Man,35-44,Ireland,Solid
+E00061,Emeka Gallagher,emeka.gallagher@proximal-demo.example,Technology,Platform,Cloud Operations,Mid-level,Mid-level Software Engineer,E00055,2026-04-12,Active,,,,Woman,25-34,Canada,Solid
+E00062,Hector Grayson,hector.grayson@proximal-demo.example,Technology,Platform,Cloud Operations,Junior,Junior Software Engineer,E00055,2026-01-22,Active,,,,Man,35-44,United Kingdom,High
+E00063,Joel Kessler,joel.kessler@proximal-demo.example,Technology,Platform,Cloud Operations,Mid-level,Mid-level Software Engineer,E00055,2023-08-10,Active,,,,Man,18-24,Poland,High
+E00064,Cora Lowell,cora.lowell@proximal-demo.example,Technology,Platform,Cloud Operations,Mid-level,Mid-level Software Engineer,E00055,2025-10-03,Active,,,,Man,25-34,Netherlands,Developing
+E00065,Tomasz Lowell,tomasz.lowell@proximal-demo.example,Technology,Platform,Cloud Operations,Lead,Lead Software Engineer,E00055,2020-08-18,Active,,,,Man,25-34,United States,Solid
+E00066,Vera Tennant,vera.tennant@proximal-demo.example,Technology,Platform,Cloud Operations,Mid-level,Mid-level Software Engineer,E00055,2022-07-01,Active,,,,Non-binary,18-24,United States,Solid
+E00067,Gareth Moreau,gareth.moreau@proximal-demo.example,Technology,Platform,Cloud Operations,Senior,Senior Software Engineer,E00055,2021-07-04,Terminated,2023-09-01,Voluntary,Moved to another city,Woman,25-34,United States,High
+E00068,Willa Jorgensen,willa.jorgensen@proximal-demo.example,Technology,Platform,Cloud Operations,Mid-level,Mid-level Software Engineer,E00055,2018-01-01,Terminated,2024-08-05,Voluntary,Pay and benefits,Man,25-34,Germany,Solid
+E00069,Janine Langford,janine.langford@proximal-demo.example,Technology,Platform,Cloud Operations,Senior,Senior Software Engineer,E00055,2019-07-07,Terminated,2022-04-21,Voluntary,Relationship with manager,Man,35-44,Germany,Solid
+E00070,Amara Quill,amara.quill@proximal-demo.example,Technology,Applications,Applications Leadership,Director,Director of Applications,E00043,2020-02-10,Active,,,,Non-binary,45-54,Canada,Solid
+E00071,Priya Langford,priya.langford@proximal-demo.example,Technology,Applications,Web App,Manager,Web App Manager,E00070,2019-02-20,Active,,,,Man,45-54,United States,High
+E00072,Orla Okafor,orla.okafor@proximal-demo.example,Technology,Applications,Web App,Expert,Expert Software Engineer,E00071,2022-02-03,Active,,,,Woman,35-44,Canada,Solid
+E00073,Jakub Frost,jakub.frost@proximal-demo.example,Technology,Applications,Web App,Senior,Senior Software Engineer,E00071,2021-05-08,Active,,,,Man,25-34,Netherlands,Developing
+E00074,Stefan Osei,stefan.osei@proximal-demo.example,Technology,Applications,Web App,Mid-level,Mid-level Software Engineer,E00071,2022-10-29,Active,,,,Man,35-44,United Kingdom,Solid
+E00075,Freya Unger,freya.unger@proximal-demo.example,Technology,Applications,Web App,Senior,Senior Software Engineer,E00071,2024-05-15,Active,,,,Woman,25-34,United States,High
+E00076,Sven Langford,sven.langford@proximal-demo.example,Technology,Applications,Web App,Senior,Senior Software Engineer,E00071,2022-01-17,Active,,,,Man,35-44,Canada,High
+E00077,Sasha Abbott,sasha.abbott@proximal-demo.example,Technology,Applications,Web App,Lead,Lead Software Engineer,E00071,2025-11-17,Active,,,,Man,35-44,United States,Solid
+E00078,Cian Langford,cian.langford@proximal-demo.example,Technology,Applications,Web App,Lead,Lead Software Engineer,E00071,2019-03-26,Active,,,,Man,18-24,United States,Solid
+E00079,Freya Fischer,freya.fischer@proximal-demo.example,Technology,Applications,Web App,Mid-level,Mid-level Software Engineer,E00071,2023-08-13,Active,,,,Man,35-44,Canada,Developing
+E00080,Sasha Callahan,sasha.callahan@proximal-demo.example,Technology,Applications,Web App,Mid-level,Mid-level Software Engineer,E00071,2024-10-21,Active,,,,Man,25-34,Canada,Developing
+E00081,Hannah Unger,hannah.unger@proximal-demo.example,Technology,Applications,Web App,Senior,Senior Software Engineer,E00071,2022-10-22,Terminated,2024-02-16,Voluntary,Pay and benefits,Man,25-34,Canada,Solid
+E00082,Orla Stroud,orla.stroud@proximal-demo.example,Technology,Applications,Web App,Lead,Lead Software Engineer,E00071,2024-06-11,Terminated,2024-08-20,Voluntary,Career progression,Man,45-54,United Kingdom,Too new
+E00083,Quentin Jorgensen,quentin.jorgensen@proximal-demo.example,Technology,Applications,Web App,Junior,Junior Software Engineer,E00071,2021-12-07,Terminated,2024-11-14,Voluntary,Moved to another city,Man,25-34,Poland,High
+E00084,Amara Evers,amara.evers@proximal-demo.example,Technology,Applications,Web App,Junior,Junior Software Engineer,E00071,2023-07-07,Terminated,2026-11-08,Voluntary,Pay and benefits,Woman,35-44,Spain,High
+E00085,Rosa Nolan,rosa.nolan@proximal-demo.example,Technology,Applications,Web App,Junior,Junior Software Engineer,E00071,2021-02-01,Terminated,2026-09-13,Voluntary,Workload and balance,Man,25-34,United Kingdom,Solid
+E00086,Elise Keane,elise.keane@proximal-demo.example,Technology,Applications,Mobile App,Manager,Mobile App Manager,E00070,2020-07-13,Active,,,,Man,35-44,Netherlands,Solid
+E00087,Sasha Okafor,sasha.okafor@proximal-demo.example,Technology,Applications,Mobile App,Mid-level,Mid-level Software Engineer,E00086,2018-06-02,Active,,,,Man,25-34,Germany,Solid
+E00088,Oren Fairweather,oren.fairweather@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2022-06-14,Active,,,,Man,25-34,United Kingdom,Solid
+E00089,Mara Thornton,mara.thornton@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2024-07-14,Active,,,,Man,35-44,United States,Solid
+E00090,Greta Kessler,greta.kessler@proximal-demo.example,Technology,Applications,Mobile App,Lead,Lead Software Engineer,E00086,2025-08-14,Active,,,,Woman,35-44,Poland,Solid
+E00091,Gwen Crane,gwen.crane@proximal-demo.example,Technology,Applications,Mobile App,Junior,Junior Software Engineer,E00086,2025-05-16,Active,,,,Man,35-44,Netherlands,Solid
+E00092,Lena Eriksen,lena.eriksen@proximal-demo.example,Technology,Applications,Mobile App,Mid-level,Mid-level Software Engineer,E00086,2021-09-07,Active,,,,Man,25-34,Germany,Solid
+E00093,Greta Ibsen,greta.ibsen@proximal-demo.example,Technology,Applications,Mobile App,Mid-level,Mid-level Software Engineer,E00086,2020-02-20,Active,,,,Woman,25-34,Germany,Solid
+E00094,Lars Gallagher,lars.gallagher@proximal-demo.example,Technology,Applications,Mobile App,Junior,Junior Software Engineer,E00086,2022-08-09,Active,,,,Man,18-24,United Kingdom,High
+E00095,Talia Pryce,talia.pryce@proximal-demo.example,Technology,Applications,Mobile App,Junior,Junior Software Engineer,E00086,2025-11-14,Active,,,,Man,35-44,United Kingdom,High
+E00096,Zoe Unger,zoe.unger@proximal-demo.example,Technology,Applications,Mobile App,Mid-level,Mid-level Software Engineer,E00086,2018-08-27,Active,,,,Woman,45-54,Germany,Solid
+E00097,Dara Pryce,dara.pryce@proximal-demo.example,Technology,Applications,Mobile App,Lead,Lead Software Engineer,E00086,2021-04-11,Terminated,2023-01-05,Voluntary,Moved to another city,Man,35-44,United Kingdom,Solid
+E00098,Kasia Mallory,kasia.mallory@proximal-demo.example,Technology,Applications,Mobile App,Lead,Lead Software Engineer,E00086,2020-04-01,Terminated,2022-04-08,Voluntary,Workload and balance,Man,25-34,United States,High
+E00099,Petra Quill,petra.quill@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2020-02-17,Terminated,2025-02-16,Voluntary,Pay and benefits,Man,35-44,United States,Solid
+E00100,Imogen Lowell,imogen.lowell@proximal-demo.example,Technology,Applications,Mobile App,Mid-level,Mid-level Software Engineer,E00086,2018-01-01,Terminated,2022-09-04,Voluntary,Joined another company,Man,35-44,Ireland,Solid
+E00101,Kofi Pruitt,kofi.pruitt@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2025-11-01,Terminated,2026-10-13,Involuntary,Performance,Man,25-34,United States,Solid
+E00102,Nadia Radcliffe,nadia.radcliffe@proximal-demo.example,Technology,Applications,Mobile App,Lead,Lead Software Engineer,E00086,2023-10-26,Terminated,2026-02-25,Voluntary,Workload and balance,Man,25-34,Netherlands,Solid
+E00103,Edith O'Rourke,edith.orourke@proximal-demo.example,Technology,Applications,Mobile App,Lead,Lead Software Engineer,E00086,2023-04-26,Terminated,2023-07-29,Voluntary,Career progression,Woman,35-44,United States,Too new
+E00104,Rosa Mallory,rosa.mallory@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2024-08-18,Terminated,2025-10-04,Involuntary,Performance,Man,18-24,Germany,Solid
+E00105,Kira Voss,kira.voss@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2018-01-01,Terminated,2022-08-16,Involuntary,Performance,Woman,25-34,Poland,Solid
+E00106,Finn Gallagher,finn.gallagher@proximal-demo.example,Technology,Applications,Mobile App,Lead,Lead Software Engineer,E00086,2020-02-29,Terminated,2022-04-19,Voluntary,Career progression,Man,25-34,Netherlands,Developing
+E00107,Aiden Keane,aiden.keane@proximal-demo.example,Technology,Applications,Mobile App,Senior,Senior Software Engineer,E00086,2023-07-02,Terminated,2024-04-29,Voluntary,Further studies,Man,35-44,United Kingdom,Solid
+E00108,Talia Radcliffe,talia.radcliffe@proximal-demo.example,Technology,Applications,Classroom Tools,Manager,Classroom Tools Manager,E00070,2023-01-07,Active,,,,Woman,45-54,Germany,Solid
+E00109,Joel Stroud,joel.stroud@proximal-demo.example,Technology,Applications,Classroom Tools,Junior,Junior Software Engineer,E00108,2019-08-18,Active,,,,Man,35-44,United States,High
+E00110,Beatrix Hoffmann,beatrix.hoffmann@proximal-demo.example,Technology,Applications,Classroom Tools,Senior,Senior Software Engineer,E00108,2023-08-23,Active,,,,Man,35-44,Netherlands,High
+E00111,Esme Sinclair,esme.sinclair@proximal-demo.example,Technology,Applications,Classroom Tools,Senior,Senior Software Engineer,E00108,2022-02-11,Active,,,,Woman,25-34,Germany,Developing
+E00112,Aaron Kessler,aaron.kessler@proximal-demo.example,Technology,Applications,Classroom Tools,Mid-level,Mid-level Software Engineer,E00108,2026-09-29,Active,,,,Man,25-34,Germany,Too new
+E00113,Rhys Holt,rhys.holt@proximal-demo.example,Technology,Applications,Classroom Tools,Senior,Senior Software Engineer,E00108,2025-10-10,Active,,,,Man,25-34,United Kingdom,Solid
+E00114,Dominik Haverty,dominik.haverty@proximal-demo.example,Technology,Applications,Classroom Tools,Mid-level,Mid-level Software Engineer,E00108,2020-08-06,Active,,,,Man,35-44,United Kingdom,Solid
+E00115,Jakub Evers,jakub.evers@proximal-demo.example,Technology,Applications,Classroom Tools,Senior,Senior Software Engineer,E00108,2025-08-13,Terminated,2025-10-12,Involuntary,Restructuring,Man,25-34,Canada,Too new
+E00116,Leila Nolan,leila.nolan@proximal-demo.example,Technology,Applications,Classroom Tools,Senior,Senior Software Engineer,E00108,2026-01-24,Terminated,2026-11-04,Voluntary,Relationship with manager,Woman,18-24,United Kingdom,High
+E00117,Yusuf Dunmore,yusuf.dunmore@proximal-demo.example,Technology,Data,Data Leadership,Director,Director of Data,E00043,2022-09-09,Active,,,,Man,35-44,Netherlands,Solid
+E00118,Beatrix Jorgensen,beatrix.jorgensen@proximal-demo.example,Technology,Data,Data Engineering,Manager,Data Engineering Manager,E00117,2025-03-30,Active,,,,Woman,35-44,Poland,High
+E00119,Owen Delgado,owen.delgado@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2021-03-15,Active,,,,Woman,25-34,United Kingdom,Solid
+E00120,Gwen Unger,gwen.unger@proximal-demo.example,Technology,Data,Data Engineering,Senior,Senior Data Engineer,E00118,2022-08-21,Active,,,,Man,25-34,United States,High
+E00121,Dara Kowalski,dara.kowalski@proximal-demo.example,Technology,Data,Data Engineering,Junior,Junior Data Engineer,E00118,2019-03-22,Active,,,,Non-binary,25-34,United States,Solid
+E00122,Hector Holt,hector.holt@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2025-02-28,Active,,,,Woman,25-34,United States,Developing
+E00123,Declan Ashford,declan.ashford@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2021-11-03,Active,,,,Woman,35-44,Netherlands,High
+E00124,Tessa Whitlock,tessa.whitlock@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2020-09-11,Active,,,,Woman,25-34,United States,Solid
+E00125,Chloe Holt,chloe.holt@proximal-demo.example,Technology,Data,Data Engineering,Senior,Senior Data Engineer,E00118,2022-07-23,Active,,,,Woman,45-54,United States,Solid
+E00126,Aaron O'Rourke,aaron.orourke@proximal-demo.example,Technology,Data,Data Engineering,Senior,Senior Data Engineer,E00118,2024-08-01,Active,,,,Man,35-44,Poland,Solid
+E00127,Gareth Holt,gareth.holt@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2024-07-04,Active,,,,Man,25-34,United States,Solid
+E00128,Saoirse Schneider,saoirse.schneider@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2021-06-23,Active,,,,Man,35-44,United States,Developing
+E00129,Edith Lowell,edith.lowell@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2019-03-31,Terminated,2022-03-20,Voluntary,Career progression,Man,25-34,Poland,Solid
+E00130,Una Iverson,una.iverson@proximal-demo.example,Technology,Data,Data Engineering,Senior,Senior Data Engineer,E00118,2024-01-24,Terminated,2024-11-15,Involuntary,Performance,Man,18-24,United States,Solid
+E00131,Emeka Lindqvist,emeka.lindqvist@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2021-05-25,Terminated,2022-08-25,Voluntary,Joined another company,Man,25-34,United States,High
+E00132,Yara Marsh,yara.marsh@proximal-demo.example,Technology,Data,Data Engineering,Senior,Senior Data Engineer,E00118,2021-08-23,Terminated,2026-08-19,Voluntary,Career progression,Man,35-44,Netherlands,High
+E00133,Una Ibsen,una.ibsen@proximal-demo.example,Technology,Data,Data Engineering,Lead,Lead Data Engineer,E00118,2024-08-29,Terminated,2026-02-13,Voluntary,Career progression,Man,25-34,Ireland,Solid
+E00134,Elise Schneider,elise.schneider@proximal-demo.example,Technology,Data,Data Engineering,Mid-level,Mid-level Data Engineer,E00118,2024-01-22,Terminated,2025-12-14,Involuntary,Restructuring,Woman,25-34,Canada,Solid
+E00135,Ravi Sinclair,ravi.sinclair@proximal-demo.example,Technology,Data,Learning Insights,Manager,Learning Insights Manager,E00117,2019-11-30,Active,,,,Man,25-34,Germany,Solid
+E00136,Cian Ahmed,cian.ahmed@proximal-demo.example,Technology,Data,Learning Insights,Junior,Junior Data Engineer,E00135,2024-02-13,Active,,,,Man,18-24,Germany,Solid
+E00137,Gareth Grayson,gareth.grayson@proximal-demo.example,Technology,Data,Learning Insights,Expert,Expert Data Engineer,E00135,2026-09-27,Active,,,,Man,35-44,United Kingdom,Too new
+E00138,Saoirse Rasmussen,saoirse.rasmussen@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2025-04-09,Active,,,,Woman,45-54,Germany,Solid
+E00139,Callum Tennant,callum.tennant@proximal-demo.example,Technology,Data,Learning Insights,Senior,Senior Data Engineer,E00135,2024-09-26,Active,,,,Man,18-24,Canada,Solid
+E00140,Maeve Ibsen,maeve.ibsen@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2024-11-15,Active,,,,Woman,25-34,Germany,Solid
+E00141,Sven Fairweather,sven.fairweather@proximal-demo.example,Technology,Data,Learning Insights,Senior,Senior Data Engineer,E00135,2025-08-18,Active,,,,Man,18-24,Netherlands,Solid
+E00142,Alina Langford,alina.langford@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2026-08-14,Active,,,,Man,35-44,United States,Too new
+E00143,Dara Nolan,dara.nolan@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2023-05-09,Active,,,,Man,35-44,United States,Solid
+E00144,Wren Joyce,wren.joyce@proximal-demo.example,Technology,Data,Learning Insights,Lead,Lead Data Engineer,E00135,2021-03-24,Active,,,,Man,35-44,United Kingdom,Solid
+E00145,Beatrix Frost,beatrix.frost@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2022-06-28,Active,,,,Woman,35-44,United States,Solid
+E00146,Finn Sinclair,finn.sinclair@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2018-02-20,Active,,,,Woman,55+,Germany,Developing
+E00147,Zane Ashford,zane.ashford@proximal-demo.example,Technology,Data,Learning Insights,Junior,Junior Data Engineer,E00135,2024-08-17,Active,,,,Man,18-24,United Kingdom,Developing
+E00148,Zane Voss,zane.voss@proximal-demo.example,Technology,Data,Learning Insights,Senior,Senior Data Engineer,E00135,2024-03-25,Terminated,2024-10-21,Voluntary,Pay and benefits,Woman,35-44,Germany,Solid
+E00149,Anders Bishop,anders.bishop@proximal-demo.example,Technology,Data,Learning Insights,Expert,Expert Data Engineer,E00135,2021-02-08,Terminated,2022-09-27,Involuntary,Performance,Man,25-34,United Kingdom,Developing
+E00150,Ravi Schneider,ravi.schneider@proximal-demo.example,Technology,Data,Learning Insights,Senior,Senior Data Engineer,E00135,2022-03-20,Terminated,2023-02-04,Involuntary,Restructuring,Woman,35-44,Germany,Developing
+E00151,Willa Eriksen,willa.eriksen@proximal-demo.example,Technology,Data,Learning Insights,Lead,Lead Data Engineer,E00135,2024-08-16,Terminated,2025-12-23,Voluntary,Career progression,Non-binary,35-44,United Kingdom,High
+E00152,Zoe Voss,zoe.voss@proximal-demo.example,Technology,Data,Learning Insights,Lead,Lead Data Engineer,E00135,2023-06-06,Terminated,2024-10-05,Voluntary,Workload and balance,Man,25-34,United Kingdom,High
+E00153,Nils Pryce,nils.pryce@proximal-demo.example,Technology,Data,Learning Insights,Senior,Senior Data Engineer,E00135,2020-09-24,Terminated,2023-07-24,Involuntary,Performance,Man,25-34,Germany,Developing
+E00154,Esme Novak,esme.novak@proximal-demo.example,Technology,Data,Learning Insights,Junior,Junior Data Engineer,E00135,2021-09-07,Terminated,2023-08-09,Involuntary,Performance,Woman,25-34,Canada,High
+E00155,Zane Holt,zane.holt@proximal-demo.example,Technology,Data,Learning Insights,Mid-level,Mid-level Data Engineer,E00135,2024-04-05,Terminated,2025-06-29,Involuntary,Conduct,Non-binary,35-44,Spain,Developing
+E00156,Una Eriksen,una.eriksen@proximal-demo.example,Technology,Data,Learning Insights,Senior,Senior Data Engineer,E00135,2023-08-04,Terminated,2023-12-14,Voluntary,Joined another company,Woman,25-34,United Kingdom,Too new
+E00157,Emeka Rasmussen,emeka.rasmussen@proximal-demo.example,Technology,Data,Learning Insights,Expert,Expert Data Engineer,E00135,2019-11-08,Terminated,2022-03-20,Involuntary,Performance,Man,25-34,Germany,Developing
+E00158,Vera Joyce,vera.joyce@proximal-demo.example,Technology,Data,Learning Insights,Junior,Junior Data Engineer,E00135,2024-03-08,Terminated,2025-09-13,Involuntary,Performance,Woman,25-34,Canada,Developing
+E00159,Jakub Rasmussen,jakub.rasmussen@proximal-demo.example,Learner Success,Department Leadership,Learner Success Leadership,VP,VP of Learner Success,E00001,2019-04-14,Active,,,,Man,25-34,United States,Solid
+E00160,Dominik Underhill,dominik.underhill@proximal-demo.example,Learner Success,Coaching,Coaching Leadership,Director,Director of Coaching,E00159,2018-11-27,Active,,,,Man,35-44,United States,High
+E00161,Joel Stroud,joel.stroud2@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Manager,Onboarding Coaches Manager,E00160,2020-12-14,Active,,,,Woman,45-54,United Kingdom,Solid
+E00162,Kira Lowell,kira.lowell@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2022-10-21,Active,,,,Man,18-24,United Kingdom,High
+E00163,Janine Evers,janine.evers@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2026-09-03,Active,,,,Man,25-34,Spain,Too new
+E00164,Isaac Underhill,isaac.underhill@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Senior,Senior Learner Coach,E00161,2022-12-15,Active,,,,Woman,35-44,United States,High
+E00165,Declan Pruitt,declan.pruitt@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Senior,Senior Learner Coach,E00161,2020-09-14,Active,,,,Woman,25-34,Poland,High
+E00166,Zoe Kowalski,zoe.kowalski@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2026-09-23,Active,,,,Woman,25-34,United Kingdom,Too new
+E00167,Maeve Thornton,maeve.thornton@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2023-09-15,Active,,,,Woman,18-24,Germany,High
+E00168,Freya Fischer,freya.fischer2@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Lead,Lead Learner Coach,E00161,2019-01-15,Active,,,,Man,25-34,United Kingdom,Solid
+E00169,Edith Moreau,edith.moreau@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Senior,Senior Learner Coach,E00161,2024-01-16,Active,,,,Man,25-34,Netherlands,High
+E00170,Declan Unger,declan.unger@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2022-12-19,Active,,,,Woman,25-34,Canada,Solid
+E00171,Magnus Radcliffe,magnus.radcliffe@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2018-01-01,Terminated,2022-05-29,Involuntary,Performance,Man,25-34,United Kingdom,Developing
+E00172,Willa Fairweather,willa.fairweather@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Expert,Expert Learner Coach,E00161,2023-01-01,Terminated,2024-06-06,Voluntary,Pay and benefits,Woman,25-34,United States,Solid
+E00173,Kasia Ingram,kasia.ingram@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Lead,Lead Learner Coach,E00161,2024-12-17,Terminated,2025-08-29,Voluntary,Career progression,Man,25-34,Germany,Solid
+E00174,Milo Keane,milo.keane@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Senior,Senior Learner Coach,E00161,2022-01-26,Terminated,2022-10-11,Voluntary,Relationship with manager,Man,25-34,United Kingdom,Solid
+E00175,Yara Stroud,yara.stroud@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Junior,Junior Learner Coach,E00161,2021-10-11,Terminated,2023-06-23,Voluntary,Career progression,Woman,25-34,Canada,Solid
+E00176,Zane Pemberton,zane.pemberton@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Lead,Lead Learner Coach,E00161,2022-04-09,Terminated,2024-03-17,Voluntary,Pay and benefits,Woman,35-44,Germany,Solid
+E00177,Anders Yilmaz,anders.yilmaz@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2025-05-07,Terminated,2026-09-30,Voluntary,Relationship with manager,Woman,35-44,Germany,Solid
+E00178,Ravi Ellison,ravi.ellison@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Lead,Lead Learner Coach,E00161,2026-09-20,Terminated,2026-11-19,Voluntary,Role changed,Man,25-34,Canada,Too new
+E00179,Imogen Zielinski,imogen.zielinski@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Senior,Senior Learner Coach,E00161,2022-08-15,Terminated,2026-03-17,Voluntary,Relationship with manager,Woman,25-34,Canada,Developing
+E00180,Kasia Tran,kasia.tran@proximal-demo.example,Learner Success,Coaching,Onboarding Coaches,Mid-level,Mid-level Learner Coach,E00161,2021-05-16,Terminated,2025-08-30,Voluntary,Career progression,Woman,25-34,United States,Solid
+E00181,Zane Nolan,zane.nolan@proximal-demo.example,Learner Success,Coaching,Study Coaches,Manager,Study Coaches Manager,E00160,2021-12-18,Active,,,,Woman,35-44,United Kingdom,Developing
+E00182,Quentin Okafor,quentin.okafor@proximal-demo.example,Learner Success,Coaching,Study Coaches,Expert,Expert Learner Coach,E00181,2021-05-28,Active,,,,Woman,25-34,Germany,Solid
+E00183,Lena Ahmed,lena.ahmed@proximal-demo.example,Learner Success,Coaching,Study Coaches,Mid-level,Mid-level Learner Coach,E00181,2020-12-12,Active,,,,Man,25-34,Germany,High
+E00184,Hector Ibsen,hector.ibsen@proximal-demo.example,Learner Success,Coaching,Study Coaches,Junior,Junior Learner Coach,E00181,2019-02-10,Active,,,,Man,35-44,Netherlands,Solid
+E00185,Kasia Novak,kasia.novak@proximal-demo.example,Learner Success,Coaching,Study Coaches,Mid-level,Mid-level Learner Coach,E00181,2023-05-20,Active,,,,Non-binary,45-54,United States,High
+E00186,Greta Evers,greta.evers@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2024-01-27,Active,,,,Woman,35-44,United States,Solid
+E00187,Pavel Marsh,pavel.marsh@proximal-demo.example,Learner Success,Coaching,Study Coaches,Expert,Expert Learner Coach,E00181,2026-03-22,Active,,,,Woman,25-34,United Kingdom,Solid
+E00188,Priya Ellison,priya.ellison@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2026-02-15,Active,,,,Woman,25-34,Canada,High
+E00189,Callum Crane,callum.crane@proximal-demo.example,Learner Success,Coaching,Study Coaches,Junior,Junior Learner Coach,E00181,2025-04-01,Active,,,,Man,25-34,United Kingdom,Solid
+E00190,Owen Novak,owen.novak@proximal-demo.example,Learner Success,Coaching,Study Coaches,Mid-level,Mid-level Learner Coach,E00181,2019-06-02,Active,,,,Man,18-24,Germany,High
+E00191,Felix Lowell,felix.lowell@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2025-03-10,Active,,,,Woman,35-44,Netherlands,Solid
+E00192,Gwen Moreau,gwen.moreau@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2024-01-08,Active,,,,Woman,35-44,Netherlands,Solid
+E00193,Esme Lindqvist,esme.lindqvist@proximal-demo.example,Learner Success,Coaching,Study Coaches,Lead,Lead Learner Coach,E00181,2025-09-21,Active,,,,Woman,45-54,United Kingdom,High
+E00194,Cian Pruitt,cian.pruitt@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2023-02-21,Terminated,2024-03-22,Voluntary,Joined another company,Man,25-34,Poland,High
+E00195,Milo Marsh,milo.marsh@proximal-demo.example,Learner Success,Coaching,Study Coaches,Expert,Expert Learner Coach,E00181,2021-10-09,Terminated,2024-08-20,Voluntary,Pay and benefits,Man,35-44,Netherlands,Developing
+E00196,Owen O'Rourke,owen.orourke@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2022-07-25,Terminated,2024-02-11,Voluntary,Pay and benefits,Woman,18-24,United States,Solid
+E00197,Dmitri Lindqvist,dmitri.lindqvist@proximal-demo.example,Learner Success,Coaching,Study Coaches,Junior,Junior Learner Coach,E00181,2022-07-08,Terminated,2023-09-24,Voluntary,Workload and balance,Man,25-34,United States,High
+E00198,Noor Haverty,noor.haverty@proximal-demo.example,Learner Success,Coaching,Study Coaches,Mid-level,Mid-level Learner Coach,E00181,2023-06-30,Terminated,2024-10-13,Involuntary,Restructuring,Man,25-34,Netherlands,Developing
+E00199,Callum Langford,callum.langford@proximal-demo.example,Learner Success,Coaching,Study Coaches,Mid-level,Mid-level Learner Coach,E00181,2018-01-01,Terminated,2022-01-31,Voluntary,Further studies,Woman,25-34,Netherlands,High
+E00200,Freya Rasmussen,freya.rasmussen@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2022-04-19,Terminated,2023-07-15,Involuntary,Performance,Man,18-24,Germany,Developing
+E00201,Alina Grayson,alina.grayson@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2021-07-27,Terminated,2025-04-25,Voluntary,Role changed,Woman,35-44,Netherlands,Developing
+E00202,Anders Fairweather,anders.fairweather@proximal-demo.example,Learner Success,Coaching,Study Coaches,Mid-level,Mid-level Learner Coach,E00181,2025-12-29,Terminated,2026-02-27,Voluntary,Workload and balance,Woman,35-44,United Kingdom,Too new
+E00203,Declan Rasmussen,declan.rasmussen@proximal-demo.example,Learner Success,Coaching,Study Coaches,Senior,Senior Learner Coach,E00181,2020-12-28,Terminated,2022-01-23,Voluntary,Career progression,Woman,25-34,Germany,Solid
+E00204,Priya Radcliffe,priya.radcliffe@proximal-demo.example,Learner Success,Help Desk,Help Desk Leadership,Director,Director of Help Desk,E00159,2020-03-15,Active,,,,Woman,25-34,Ireland,Solid
+E00205,Nadia Whitlock,nadia.whitlock@proximal-demo.example,Learner Success,Help Desk,Tier A,Manager,Tier A Manager,E00204,2019-09-07,Active,,,,Non-binary,25-34,Spain,Solid
+E00206,Dominik Frost,dominik.frost@proximal-demo.example,Learner Success,Help Desk,Tier A,Expert,Expert Support Agent,E00205,2024-09-25,Active,,,,Woman,25-34,United States,Solid
+E00207,Lars Lowell,lars.lowell@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2021-12-29,Active,,,,Man,18-24,United States,Solid
+E00208,Finn Kowalski,finn.kowalski@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2021-04-15,Active,,,,Man,25-34,Canada,High
+E00209,Yara Fischer,yara.fischer@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2021-12-11,Active,,,,Man,35-44,Canada,High
+E00210,Bianca Bauer,bianca.bauer@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2022-06-20,Active,,,,Woman,35-44,Netherlands,Solid
+E00211,Noor Fairweather,noor.fairweather@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2023-04-15,Active,,,,Woman,25-34,United States,Solid
+E00212,Edith Lowell,edith.lowell2@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2021-09-20,Active,,,,Woman,35-44,Netherlands,Developing
+E00213,Chloe Dunmore,chloe.dunmore@proximal-demo.example,Learner Success,Help Desk,Tier A,Lead,Lead Support Agent,E00205,2022-07-31,Active,,,,Man,35-44,United States,Solid
+E00214,Finn Ellison,finn.ellison@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2021-04-11,Active,,,,Woman,35-44,Canada,Solid
+E00215,Dmitri Kessler,dmitri.kessler@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2021-09-08,Active,,,,Woman,25-34,Canada,Solid
+E00216,Declan Eriksen,declan.eriksen@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2026-10-05,Active,,,,Man,35-44,United Kingdom,Too new
+E00217,Sven Iverson,sven.iverson@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2020-11-18,Active,,,,Man,35-44,Germany,Developing
+E00218,Cora Okafor,cora.okafor@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2024-11-11,Active,,,,Woman,25-34,United Kingdom,Developing
+E00219,Janine Fischer,janine.fischer@proximal-demo.example,Learner Success,Help Desk,Tier A,Lead,Lead Support Agent,E00205,2022-09-23,Terminated,2024-06-18,Involuntary,Performance,Woman,35-44,United States,Solid
+E00220,Dominik Callahan,dominik.callahan@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2025-01-14,Terminated,2026-10-06,Voluntary,Further studies,Man,18-24,Canada,Solid
+E00221,Lena Schneider,lena.schneider@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2020-07-03,Terminated,2022-03-25,Voluntary,Joined another company,Woman,25-34,Canada,Solid
+E00222,Gwen Crane,gwen.crane2@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2025-04-28,Terminated,2025-06-27,Voluntary,Joined another company,Man,25-34,Netherlands,Too new
+E00223,Liam Kowalski,liam.kowalski@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2018-01-01,Terminated,2022-10-11,Voluntary,Workload and balance,Man,25-34,United Kingdom,Developing
+E00224,Gareth Ashford,gareth.ashford@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2023-07-17,Terminated,2023-11-21,Voluntary,Pay and benefits,Man,18-24,United Kingdom,Too new
+E00225,Ingrid Lindqvist,ingrid.lindqvist@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2022-02-06,Terminated,2023-10-13,Voluntary,Career progression,Woman,35-44,United Kingdom,Solid
+E00226,Maeve Ahmed,maeve.ahmed@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2020-11-19,Terminated,2025-10-14,Involuntary,Restructuring,Woman,25-34,United Kingdom,Developing
+E00227,Tomasz Pryce,tomasz.pryce@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2022-01-16,Terminated,2023-06-03,Voluntary,Career progression,Woman,25-34,Germany,Developing
+E00228,Tessa Rasmussen,tessa.rasmussen@proximal-demo.example,Learner Success,Help Desk,Tier A,Expert,Expert Support Agent,E00205,2022-11-16,Terminated,2023-11-14,Involuntary,Performance,Woman,18-24,United States,Developing
+E00229,Priya Gallagher,priya.gallagher@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2022-09-25,Terminated,2023-06-13,Voluntary,Relationship with manager,Woman,25-34,Germany,Developing
+E00230,Alina Brandt,alina.brandt@proximal-demo.example,Learner Success,Help Desk,Tier A,Lead,Lead Support Agent,E00205,2022-05-10,Terminated,2022-10-07,Voluntary,Career progression,Woman,25-34,Netherlands,Too new
+E00231,Leila Grayson,leila.grayson@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2023-05-23,Terminated,2023-09-13,Voluntary,Career progression,Man,45-54,United States,Too new
+E00232,Kofi Kowalski,kofi.kowalski@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2023-11-05,Terminated,2024-12-20,Voluntary,Role changed,Woman,25-34,United Kingdom,High
+E00233,Tessa Novak,tessa.novak@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2022-07-21,Terminated,2024-11-26,Voluntary,Moved to another city,Woman,25-34,United States,Developing
+E00234,Felix Thornton,felix.thornton@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2023-08-26,Terminated,2024-08-16,Voluntary,Workload and balance,Woman,35-44,Germany,High
+E00235,Isaac Nolan,isaac.nolan@proximal-demo.example,Learner Success,Help Desk,Tier A,Expert,Expert Support Agent,E00205,2021-04-23,Terminated,2022-03-14,Voluntary,Moved to another city,Woman,35-44,United States,High
+E00236,Maeve Gallagher,maeve.gallagher@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2022-09-29,Terminated,2022-12-30,Involuntary,Restructuring,Woman,25-34,Germany,Too new
+E00237,Beatrix Abbott,beatrix.abbott2@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2025-06-18,Terminated,2025-11-19,Voluntary,Pay and benefits,Woman,25-34,United Kingdom,Too new
+E00238,Joel Radcliffe,joel.radcliffe@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2023-04-20,Terminated,2025-02-02,Voluntary,Relationship with manager,Woman,35-44,United States,High
+E00239,Willa Whitlock,willa.whitlock@proximal-demo.example,Learner Success,Help Desk,Tier A,Expert,Expert Support Agent,E00205,2021-07-30,Terminated,2023-07-18,Voluntary,Pay and benefits,Man,25-34,Canada,Solid
+E00240,Lars Stroud,lars.stroud@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2021-08-07,Terminated,2022-03-02,Voluntary,Pay and benefits,Woman,25-34,Germany,High
+E00241,Zoe Rasmussen,zoe.rasmussen@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2019-05-09,Terminated,2024-11-26,Voluntary,Career progression,Woman,35-44,Ireland,High
+E00242,Edith Evers,edith.evers@proximal-demo.example,Learner Success,Help Desk,Tier A,Expert,Expert Support Agent,E00205,2020-10-04,Terminated,2024-04-09,Involuntary,Performance,Man,18-24,United States,Developing
+E00243,Maeve Kessler,maeve.kessler@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2021-08-04,Terminated,2022-04-23,Voluntary,Relationship with manager,Woman,25-34,United States,Developing
+E00244,Chloe Ibsen,chloe.ibsen@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2020-02-27,Terminated,2023-10-06,Voluntary,Joined another company,Woman,35-44,Netherlands,Solid
+E00245,Una Pruitt,una.pruitt@proximal-demo.example,Learner Success,Help Desk,Tier A,Senior,Senior Support Agent,E00205,2021-10-21,Terminated,2023-01-17,Voluntary,Joined another company,Man,25-34,United States,Developing
+E00246,Quentin Hoffmann,quentin.hoffmann@proximal-demo.example,Learner Success,Help Desk,Tier A,Mid-level,Mid-level Support Agent,E00205,2024-09-22,Terminated,2025-11-20,Voluntary,Moved to another city,Woman,18-24,United Kingdom,Solid
+E00247,Greta Rasmussen,greta.rasmussen@proximal-demo.example,Learner Success,Help Desk,Tier A,Expert,Expert Support Agent,E00205,2023-02-27,Terminated,2023-10-21,Involuntary,Conduct,Man,35-44,Spain,Developing
+E00248,Noor Okafor,noor.okafor@proximal-demo.example,Learner Success,Help Desk,Tier A,Lead,Lead Support Agent,E00205,2021-08-03,Terminated,2022-03-09,Voluntary,Joined another company,Woman,25-34,Germany,High
+E00249,Kira Kessler,kira.kessler@proximal-demo.example,Learner Success,Help Desk,Tier A,Junior,Junior Support Agent,E00205,2024-01-23,Terminated,2025-02-17,Voluntary,Workload and balance,Man,25-34,Netherlands,Solid
+E00250,Elise Crane,elise.crane@proximal-demo.example,Learner Success,Help Desk,Tier B,Manager,Tier B Manager,E00204,2023-01-07,Active,,,,Woman,25-34,Germany,Developing
+E00251,Jonas Okafor,jonas.okafor@proximal-demo.example,Learner Success,Help Desk,Tier B,Lead,Lead Support Agent,E00250,2022-10-23,Active,,,,Man,35-44,Ireland,Developing
+E00252,Jakub Unger,jakub.unger@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2025-01-09,Active,,,,Woman,25-34,United Kingdom,High
+E00253,Bianca Unger,bianca.unger@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2020-11-28,Active,,,,Man,25-34,Ireland,Solid
+E00254,Maeve Grady,maeve.grady@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2024-11-28,Active,,,,Woman,35-44,Germany,Solid
+E00255,Rhys Nolan,rhys.nolan@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2024-01-01,Active,,,,Woman,25-34,United States,Solid
+E00256,Stefan Quill,stefan.quill@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2022-03-03,Active,,,,Woman,25-34,United Kingdom,Solid
+E00257,Kasia Ahmed,kasia.ahmed@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2022-06-03,Active,,,,Man,35-44,Netherlands,Solid
+E00258,Zane Vandermeer,zane.vandermeer@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2023-01-05,Active,,,,Woman,45-54,Canada,Solid
+E00259,Gareth Mallory,gareth.mallory@proximal-demo.example,Learner Success,Help Desk,Tier B,Mid-level,Mid-level Support Agent,E00250,2024-04-21,Active,,,,Woman,25-34,United Kingdom,Solid
+E00260,Yusuf Kowalski,yusuf.kowalski@proximal-demo.example,Learner Success,Help Desk,Tier B,Mid-level,Mid-level Support Agent,E00250,2025-05-07,Active,,,,Woman,25-34,Canada,High
+E00261,Bianca Brandt,bianca.brandt@proximal-demo.example,Learner Success,Help Desk,Tier B,Expert,Expert Support Agent,E00250,2018-12-04,Active,,,,Woman,25-34,United States,Solid
+E00262,Edith Bishop,edith.bishop@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2026-05-03,Active,,,,Woman,25-34,United States,High
+E00263,Jonas Bishop,jonas.bishop@proximal-demo.example,Learner Success,Help Desk,Tier B,Expert,Expert Support Agent,E00250,2026-06-12,Active,,,,Man,25-34,United States,Too new
+E00264,Anders Iverson,anders.iverson@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2026-02-07,Active,,,,Woman,35-44,United Kingdom,High
+E00265,Talia Hoffmann,talia.hoffmann@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2024-09-26,Terminated,2024-11-25,Voluntary,Workload and balance,Woman,25-34,Poland,Too new
+E00266,Amara Unger,amara.unger@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2023-02-12,Terminated,2025-12-03,Voluntary,Workload and balance,Woman,35-44,Germany,Solid
+E00267,Finn Grayson,finn.grayson@proximal-demo.example,Learner Success,Help Desk,Tier B,Mid-level,Mid-level Support Agent,E00250,2020-08-18,Terminated,2023-05-18,Voluntary,Joined another company,Woman,25-34,United Kingdom,Solid
+E00268,Magnus Haverty,magnus.haverty@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2023-05-05,Terminated,2023-07-04,Involuntary,Performance,Man,18-24,Ireland,Too new
+E00269,Leila Whitlock,leila.whitlock@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2021-06-08,Terminated,2022-01-07,Voluntary,Pay and benefits,Man,25-34,Netherlands,Solid
+E00270,Emeka Yilmaz,emeka.yilmaz@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2022-11-10,Terminated,2023-06-14,Involuntary,Performance,Woman,25-34,Canada,Solid
+E00271,Cian Radcliffe,cian.radcliffe@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2022-05-26,Terminated,2022-07-25,Voluntary,Pay and benefits,Woman,25-34,United States,Too new
+E00272,Petra Gallagher,petra.gallagher@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2024-01-18,Terminated,2025-05-05,Voluntary,Relationship with manager,Woman,35-44,Poland,Developing
+E00273,Cian Novak,cian.novak2@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2018-09-28,Terminated,2025-01-05,Voluntary,Workload and balance,Woman,25-34,Spain,Solid
+E00274,Isaac Evers,isaac.evers@proximal-demo.example,Learner Success,Help Desk,Tier B,Expert,Expert Support Agent,E00250,2022-03-11,Terminated,2022-05-24,Involuntary,Conduct,Man,35-44,Germany,Too new
+E00275,Jonas Fairweather,jonas.fairweather@proximal-demo.example,Learner Success,Help Desk,Tier B,Junior,Junior Support Agent,E00250,2022-05-22,Terminated,2022-07-21,Voluntary,Pay and benefits,Woman,25-34,Netherlands,Too new
+E00276,Ravi Novak,ravi.novak@proximal-demo.example,Learner Success,Help Desk,Tier B,Lead,Lead Support Agent,E00250,2022-12-22,Terminated,2023-08-20,Voluntary,Career progression,Woman,25-34,United Kingdom,Solid
+E00277,Gareth Unger,gareth.unger@proximal-demo.example,Learner Success,Help Desk,Tier B,Senior,Senior Support Agent,E00250,2025-01-15,Terminated,2026-04-17,Voluntary,Joined another company,Man,25-34,Germany,High
+E00278,Hana Grady,hana.grady@proximal-demo.example,Learner Success,Help Desk,Tier B,Mid-level,Mid-level Support Agent,E00250,2026-01-04,Terminated,2026-03-17,Voluntary,Pay and benefits,Man,18-24,Germany,Too new
+E00279,Kasia Pruitt,kasia.pruitt@proximal-demo.example,Learner Success,Help Desk,Tier B,Mid-level,Mid-level Support Agent,E00250,2023-03-05,Terminated,2023-10-09,Voluntary,Joined another company,Woman,25-34,Netherlands,Developing
+E00280,Kira Kowalski,kira.kowalski@proximal-demo.example,Partnerships,Department Leadership,Partnerships Leadership,VP,VP of Partnerships,E00001,2020-05-29,Active,,,,Man,35-44,United Kingdom,Solid
+E00281,Petra Ibsen,petra.ibsen@proximal-demo.example,Partnerships,Institutions,Institutions Leadership,Director,Director of Institutions,E00280,2018-10-11,Active,,,,Man,35-44,United Kingdom,Solid
+E00282,Maeve Holt,maeve.holt@proximal-demo.example,Partnerships,Institutions,Universities,Manager,Universities Manager,E00281,2019-07-27,Active,,,,Man,35-44,Canada,Solid
+E00283,Yusuf Keane,yusuf.keane@proximal-demo.example,Partnerships,Institutions,Universities,Junior,Junior Partnership Associate,E00282,2021-04-06,Active,,,,Woman,35-44,Canada,High
+E00284,Cora Hoffmann,cora.hoffmann@proximal-demo.example,Partnerships,Institutions,Universities,Senior,Senior Partnership Associate,E00282,2023-10-09,Active,,,,Woman,25-34,Canada,Solid
+E00285,Anders Ahmed,anders.ahmed@proximal-demo.example,Partnerships,Institutions,Universities,Senior,Senior Partnership Associate,E00282,2021-10-06,Active,,,,Man,25-34,United States,Solid
+E00286,Ravi Ellison,ravi.ellison2@proximal-demo.example,Partnerships,Institutions,Universities,Mid-level,Mid-level Partnership Associate,E00282,2026-03-25,Terminated,2026-05-24,Involuntary,Performance,Man,35-44,Germany,Too new
+E00287,Mara Voss,mara.voss@proximal-demo.example,Partnerships,Institutions,Universities,Lead,Lead Partnership Associate,E00282,2023-01-28,Terminated,2026-01-29,Involuntary,Performance,Man,35-44,United Kingdom,Developing
+E00288,Owen Sinclair,owen.sinclair@proximal-demo.example,Partnerships,Institutions,Universities,Mid-level,Mid-level Partnership Associate,E00282,2020-05-26,Terminated,2025-07-03,Voluntary,Workload and balance,Man,35-44,Ireland,Developing
+E00289,Anders Nolan,anders.nolan@proximal-demo.example,Partnerships,Institutions,Universities,Mid-level,Mid-level Partnership Associate,E00282,2023-07-11,Terminated,2023-09-09,Voluntary,Workload and balance,Woman,35-44,United Kingdom,Too new
+E00290,Imogen Wexler,imogen.wexler@proximal-demo.example,Partnerships,Institutions,Corporate Programs,Manager,Corporate Programs Manager,E00281,2020-08-03,Active,,,,Man,25-34,Germany,Solid
+E00291,Magnus Holt,magnus.holt@proximal-demo.example,Partnerships,Institutions,Corporate Programs,Junior,Junior Partnership Associate,E00290,2021-03-11,Active,,,,Man,25-34,Poland,Solid
+E00292,Ingrid Dunmore,ingrid.dunmore@proximal-demo.example,Partnerships,Institutions,Corporate Programs,Expert,Expert Partnership Associate,E00290,2024-11-10,Active,,,,Man,25-34,Netherlands,High
+E00293,Callum Yates,callum.yates@proximal-demo.example,Partnerships,Institutions,Corporate Programs,Junior,Junior Partnership Associate,E00290,2024-10-09,Terminated,2025-10-21,Involuntary,Conduct,Man,35-44,Poland,Solid
+E00294,Hannah Pryce,hannah.pryce@proximal-demo.example,Partnerships,Community,Community Leadership,Director,Director of Community,E00280,2021-08-02,Active,,,,Woman,35-44,Netherlands,High
+E00295,Finn Joyce,finn.joyce@proximal-demo.example,Partnerships,Community,Alumni Network,Manager,Alumni Network Manager,E00294,2019-12-30,Active,,,,Woman,35-44,Germany,High
+E00296,Mara Ibsen,mara.ibsen@proximal-demo.example,Partnerships,Community,Alumni Network,Senior,Senior Partnership Associate,E00295,2024-01-25,Active,,,,Man,45-54,United States,Solid
+E00297,Cora Dunmore,cora.dunmore@proximal-demo.example,Partnerships,Community,Alumni Network,Mid-level,Mid-level Partnership Associate,E00295,2023-02-21,Active,,,,Woman,45-54,Germany,Developing
+E00298,Gwen Vandermeer,gwen.vandermeer@proximal-demo.example,Partnerships,Community,Alumni Network,Mid-level,Mid-level Partnership Associate,E00295,2026-02-07,Active,,,,Man,25-34,Poland,Solid
+E00299,Cora Dekker,cora.dekker@proximal-demo.example,Partnerships,Community,Alumni Network,Expert,Expert Partnership Associate,E00295,2022-11-11,Active,,,,Woman,25-34,Germany,Solid
+E00300,Vera Langford,vera.langford@proximal-demo.example,Partnerships,Community,Ambassadors,Manager,Ambassadors Manager,E00294,2025-01-21,Active,,,,Woman,45-54,United Kingdom,Developing
+E00301,Stefan Lindqvist,stefan.lindqvist@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2019-01-02,Active,,,,Woman,35-44,Canada,Developing
+E00302,Freya Marsh,freya.marsh@proximal-demo.example,Partnerships,Community,Ambassadors,Junior,Junior Partnership Associate,E00300,2021-05-30,Active,,,,Man,25-34,Germany,High
+E00303,Mara Yates,mara.yates@proximal-demo.example,Partnerships,Community,Ambassadors,Senior,Senior Partnership Associate,E00300,2020-10-05,Active,,,,Woman,35-44,Germany,Solid
+E00304,Owen Hoffmann,owen.hoffmann@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2021-05-18,Active,,,,Woman,25-34,Canada,Solid
+E00305,Sven Hoffmann,sven.hoffmann@proximal-demo.example,Partnerships,Community,Ambassadors,Lead,Lead Partnership Associate,E00300,2022-10-29,Active,,,,Man,35-44,Netherlands,Solid
+E00306,Brendan Nakamura,brendan.nakamura@proximal-demo.example,Partnerships,Community,Ambassadors,Lead,Lead Partnership Associate,E00300,2022-05-01,Active,,,,Woman,35-44,Ireland,Solid
+E00307,Elise Lindqvist,elise.lindqvist@proximal-demo.example,Partnerships,Community,Ambassadors,Expert,Expert Partnership Associate,E00300,2024-03-19,Terminated,2024-10-31,Involuntary,Conduct,Woman,18-24,Germany,Developing
+E00308,Owen Mallory,owen.mallory@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2021-07-26,Terminated,2024-09-24,Voluntary,Career progression,Man,35-44,United States,High
+E00309,Brendan Eriksen,brendan.eriksen@proximal-demo.example,Partnerships,Community,Ambassadors,Senior,Senior Partnership Associate,E00300,2022-12-09,Terminated,2023-07-30,Voluntary,Relationship with manager,Woman,35-44,Germany,Solid
+E00310,Wren Yilmaz,wren.yilmaz@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2021-01-09,Terminated,2023-06-19,Voluntary,Relationship with manager,Woman,25-34,Netherlands,Solid
+E00311,Una Radcliffe,una.radcliffe@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2018-01-01,Terminated,2025-02-20,Voluntary,Pay and benefits,Woman,35-44,Germany,High
+E00312,Hana Unger,hana.unger@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2022-09-19,Terminated,2025-09-06,Involuntary,Restructuring,Woman,25-34,Canada,Developing
+E00313,Tomasz Eriksen,tomasz.eriksen@proximal-demo.example,Partnerships,Community,Ambassadors,Senior,Senior Partnership Associate,E00300,2023-10-19,Terminated,2024-03-29,Involuntary,Restructuring,Woman,35-44,Ireland,Too new
+E00314,Dmitri Joyce,dmitri.joyce@proximal-demo.example,Partnerships,Community,Ambassadors,Lead,Lead Partnership Associate,E00300,2019-07-22,Terminated,2024-11-21,Voluntary,Career progression,Woman,25-34,Ireland,Solid
+E00315,Rhys Dunmore,rhys.dunmore@proximal-demo.example,Partnerships,Community,Ambassadors,Junior,Junior Partnership Associate,E00300,2021-01-09,Terminated,2022-01-15,Voluntary,Relationship with manager,Man,25-34,Canada,High
+E00316,Theo Bauer,theo.bauer@proximal-demo.example,Partnerships,Community,Ambassadors,Junior,Junior Partnership Associate,E00300,2025-10-17,Terminated,2025-12-16,Involuntary,Restructuring,Woman,35-44,Canada,Too new
+E00317,Bianca Tran,bianca.tran@proximal-demo.example,Partnerships,Community,Ambassadors,Senior,Senior Partnership Associate,E00300,2019-07-24,Terminated,2023-07-12,Voluntary,Career progression,Man,25-34,Germany,High
+E00318,Hannah Nolan,hannah.nolan@proximal-demo.example,Partnerships,Community,Ambassadors,Senior,Senior Partnership Associate,E00300,2024-10-23,Terminated,2026-07-11,Voluntary,Pay and benefits,Woman,35-44,Spain,Solid
+E00319,Declan Delgado,declan.delgado@proximal-demo.example,Partnerships,Community,Ambassadors,Mid-level,Mid-level Partnership Associate,E00300,2025-03-06,Terminated,2025-11-30,Voluntary,Moved to another city,Man,18-24,Canada,Developing
+E00320,Vera Frost,vera.frost@proximal-demo.example,Outreach,Department Leadership,Outreach Leadership,VP,VP of Outreach,E00001,2019-10-27,Active,,,,Woman,25-34,Canada,Solid
+E00321,Oren Tennant,oren.tennant@proximal-demo.example,Outreach,Brand and Content,Brand and Content Leadership,Director,Director of Brand and Content,E00320,2022-12-28,Active,,,,Man,25-34,United Kingdom,Solid
+E00322,Nadia Yates,nadia.yates@proximal-demo.example,Outreach,Brand and Content,Editorial,Manager,Editorial Manager,E00321,2020-11-27,Active,,,,Woman,25-34,Canada,Developing
+E00323,Saoirse Osei,saoirse.osei@proximal-demo.example,Outreach,Brand and Content,Editorial,Senior,Senior Content Specialist,E00322,2020-06-30,Active,,,,Woman,35-44,United States,High
+E00324,Ravi Jansen,ravi.jansen@proximal-demo.example,Outreach,Brand and Content,Editorial,Mid-level,Mid-level Content Specialist,E00322,2020-01-28,Active,,,,Woman,25-34,Canada,Developing
+E00325,Kasia Abbott,kasia.abbott@proximal-demo.example,Outreach,Brand and Content,Editorial,Senior,Senior Content Specialist,E00322,2022-03-19,Active,,,,Woman,45-54,Spain,Solid
+E00326,Freya Okafor,freya.okafor@proximal-demo.example,Outreach,Brand and Content,Editorial,Junior,Junior Content Specialist,E00322,2025-04-03,Active,,,,Woman,35-44,United Kingdom,High
+E00327,Priya Unger,priya.unger@proximal-demo.example,Outreach,Brand and Content,Editorial,Mid-level,Mid-level Content Specialist,E00322,2021-03-28,Active,,,,Woman,25-34,Canada,Developing
+E00328,Anders Ashford,anders.ashford@proximal-demo.example,Outreach,Brand and Content,Editorial,Mid-level,Mid-level Content Specialist,E00322,2018-05-23,Terminated,2023-01-08,Involuntary,Performance,Woman,25-34,Germany,Developing
+E00329,Aaron Kessler,aaron.kessler2@proximal-demo.example,Outreach,Brand and Content,Editorial,Junior,Junior Content Specialist,E00322,2023-01-25,Terminated,2023-10-29,Voluntary,Career progression,Man,25-34,Ireland,Solid
+E00330,Orla Callahan,orla.callahan@proximal-demo.example,Outreach,Brand and Content,Editorial,Expert,Expert Content Specialist,E00322,2022-10-05,Terminated,2023-09-08,Voluntary,Further studies,Woman,25-34,Canada,High
+E00331,Ulrich Grady,ulrich.grady@proximal-demo.example,Outreach,Brand and Content,Editorial,Senior,Senior Content Specialist,E00322,2019-12-07,Terminated,2022-07-07,Involuntary,Performance,Woman,35-44,Netherlands,High
+E00332,Ulrich Marsh,ulrich.marsh@proximal-demo.example,Outreach,Brand and Content,Campaigns,Manager,Campaigns Manager,E00321,2025-02-19,Active,,,,Man,35-44,United Kingdom,Solid
+E00333,Wren Rasmussen,wren.rasmussen@proximal-demo.example,Outreach,Brand and Content,Campaigns,Mid-level,Mid-level Content Specialist,E00332,2020-09-23,Active,,,,Woman,25-34,Ireland,Developing
+E00334,Petra Abbott,petra.abbott@proximal-demo.example,Outreach,Brand and Content,Campaigns,Mid-level,Mid-level Content Specialist,E00332,2025-09-12,Active,,,,Man,25-34,Netherlands,High
+E00335,Edith Brandt,edith.brandt@proximal-demo.example,Outreach,Brand and Content,Campaigns,Mid-level,Mid-level Content Specialist,E00332,2020-10-07,Active,,,,Man,25-34,United States,Solid
+E00336,Edith Thornton,edith.thornton@proximal-demo.example,Outreach,Brand and Content,Campaigns,Junior,Junior Content Specialist,E00332,2020-10-20,Active,,,,Man,25-34,Netherlands,Solid
+E00337,Aaron Ingram,aaron.ingram@proximal-demo.example,Outreach,Brand and Content,Campaigns,Lead,Lead Content Specialist,E00332,2024-08-21,Active,,,,Woman,35-44,United Kingdom,Developing
+E00338,Stefan O'Rourke,stefan.orourke@proximal-demo.example,Outreach,Brand and Content,Campaigns,Mid-level,Mid-level Content Specialist,E00332,2025-06-10,Active,,,,Woman,25-34,Netherlands,Solid
+E00339,Orla Kessler,orla.kessler@proximal-demo.example,Outreach,Brand and Content,Campaigns,Mid-level,Mid-level Content Specialist,E00332,2023-02-28,Terminated,2024-02-17,Voluntary,Career progression,Woman,35-44,Germany,Solid
+E00340,Magnus Novak,magnus.novak@proximal-demo.example,Outreach,Brand and Content,Campaigns,Senior,Senior Content Specialist,E00332,2024-11-11,Terminated,2025-02-27,Involuntary,Conduct,Woman,18-24,United States,Too new
+E00341,Zane Ahmed,zane.ahmed@proximal-demo.example,People and Culture,Department Leadership,People and Culture Leadership,VP,VP of People and Culture,E00001,2019-03-07,Active,,,,Man,25-34,Canada,Developing
+E00342,Jonas Nolan,jonas.nolan@proximal-demo.example,People and Culture,Talent,Talent Leadership,Director,Director of Talent,E00341,2022-06-29,Active,,,,Man,25-34,United Kingdom,Solid
+E00343,Janine Dunmore,janine.dunmore@proximal-demo.example,People and Culture,Talent,Recruiting,Manager,Recruiting Manager,E00342,2019-02-20,Active,,,,Man,25-34,United States,Solid
+E00344,Tomasz Nolan,tomasz.nolan@proximal-demo.example,People and Culture,Talent,Recruiting,Senior,Senior Recruiter,E00343,2020-12-04,Active,,,,Woman,25-34,Netherlands,Solid
+E00345,Amara Unger,amara.unger2@proximal-demo.example,People and Culture,Talent,Recruiting,Senior,Senior Recruiter,E00343,2026-01-28,Active,,,,Woman,18-24,United Kingdom,Solid
+E00346,Yusuf Grady,yusuf.grady@proximal-demo.example,People and Culture,Talent,Recruiting,Senior,Senior Recruiter,E00343,2022-06-19,Active,,,,Woman,25-34,Netherlands,Solid
+E00347,Viktor Lindqvist,viktor.lindqvist@proximal-demo.example,People and Culture,Talent,Recruiting,Junior,Junior Recruiter,E00343,2022-10-21,Active,,,,Man,25-34,United States,Solid
+E00348,Bianca Stroud,bianca.stroud@proximal-demo.example,People and Culture,Talent,Recruiting,Mid-level,Mid-level Recruiter,E00343,2020-05-13,Terminated,2024-01-01,Involuntary,Conduct,Woman,25-34,Germany,Developing
+E00349,Dara Dunmore,dara.dunmore@proximal-demo.example,People and Culture,Workplace,Workplace Leadership,Director,Director of Workplace,E00341,2023-01-16,Active,,,,Man,35-44,United States,Solid
+E00350,Aiden Tennant,aiden.tennant@proximal-demo.example,People and Culture,Workplace,Culture and Events,Manager,Culture and Events Manager,E00349,2021-06-27,Active,,,,Woman,25-34,Canada,Solid
+E00351,Edith Rasmussen,edith.rasmussen@proximal-demo.example,People and Culture,Workplace,Culture and Events,Mid-level,Mid-level People Specialist,E00350,2020-03-25,Active,,,,Man,18-24,Netherlands,Solid
+E00352,Rhys Kessler,rhys.kessler@proximal-demo.example,People and Culture,Workplace,Culture and Events,Mid-level,Mid-level People Specialist,E00350,2020-07-20,Active,,,,Man,35-44,United Kingdom,Developing
+E00353,Sasha Pruitt,sasha.pruitt@proximal-demo.example,People and Culture,Workplace,Culture and Events,Junior,Junior People Specialist,E00350,2024-12-10,Active,,,,Man,35-44,United States,Solid
+E00354,Dara Holt,dara.holt@proximal-demo.example,People and Culture,Workplace,Culture and Events,Junior,Junior People Specialist,E00350,2023-09-29,Active,,,,Man,18-24,United States,High
+E00355,Hannah Bishop,hannah.bishop@proximal-demo.example,People and Culture,Workplace,Culture and Events,Junior,Junior People Specialist,E00350,2023-03-07,Active,,,,Woman,25-34,Canada,High
+E00356,Hana Nakamura,hana.nakamura@proximal-demo.example,People and Culture,Workplace,Culture and Events,Mid-level,Mid-level People Specialist,E00350,2022-02-27,Terminated,2023-05-31,Voluntary,Pay and benefits,Man,45-54,United States,Solid
+E00357,Jonas Whitlock,jonas.whitlock@proximal-demo.example,People and Culture,Workplace,Culture and Events,Senior,Senior People Specialist,E00350,2020-04-05,Terminated,2022-04-18,Voluntary,Pay and benefits,Woman,35-44,Canada,Solid
+E00358,Kofi Langford,kofi.langford@proximal-demo.example,People and Culture,Workplace,Culture and Events,Mid-level,Mid-level People Specialist,E00350,2018-11-08,Terminated,2024-10-19,Voluntary,Workload and balance,Man,35-44,Germany,Solid
+E00359,Petra Jorgensen,petra.jorgensen@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Manager,Workplace Operations Manager,E00349,2019-08-20,Active,,,,Man,35-44,United Kingdom,Solid
+E00360,Quentin Eriksen,quentin.eriksen@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Lead,Lead People Specialist,E00359,2024-05-31,Active,,,,Woman,18-24,Canada,Developing
+E00361,Nadia Bishop,nadia.bishop@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Senior,Senior People Specialist,E00359,2021-11-28,Active,,,,Woman,35-44,Germany,Solid
+E00362,Rosa Pemberton,rosa.pemberton@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Senior,Senior People Specialist,E00359,2026-07-18,Active,,,,Man,35-44,United Kingdom,Too new
+E00363,Saoirse Yilmaz,saoirse.yilmaz@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Lead,Lead People Specialist,E00359,2025-08-15,Active,,,,Man,18-24,Netherlands,Solid
+E00364,Emeka Yates,emeka.yates@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Expert,Expert People Specialist,E00359,2021-04-01,Active,,,,Man,25-34,United Kingdom,High
+E00365,Leila Radcliffe,leila.radcliffe@proximal-demo.example,People and Culture,Workplace,Workplace Operations,Junior,Junior People Specialist,E00359,2025-03-04,Terminated,2026-01-03,Voluntary,Career progression,Woman,25-34,Netherlands,Solid
+E00366,Dmitri Voss,dmitri.voss@proximal-demo.example,Finance and Legal,Department Leadership,Finance and Legal Leadership,VP,VP of Finance and Legal,E00001,2019-11-07,Active,,,,Woman,35-44,Poland,Solid
+E00367,Elise Reyes,elise.reyes@proximal-demo.example,Finance and Legal,Finance,Finance Leadership,Director,Director of Finance,E00366,2021-05-02,Active,,,,Woman,35-44,Germany,Solid
+E00368,Janine Marsh,janine.marsh@proximal-demo.example,Finance and Legal,Finance,Accounting,Manager,Accounting Manager,E00367,2021-06-13,Active,,,,Man,25-34,Netherlands,Developing
+E00369,Zane Gallagher,zane.gallagher@proximal-demo.example,Finance and Legal,Finance,Accounting,Senior,Senior Finance Analyst,E00368,2022-11-25,Active,,,,Man,25-34,Canada,Solid
+E00370,Zoe Dekker,zoe.dekker@proximal-demo.example,Finance and Legal,Finance,Accounting,Expert,Expert Finance Analyst,E00368,2022-10-04,Active,,,,Man,45-54,Netherlands,Developing
+E00371,Oren Radcliffe,oren.radcliffe@proximal-demo.example,Finance and Legal,Finance,Accounting,Mid-level,Mid-level Finance Analyst,E00368,2019-11-30,Active,,,,Man,35-44,Poland,Solid
+E00372,Quentin Cavanagh,quentin.cavanagh@proximal-demo.example,Finance and Legal,Finance,Accounting,Senior,Senior Finance Analyst,E00368,2018-02-03,Active,,,,Man,45-54,Germany,Solid
+E00373,Emeka Grady,emeka.grady@proximal-demo.example,Finance and Legal,Finance,Accounting,Lead,Lead Finance Analyst,E00368,2025-01-19,Terminated,2025-03-20,Voluntary,Career progression,Woman,35-44,United Kingdom,Too new
+E00374,Jakub Ashford,jakub.ashford@proximal-demo.example,Finance and Legal,Finance,Accounting,Lead,Lead Finance Analyst,E00368,2021-07-24,Terminated,2023-08-19,Voluntary,Career progression,Man,35-44,Canada,Solid
+E00375,Gareth Langford,gareth.langford@proximal-demo.example,Finance and Legal,Finance,Accounting,Senior,Senior Finance Analyst,E00368,2022-06-22,Terminated,2022-09-15,Involuntary,Performance,Man,18-24,Germany,Too new
+E00376,Kasia Crane,kasia.crane@proximal-demo.example,Finance and Legal,Finance,Planning,Manager,Planning Manager,E00367,2021-06-19,Active,,,,Man,35-44,Canada,High
+E00377,Kira Bauer,kira.bauer@proximal-demo.example,Finance and Legal,Finance,Planning,Mid-level,Mid-level Finance Analyst,E00376,2025-11-28,Active,,,,Man,25-34,United Kingdom,Solid
+E00378,Cian Brandt,cian.brandt@proximal-demo.example,Finance and Legal,Finance,Planning,Senior,Senior Finance Analyst,E00376,2023-02-13,Active,,,,Man,35-44,Germany,High
+E00379,Nils Dunmore,nils.dunmore@proximal-demo.example,Finance and Legal,Finance,Planning,Senior,Senior Finance Analyst,E00376,2023-03-24,Active,,,,Man,25-34,Canada,Solid
+E00380,Alina Jansen,alina.jansen@proximal-demo.example,Finance and Legal,Finance,Planning,Senior,Senior Finance Analyst,E00376,2019-10-09,Active,,,,Woman,35-44,Canada,High
+E00381,Talia Mallory,talia.mallory@proximal-demo.example,Finance and Legal,Finance,Planning,Mid-level,Mid-level Finance Analyst,E00376,2022-03-07,Active,,,,Woman,35-44,United States,Solid
+E00382,Aiden Pemberton,aiden.pemberton@proximal-demo.example,Finance and Legal,Finance,Planning,Senior,Senior Finance Analyst,E00376,2021-11-08,Terminated,2022-10-18,Voluntary,Pay and benefits,Woman,35-44,Germany,Solid
+E00383,Joel Rasmussen,joel.rasmussen@proximal-demo.example,Finance and Legal,Legal,Legal Leadership,Director,Director of Legal,E00366,2023-02-15,Active,,,,Man,35-44,United States,Developing
+E00384,Yusuf Rasmussen,yusuf.rasmussen@proximal-demo.example,Finance and Legal,Legal,Contracts,Manager,Contracts Manager,E00383,2019-12-02,Active,,,,Man,25-34,United Kingdom,Solid
+E00385,Beatrix Delgado,beatrix.delgado@proximal-demo.example,Finance and Legal,Legal,Contracts,Senior,Senior Legal Counsel,E00384,2025-09-17,Active,,,,Man,18-24,United Kingdom,Solid
+E00386,Leila Wexler,leila.wexler@proximal-demo.example,Finance and Legal,Legal,Contracts,Lead,Lead Legal Counsel,E00384,2023-12-01,Active,,,,Woman,25-34,Ireland,Developing

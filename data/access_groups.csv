@@ -1,0 +1,8 @@
+group_id,name,kind,rule,scope_type,scope_value,modules,sensitive,description
+G-PA,People Analytics,manual,,company,,org|turnover|pulse|access,True,Builds and runs Proximal. Sees everything and manages access.
+G-EXEC,Executive team,rule,exec,company,,org|turnover|pulse,False,"Everyone at VP or C-Level, added automatically."
+G-LEAD,Leaders,rule,leaders,own_tree,,org|turnover|pulse,False,"Everyone with at least one direct report, added automatically. Each sees their own organisation."
+G-FIN,Finance planning,manual,,company,,org,False,Headcount planning. Structure and headcount only.
+G-HR-T,HR Partner: Technology,manual,,department,Technology,org|turnover|pulse,True,Supports the leaders of Technology.
+G-HR-LS,HR Partner: Learner Success,manual,,department,Learner Success,org|turnover|pulse,True,Supports the leaders of Learner Success.
+G-HR-LE,HR Partner: Learning Experience,manual,,department,Learning Experience,org|turnover|pulse,True,Supports the leaders of Learning Experience.

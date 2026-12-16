@@ -1,0 +1,3 @@
+grant_id,employee_id,scope_type,scope_value,modules,sensitive,granted_at,granted_by,expires_at,reason
+X-1,E00361,company,,pulse,False,2026-10-20,E00360,2027-01-31,Engagement action plan after the October survey
+X-2,E00160,department,Learner Success,turnover,False,2026-05-04,E00364,2026-09-30,Retention review across Learner Success

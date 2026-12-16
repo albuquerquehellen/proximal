@@ -1,0 +1,1385 @@
+response_id,cycle_id,survey_date,employee_id,department,area,team,manager_id,purpose,leadership_trust,learning,balance,belonging,recommend
+R000001,2023-H1,2023-04-20,E00004,Learning Experience,Curriculum,Course Design,E00003,4,5,5,5,4,9
+R000002,2023-H1,2023-04-20,E00005,Learning Experience,Curriculum,Course Design,E00004,3,4,3,4,5,4
+R000003,2023-H1,2023-04-20,E00007,Learning Experience,Curriculum,Course Design,E00004,4,4,2,5,5,7
+R000004,2023-H1,2023-04-20,E00012,Learning Experience,Curriculum,Course Design,E00004,4,3,2,3,2,9
+R000005,2023-H1,2023-04-20,E00013,Learning Experience,Curriculum,Course Design,E00004,3,3,3,4,3,4
+R000006,2023-H1,2023-04-20,E00014,Learning Experience,Curriculum,Assessment Design,E00003,5,4,4,4,5,10
+R000007,2023-H1,2023-04-20,E00015,Learning Experience,Curriculum,Assessment Design,E00014,3,3,3,1,4,3
+R000008,2023-H1,2023-04-20,E00019,Learning Experience,Curriculum,Assessment Design,E00014,5,4,3,4,5,9
+R000009,2023-H1,2023-04-20,E00021,Learning Experience,Curriculum,Assessment Design,E00014,5,3,4,4,4,10
+R000010,2023-H1,2023-04-20,E00022,Learning Experience,Curriculum,Assessment Design,E00014,4,3,4,3,3,8
+R000011,2023-H1,2023-04-20,E00024,Learning Experience,Curriculum,Assessment Design,E00014,4,5,5,4,4,10
+R000012,2023-H1,2023-04-20,E00029,Learning Experience,Learning Science,Learner Research,E00028,5,2,4,2,2,10
+R000013,2023-H1,2023-04-20,E00031,Learning Experience,Learning Science,Learner Research,E00028,3,4,4,4,4,5
+R000014,2023-H1,2023-04-20,E00034,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,4,4,5,10
+R000015,2023-H1,2023-04-20,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,4,5,5,5,5,4
+R000016,2023-H1,2023-04-20,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,4,5,3,5,5,6
+R000017,2023-H1,2023-04-20,E00045,Technology,Platform,Core Platform,E00044,3,4,4,3,3,6
+R000018,2023-H1,2023-04-20,E00048,Technology,Platform,Core Platform,E00045,4,3,4,4,3,5
+R000019,2023-H1,2023-04-20,E00049,Technology,Platform,Core Platform,E00045,5,4,3,4,2,10
+R000020,2023-H1,2023-04-20,E00052,Technology,Platform,Core Platform,E00045,4,4,5,4,4,5
+R000021,2023-H1,2023-04-20,E00053,Technology,Platform,Core Platform,E00045,4,5,4,5,4,6
+R000022,2023-H1,2023-04-20,E00055,Technology,Platform,Cloud Operations,E00044,4,4,3,4,5,7
+R000023,2023-H1,2023-04-20,E00056,Technology,Platform,Cloud Operations,E00055,4,4,4,5,5,9
+R000024,2023-H1,2023-04-20,E00058,Technology,Platform,Cloud Operations,E00055,5,5,5,2,5,9
+R000025,2023-H1,2023-04-20,E00060,Technology,Platform,Cloud Operations,E00055,4,5,5,4,4,7
+R000026,2023-H1,2023-04-20,E00065,Technology,Platform,Cloud Operations,E00055,2,3,4,4,3,3
+R000027,2023-H1,2023-04-20,E00066,Technology,Platform,Cloud Operations,E00055,4,3,3,4,3,6
+R000028,2023-H1,2023-04-20,E00067,Technology,Platform,Cloud Operations,E00055,3,3,4,3,2,4
+R000029,2023-H1,2023-04-20,E00068,Technology,Platform,Cloud Operations,E00055,5,5,5,5,5,10
+R000030,2023-H1,2023-04-20,E00071,Technology,Applications,Web App,E00070,4,5,4,4,5,7
+R000031,2023-H1,2023-04-20,E00072,Technology,Applications,Web App,E00071,4,4,4,3,3,9
+R000032,2023-H1,2023-04-20,E00073,Technology,Applications,Web App,E00071,5,4,4,4,4,9
+R000033,2023-H1,2023-04-20,E00074,Technology,Applications,Web App,E00071,3,4,3,4,4,5
+R000034,2023-H1,2023-04-20,E00078,Technology,Applications,Web App,E00071,4,4,4,4,5,6
+R000035,2023-H1,2023-04-20,E00081,Technology,Applications,Web App,E00071,4,5,4,4,5,7
+R000036,2023-H1,2023-04-20,E00083,Technology,Applications,Web App,E00071,3,3,4,3,4,6
+R000037,2023-H1,2023-04-20,E00085,Technology,Applications,Web App,E00071,3,4,3,4,5,5
+R000038,2023-H1,2023-04-20,E00086,Technology,Applications,Mobile App,E00070,3,4,3,3,4,5
+R000039,2023-H1,2023-04-20,E00087,Technology,Applications,Mobile App,E00086,3,3,5,3,5,6
+R000040,2023-H1,2023-04-20,E00088,Technology,Applications,Mobile App,E00086,5,4,4,4,3,10
+R000041,2023-H1,2023-04-20,E00092,Technology,Applications,Mobile App,E00086,5,4,5,4,5,10
+R000042,2023-H1,2023-04-20,E00093,Technology,Applications,Mobile App,E00086,3,4,4,4,4,8
+R000043,2023-H1,2023-04-20,E00099,Technology,Applications,Mobile App,E00086,4,3,5,4,3,6
+R000044,2023-H1,2023-04-20,E00108,Technology,Applications,Classroom Tools,E00070,5,4,4,4,4,9
+R000045,2023-H1,2023-04-20,E00111,Technology,Applications,Classroom Tools,E00108,4,3,5,4,3,8
+R000046,2023-H1,2023-04-20,E00114,Technology,Applications,Classroom Tools,E00108,5,5,4,4,5,9
+R000047,2023-H1,2023-04-20,E00119,Technology,Data,Data Engineering,E00118,4,3,3,3,3,8
+R000048,2023-H1,2023-04-20,E00120,Technology,Data,Data Engineering,E00118,4,3,2,2,4,5
+R000049,2023-H1,2023-04-20,E00121,Technology,Data,Data Engineering,E00118,3,4,2,4,3,5
+R000050,2023-H1,2023-04-20,E00123,Technology,Data,Data Engineering,E00118,3,4,3,4,4,7
+R000051,2023-H1,2023-04-20,E00124,Technology,Data,Data Engineering,E00118,5,3,4,3,4,10
+R000052,2023-H1,2023-04-20,E00125,Technology,Data,Data Engineering,E00118,3,4,4,3,5,8
+R000053,2023-H1,2023-04-20,E00128,Technology,Data,Data Engineering,E00118,5,4,5,4,4,9
+R000054,2023-H1,2023-04-20,E00132,Technology,Data,Data Engineering,E00118,4,3,3,3,3,9
+R000055,2023-H1,2023-04-20,E00135,Technology,Data,Learning Insights,E00117,3,2,3,3,4,5
+R000056,2023-H1,2023-04-20,E00146,Technology,Data,Learning Insights,E00135,4,5,4,3,4,7
+R000057,2023-H1,2023-04-20,E00153,Technology,Data,Learning Insights,E00135,4,3,5,3,3,5
+R000058,2023-H1,2023-04-20,E00154,Technology,Data,Learning Insights,E00135,5,5,3,3,4,10
+R000059,2023-H1,2023-04-20,E00161,Learner Success,Coaching,Onboarding Coaches,E00160,5,4,4,4,3,10
+R000060,2023-H1,2023-04-20,E00162,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,3,5,4,6
+R000061,2023-H1,2023-04-20,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,3,4,3,6
+R000062,2023-H1,2023-04-20,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,5,4,4,10
+R000063,2023-H1,2023-04-20,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,5,2,4,4,3,10
+R000064,2023-H1,2023-04-20,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,5,3,3,4,3,10
+R000065,2023-H1,2023-04-20,E00172,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,4,4,4,9
+R000066,2023-H1,2023-04-20,E00175,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,3,3,3,8
+R000067,2023-H1,2023-04-20,E00176,Learner Success,Coaching,Onboarding Coaches,E00161,5,3,4,3,5,10
+R000068,2023-H1,2023-04-20,E00179,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,4,5,4,6
+R000069,2023-H1,2023-04-20,E00180,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,4,5,5,10
+R000070,2023-H1,2023-04-20,E00181,Learner Success,Coaching,Study Coaches,E00160,3,3,3,3,3,6
+R000071,2023-H1,2023-04-20,E00182,Learner Success,Coaching,Study Coaches,E00181,5,5,5,3,5,10
+R000072,2023-H1,2023-04-20,E00183,Learner Success,Coaching,Study Coaches,E00181,3,5,5,5,4,4
+R000073,2023-H1,2023-04-20,E00184,Learner Success,Coaching,Study Coaches,E00181,4,4,4,4,4,7
+R000074,2023-H1,2023-04-20,E00190,Learner Success,Coaching,Study Coaches,E00181,4,2,4,3,3,7
+R000075,2023-H1,2023-04-20,E00194,Learner Success,Coaching,Study Coaches,E00181,3,3,4,4,5,6
+R000076,2023-H1,2023-04-20,E00195,Learner Success,Coaching,Study Coaches,E00181,5,5,4,2,5,10
+R000077,2023-H1,2023-04-20,E00196,Learner Success,Coaching,Study Coaches,E00181,5,3,3,3,3,10
+R000078,2023-H1,2023-04-20,E00200,Learner Success,Coaching,Study Coaches,E00181,5,4,3,3,4,10
+R000079,2023-H1,2023-04-20,E00201,Learner Success,Coaching,Study Coaches,E00181,4,5,4,4,4,7
+R000080,2023-H1,2023-04-20,E00205,Learner Success,Help Desk,Tier A,E00204,4,3,3,4,5,6
+R000081,2023-H1,2023-04-20,E00207,Learner Success,Help Desk,Tier A,E00205,3,4,4,3,4,4
+R000082,2023-H1,2023-04-20,E00209,Learner Success,Help Desk,Tier A,E00205,4,5,4,4,5,7
+R000083,2023-H1,2023-04-20,E00210,Learner Success,Help Desk,Tier A,E00205,5,3,4,3,5,9
+R000084,2023-H1,2023-04-20,E00212,Learner Success,Help Desk,Tier A,E00205,3,3,3,4,4,5
+R000085,2023-H1,2023-04-20,E00213,Learner Success,Help Desk,Tier A,E00205,3,3,3,3,4,7
+R000086,2023-H1,2023-04-20,E00215,Learner Success,Help Desk,Tier A,E00205,3,2,3,3,2,2
+R000087,2023-H1,2023-04-20,E00217,Learner Success,Help Desk,Tier A,E00205,4,3,2,3,3,7
+R000088,2023-H1,2023-04-20,E00219,Learner Success,Help Desk,Tier A,E00205,3,5,3,3,4,5
+R000089,2023-H1,2023-04-20,E00225,Learner Success,Help Desk,Tier A,E00205,2,2,2,3,3,4
+R000090,2023-H1,2023-04-20,E00226,Learner Success,Help Desk,Tier A,E00205,4,4,4,4,4,8
+R000091,2023-H1,2023-04-20,E00227,Learner Success,Help Desk,Tier A,E00205,3,2,2,3,3,4
+R000092,2023-H1,2023-04-20,E00229,Learner Success,Help Desk,Tier A,E00205,4,5,3,2,4,5
+R000093,2023-H1,2023-04-20,E00239,Learner Success,Help Desk,Tier A,E00205,4,3,2,2,2,6
+R000094,2023-H1,2023-04-20,E00241,Learner Success,Help Desk,Tier A,E00205,2,3,4,3,3,1
+R000095,2023-H1,2023-04-20,E00242,Learner Success,Help Desk,Tier A,E00205,4,2,3,3,4,8
+R000096,2023-H1,2023-04-20,E00244,Learner Success,Help Desk,Tier A,E00205,2,2,2,2,3,2
+R000097,2023-H1,2023-04-20,E00247,Learner Success,Help Desk,Tier A,E00205,2,2,2,1,2,3
+R000098,2023-H1,2023-04-20,E00251,Learner Success,Help Desk,Tier B,E00250,3,3,4,4,3,6
+R000099,2023-H1,2023-04-20,E00253,Learner Success,Help Desk,Tier B,E00250,5,3,4,3,5,10
+R000100,2023-H1,2023-04-20,E00256,Learner Success,Help Desk,Tier B,E00250,5,4,4,5,5,10
+R000101,2023-H1,2023-04-20,E00257,Learner Success,Help Desk,Tier B,E00250,5,4,5,5,4,10
+R000102,2023-H1,2023-04-20,E00258,Learner Success,Help Desk,Tier B,E00250,3,3,3,3,4,6
+R000103,2023-H1,2023-04-20,E00261,Learner Success,Help Desk,Tier B,E00250,5,4,4,3,3,10
+R000104,2023-H1,2023-04-20,E00266,Learner Success,Help Desk,Tier B,E00250,3,2,3,4,2,6
+R000105,2023-H1,2023-04-20,E00267,Learner Success,Help Desk,Tier B,E00250,3,4,3,2,4,5
+R000106,2023-H1,2023-04-20,E00273,Learner Success,Help Desk,Tier B,E00250,3,3,3,3,2,6
+R000107,2023-H1,2023-04-20,E00276,Learner Success,Help Desk,Tier B,E00250,2,3,3,2,3,0
+R000108,2023-H1,2023-04-20,E00279,Learner Success,Help Desk,Tier B,E00250,3,4,4,5,3,6
+R000109,2023-H1,2023-04-20,E00282,Partnerships,Institutions,Universities,E00281,3,3,4,4,4,3
+R000110,2023-H1,2023-04-20,E00283,Partnerships,Institutions,Universities,E00282,4,4,5,3,5,9
+R000111,2023-H1,2023-04-20,E00285,Partnerships,Institutions,Universities,E00282,3,3,5,1,3,5
+R000112,2023-H1,2023-04-20,E00287,Partnerships,Institutions,Universities,E00282,4,3,4,3,4,6
+R000113,2023-H1,2023-04-20,E00288,Partnerships,Institutions,Universities,E00282,5,4,5,5,4,10
+R000114,2023-H1,2023-04-20,E00290,Partnerships,Institutions,Corporate Programs,E00281,5,4,4,4,4,10
+R000115,2023-H1,2023-04-20,E00291,Partnerships,Institutions,Corporate Programs,E00290,3,5,4,4,5,7
+R000116,2023-H1,2023-04-20,E00295,Partnerships,Community,Alumni Network,E00294,5,4,5,4,5,10
+R000117,2023-H1,2023-04-20,E00297,Partnerships,Community,Alumni Network,E00295,5,4,4,3,4,10
+R000118,2023-H1,2023-04-20,E00299,Partnerships,Community,Alumni Network,E00295,4,3,5,3,4,8
+R000119,2023-H1,2023-04-20,E00301,Partnerships,Community,Ambassadors,E00300,4,3,4,3,3,6
+R000120,2023-H1,2023-04-20,E00303,Partnerships,Community,Ambassadors,E00300,3,4,4,4,3,6
+R000121,2023-H1,2023-04-20,E00304,Partnerships,Community,Ambassadors,E00300,4,5,4,4,4,8
+R000122,2023-H1,2023-04-20,E00305,Partnerships,Community,Ambassadors,E00300,5,3,3,3,3,9
+R000123,2023-H1,2023-04-20,E00306,Partnerships,Community,Ambassadors,E00300,4,3,3,2,5,7
+R000124,2023-H1,2023-04-20,E00308,Partnerships,Community,Ambassadors,E00300,4,4,5,5,4,9
+R000125,2023-H1,2023-04-20,E00309,Partnerships,Community,Ambassadors,E00300,2,2,3,3,4,1
+R000126,2023-H1,2023-04-20,E00311,Partnerships,Community,Ambassadors,E00300,3,3,4,3,4,5
+R000127,2023-H1,2023-04-20,E00312,Partnerships,Community,Ambassadors,E00300,3,2,2,3,3,5
+R000128,2023-H1,2023-04-20,E00322,Outreach,Brand and Content,Editorial,E00321,5,5,3,3,3,10
+R000129,2023-H1,2023-04-20,E00323,Outreach,Brand and Content,Editorial,E00322,4,4,3,4,3,8
+R000130,2023-H1,2023-04-20,E00327,Outreach,Brand and Content,Editorial,E00322,4,4,2,3,3,8
+R000131,2023-H1,2023-04-20,E00329,Outreach,Brand and Content,Editorial,E00322,4,5,4,3,3,7
+R000132,2023-H1,2023-04-20,E00330,Outreach,Brand and Content,Editorial,E00322,3,3,3,3,3,5
+R000133,2023-H1,2023-04-20,E00333,Outreach,Brand and Content,Campaigns,E00332,3,4,4,3,4,5
+R000134,2023-H1,2023-04-20,E00343,People and Culture,Talent,Recruiting,E00342,5,4,3,4,4,10
+R000135,2023-H1,2023-04-20,E00344,People and Culture,Talent,Recruiting,E00343,4,3,2,4,3,7
+R000136,2023-H1,2023-04-20,E00346,People and Culture,Talent,Recruiting,E00343,3,4,3,5,4,4
+R000137,2023-H1,2023-04-20,E00347,People and Culture,Talent,Recruiting,E00343,4,5,4,2,5,8
+R000138,2023-H1,2023-04-20,E00348,People and Culture,Talent,Recruiting,E00343,3,4,4,3,5,7
+R000139,2023-H1,2023-04-20,E00350,People and Culture,Workplace,Culture and Events,E00349,4,5,3,4,5,7
+R000140,2023-H1,2023-04-20,E00351,People and Culture,Workplace,Culture and Events,E00350,5,4,3,3,4,10
+R000141,2023-H1,2023-04-20,E00352,People and Culture,Workplace,Culture and Events,E00350,4,4,3,3,4,8
+R000142,2023-H1,2023-04-20,E00359,People and Culture,Workplace,Workplace Operations,E00349,5,4,5,4,4,9
+R000143,2023-H1,2023-04-20,E00361,People and Culture,Workplace,Workplace Operations,E00359,3,3,3,3,2,7
+R000144,2023-H1,2023-04-20,E00364,People and Culture,Workplace,Workplace Operations,E00359,4,4,4,4,5,8
+R000145,2023-H1,2023-04-20,E00368,Finance and Legal,Finance,Accounting,E00367,3,5,5,5,4,5
+R000146,2023-H1,2023-04-20,E00369,Finance and Legal,Finance,Accounting,E00368,2,4,5,4,4,2
+R000147,2023-H1,2023-04-20,E00370,Finance and Legal,Finance,Accounting,E00368,4,2,4,3,3,7
+R000148,2023-H1,2023-04-20,E00371,Finance and Legal,Finance,Accounting,E00368,5,4,5,5,5,10
+R000149,2023-H1,2023-04-20,E00372,Finance and Legal,Finance,Accounting,E00368,5,5,5,5,5,10
+R000150,2023-H1,2023-04-20,E00374,Finance and Legal,Finance,Accounting,E00368,4,3,3,4,4,8
+R000151,2023-H1,2023-04-20,E00376,Finance and Legal,Finance,Planning,E00367,4,3,3,3,4,9
+R000152,2023-H1,2023-04-20,E00378,Finance and Legal,Finance,Planning,E00376,4,5,4,3,5,8
+R000153,2023-H1,2023-04-20,E00380,Finance and Legal,Finance,Planning,E00376,3,5,4,5,5,5
+R000154,2023-H1,2023-04-20,E00381,Finance and Legal,Finance,Planning,E00376,5,4,4,2,3,10
+R000155,2023-H1,2023-04-20,E00384,Finance and Legal,Legal,Contracts,E00383,4,3,3,4,3,8
+R000156,2023-H2,2023-10-19,E00004,Learning Experience,Curriculum,Course Design,E00003,4,3,3,3,4,7
+R000157,2023-H2,2023-10-19,E00005,Learning Experience,Curriculum,Course Design,E00004,3,4,3,3,4,6
+R000158,2023-H2,2023-10-19,E00007,Learning Experience,Curriculum,Course Design,E00004,5,4,4,3,4,10
+R000159,2023-H2,2023-10-19,E00012,Learning Experience,Curriculum,Course Design,E00004,3,3,3,2,2,5
+R000160,2023-H2,2023-10-19,E00014,Learning Experience,Curriculum,Assessment Design,E00003,5,5,4,4,5,8
+R000161,2023-H2,2023-10-19,E00015,Learning Experience,Curriculum,Assessment Design,E00014,2,3,4,3,3,3
+R000162,2023-H2,2023-10-19,E00018,Learning Experience,Curriculum,Assessment Design,E00014,4,4,5,5,3,6
+R000163,2023-H2,2023-10-19,E00020,Learning Experience,Curriculum,Assessment Design,E00014,4,3,4,3,3,10
+R000164,2023-H2,2023-10-19,E00021,Learning Experience,Curriculum,Assessment Design,E00014,5,5,4,5,5,10
+R000165,2023-H2,2023-10-19,E00022,Learning Experience,Curriculum,Assessment Design,E00014,3,3,4,3,4,7
+R000166,2023-H2,2023-10-19,E00024,Learning Experience,Curriculum,Assessment Design,E00014,5,5,3,4,4,10
+R000167,2023-H2,2023-10-19,E00029,Learning Experience,Learning Science,Learner Research,E00028,3,3,4,4,4,6
+R000168,2023-H2,2023-10-19,E00030,Learning Experience,Learning Science,Learner Research,E00028,5,3,4,5,4,9
+R000169,2023-H2,2023-10-19,E00031,Learning Experience,Learning Science,Learner Research,E00028,5,4,5,4,4,10
+R000170,2023-H2,2023-10-19,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,5,5,10
+R000171,2023-H2,2023-10-19,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,4,5,4,4,4,9
+R000172,2023-H2,2023-10-19,E00045,Technology,Platform,Core Platform,E00044,3,4,3,4,5,5
+R000173,2023-H2,2023-10-19,E00046,Technology,Platform,Core Platform,E00045,4,3,3,3,4,10
+R000174,2023-H2,2023-10-19,E00048,Technology,Platform,Core Platform,E00045,4,3,3,3,5,7
+R000175,2023-H2,2023-10-19,E00049,Technology,Platform,Core Platform,E00045,3,3,5,3,4,7
+R000176,2023-H2,2023-10-19,E00052,Technology,Platform,Core Platform,E00045,5,4,4,3,5,10
+R000177,2023-H2,2023-10-19,E00053,Technology,Platform,Core Platform,E00045,3,3,4,3,4,5
+R000178,2023-H2,2023-10-19,E00055,Technology,Platform,Cloud Operations,E00044,3,5,3,4,4,5
+R000179,2023-H2,2023-10-19,E00056,Technology,Platform,Cloud Operations,E00055,4,4,5,5,4,7
+R000180,2023-H2,2023-10-19,E00058,Technology,Platform,Cloud Operations,E00055,4,4,5,5,5,7
+R000181,2023-H2,2023-10-19,E00060,Technology,Platform,Cloud Operations,E00055,5,4,4,4,5,10
+R000182,2023-H2,2023-10-19,E00063,Technology,Platform,Cloud Operations,E00055,4,4,4,3,5,9
+R000183,2023-H2,2023-10-19,E00065,Technology,Platform,Cloud Operations,E00055,5,4,5,3,4,9
+R000184,2023-H2,2023-10-19,E00066,Technology,Platform,Cloud Operations,E00055,4,4,4,3,3,10
+R000185,2023-H2,2023-10-19,E00068,Technology,Platform,Cloud Operations,E00055,5,5,4,4,4,9
+R000186,2023-H2,2023-10-19,E00071,Technology,Applications,Web App,E00070,3,4,4,5,5,5
+R000187,2023-H2,2023-10-19,E00072,Technology,Applications,Web App,E00071,5,4,3,4,4,10
+R000188,2023-H2,2023-10-19,E00073,Technology,Applications,Web App,E00071,4,5,5,4,3,8
+R000189,2023-H2,2023-10-19,E00074,Technology,Applications,Web App,E00071,3,4,5,4,5,7
+R000190,2023-H2,2023-10-19,E00076,Technology,Applications,Web App,E00071,3,3,2,5,3,8
+R000191,2023-H2,2023-10-19,E00078,Technology,Applications,Web App,E00071,3,3,3,5,3,7
+R000192,2023-H2,2023-10-19,E00081,Technology,Applications,Web App,E00071,4,1,3,4,4,9
+R000193,2023-H2,2023-10-19,E00083,Technology,Applications,Web App,E00071,4,3,3,3,4,7
+R000194,2023-H2,2023-10-19,E00084,Technology,Applications,Web App,E00071,5,3,4,4,5,10
+R000195,2023-H2,2023-10-19,E00085,Technology,Applications,Web App,E00071,5,5,4,5,5,10
+R000196,2023-H2,2023-10-19,E00086,Technology,Applications,Mobile App,E00070,2,4,4,4,2,1
+R000197,2023-H2,2023-10-19,E00087,Technology,Applications,Mobile App,E00086,2,3,4,4,3,4
+R000198,2023-H2,2023-10-19,E00088,Technology,Applications,Mobile App,E00086,5,3,4,4,4,10
+R000199,2023-H2,2023-10-19,E00092,Technology,Applications,Mobile App,E00086,4,5,4,3,5,8
+R000200,2023-H2,2023-10-19,E00093,Technology,Applications,Mobile App,E00086,4,2,4,4,3,6
+R000201,2023-H2,2023-10-19,E00094,Technology,Applications,Mobile App,E00086,3,4,4,3,3,6
+R000202,2023-H2,2023-10-19,E00096,Technology,Applications,Mobile App,E00086,3,2,2,3,3,2
+R000203,2023-H2,2023-10-19,E00099,Technology,Applications,Mobile App,E00086,4,3,4,4,3,8
+R000204,2023-H2,2023-10-19,E00107,Technology,Applications,Mobile App,E00086,5,3,5,4,5,9
+R000205,2023-H2,2023-10-19,E00108,Technology,Applications,Classroom Tools,E00070,4,4,5,5,5,8
+R000206,2023-H2,2023-10-19,E00109,Technology,Applications,Classroom Tools,E00108,5,4,5,4,5,9
+R000207,2023-H2,2023-10-19,E00111,Technology,Applications,Classroom Tools,E00108,3,3,3,4,5,5
+R000208,2023-H2,2023-10-19,E00114,Technology,Applications,Classroom Tools,E00108,5,5,5,5,4,10
+R000209,2023-H2,2023-10-19,E00119,Technology,Data,Data Engineering,E00118,2,2,3,2,2,2
+R000210,2023-H2,2023-10-19,E00120,Technology,Data,Data Engineering,E00118,4,4,3,3,3,7
+R000211,2023-H2,2023-10-19,E00121,Technology,Data,Data Engineering,E00118,4,5,3,3,5,7
+R000212,2023-H2,2023-10-19,E00123,Technology,Data,Data Engineering,E00118,4,3,4,4,3,8
+R000213,2023-H2,2023-10-19,E00125,Technology,Data,Data Engineering,E00118,5,3,3,4,3,8
+R000214,2023-H2,2023-10-19,E00128,Technology,Data,Data Engineering,E00118,4,4,4,3,4,7
+R000215,2023-H2,2023-10-19,E00132,Technology,Data,Data Engineering,E00118,3,4,3,3,2,6
+R000216,2023-H2,2023-10-19,E00135,Technology,Data,Learning Insights,E00117,4,4,4,2,3,6
+R000217,2023-H2,2023-10-19,E00143,Technology,Data,Learning Insights,E00135,5,5,5,5,5,10
+R000218,2023-H2,2023-10-19,E00144,Technology,Data,Learning Insights,E00135,3,4,4,4,4,3
+R000219,2023-H2,2023-10-19,E00145,Technology,Data,Learning Insights,E00135,5,4,3,4,4,9
+R000220,2023-H2,2023-10-19,E00146,Technology,Data,Learning Insights,E00135,5,2,5,4,3,10
+R000221,2023-H2,2023-10-19,E00152,Technology,Data,Learning Insights,E00135,3,4,3,4,4,5
+R000222,2023-H2,2023-10-19,E00156,Technology,Data,Learning Insights,E00135,3,3,3,3,3,4
+R000223,2023-H2,2023-10-19,E00161,Learner Success,Coaching,Onboarding Coaches,E00160,5,3,4,3,4,9
+R000224,2023-H2,2023-10-19,E00162,Learner Success,Coaching,Onboarding Coaches,E00161,4,5,4,4,4,6
+R000225,2023-H2,2023-10-19,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,4,4,4,7
+R000226,2023-H2,2023-10-19,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,3,3,5,9
+R000227,2023-H2,2023-10-19,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,4,3,3,3
+R000228,2023-H2,2023-10-19,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,4,5,4,4
+R000229,2023-H2,2023-10-19,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,3,4,5,8
+R000230,2023-H2,2023-10-19,E00172,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,5,5,5,4
+R000231,2023-H2,2023-10-19,E00176,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,3,5,4,7
+R000232,2023-H2,2023-10-19,E00179,Learner Success,Coaching,Onboarding Coaches,E00161,5,4,3,5,4,10
+R000233,2023-H2,2023-10-19,E00180,Learner Success,Coaching,Onboarding Coaches,E00161,5,4,5,4,5,8
+R000234,2023-H2,2023-10-19,E00182,Learner Success,Coaching,Study Coaches,E00181,4,3,4,4,5,7
+R000235,2023-H2,2023-10-19,E00183,Learner Success,Coaching,Study Coaches,E00181,3,4,3,3,5,6
+R000236,2023-H2,2023-10-19,E00185,Learner Success,Coaching,Study Coaches,E00181,4,5,4,4,4,8
+R000237,2023-H2,2023-10-19,E00190,Learner Success,Coaching,Study Coaches,E00181,3,3,3,3,4,6
+R000238,2023-H2,2023-10-19,E00194,Learner Success,Coaching,Study Coaches,E00181,2,4,4,2,3,3
+R000239,2023-H2,2023-10-19,E00195,Learner Success,Coaching,Study Coaches,E00181,4,4,4,4,5,8
+R000240,2023-H2,2023-10-19,E00196,Learner Success,Coaching,Study Coaches,E00181,3,3,4,3,4,5
+R000241,2023-H2,2023-10-19,E00198,Learner Success,Coaching,Study Coaches,E00181,3,4,3,5,4,5
+R000242,2023-H2,2023-10-19,E00201,Learner Success,Coaching,Study Coaches,E00181,3,3,3,3,4,5
+R000243,2023-H2,2023-10-19,E00205,Learner Success,Help Desk,Tier A,E00204,4,4,4,3,3,8
+R000244,2023-H2,2023-10-19,E00207,Learner Success,Help Desk,Tier A,E00205,2,3,2,2,4,4
+R000245,2023-H2,2023-10-19,E00209,Learner Success,Help Desk,Tier A,E00205,5,5,2,3,4,10
+R000246,2023-H2,2023-10-19,E00210,Learner Success,Help Desk,Tier A,E00205,4,4,4,5,3,7
+R000247,2023-H2,2023-10-19,E00212,Learner Success,Help Desk,Tier A,E00205,4,3,4,3,5,7
+R000248,2023-H2,2023-10-19,E00213,Learner Success,Help Desk,Tier A,E00205,3,4,4,3,4,5
+R000249,2023-H2,2023-10-19,E00214,Learner Success,Help Desk,Tier A,E00205,3,2,3,2,4,6
+R000250,2023-H2,2023-10-19,E00215,Learner Success,Help Desk,Tier A,E00205,3,3,4,3,4,5
+R000251,2023-H2,2023-10-19,E00217,Learner Success,Help Desk,Tier A,E00205,3,4,4,4,5,7
+R000252,2023-H2,2023-10-19,E00219,Learner Success,Help Desk,Tier A,E00205,4,3,4,3,4,9
+R000253,2023-H2,2023-10-19,E00224,Learner Success,Help Desk,Tier A,E00205,3,4,4,2,4,6
+R000254,2023-H2,2023-10-19,E00226,Learner Success,Help Desk,Tier A,E00205,5,4,2,4,3,8
+R000255,2023-H2,2023-10-19,E00228,Learner Success,Help Desk,Tier A,E00205,3,2,3,3,4,5
+R000256,2023-H2,2023-10-19,E00233,Learner Success,Help Desk,Tier A,E00205,4,4,4,3,4,10
+R000257,2023-H2,2023-10-19,E00241,Learner Success,Help Desk,Tier A,E00205,2,5,4,3,2,3
+R000258,2023-H2,2023-10-19,E00242,Learner Success,Help Desk,Tier A,E00205,4,4,4,3,4,8
+R000259,2023-H2,2023-10-19,E00247,Learner Success,Help Desk,Tier A,E00205,2,3,3,3,5,3
+R000260,2023-H2,2023-10-19,E00250,Learner Success,Help Desk,Tier B,E00204,4,3,4,2,3,7
+R000261,2023-H2,2023-10-19,E00251,Learner Success,Help Desk,Tier B,E00250,4,4,5,3,3,9
+R000262,2023-H2,2023-10-19,E00253,Learner Success,Help Desk,Tier B,E00250,4,4,3,4,5,8
+R000263,2023-H2,2023-10-19,E00256,Learner Success,Help Desk,Tier B,E00250,4,5,5,4,4,8
+R000264,2023-H2,2023-10-19,E00258,Learner Success,Help Desk,Tier B,E00250,3,4,4,3,4,5
+R000265,2023-H2,2023-10-19,E00261,Learner Success,Help Desk,Tier B,E00250,5,3,3,4,4,8
+R000266,2023-H2,2023-10-19,E00266,Learner Success,Help Desk,Tier B,E00250,3,3,2,3,2,5
+R000267,2023-H2,2023-10-19,E00282,Partnerships,Institutions,Universities,E00281,3,4,4,3,4,4
+R000268,2023-H2,2023-10-19,E00283,Partnerships,Institutions,Universities,E00282,4,3,4,5,4,7
+R000269,2023-H2,2023-10-19,E00285,Partnerships,Institutions,Universities,E00282,5,5,4,4,5,10
+R000270,2023-H2,2023-10-19,E00287,Partnerships,Institutions,Universities,E00282,4,4,4,4,4,8
+R000271,2023-H2,2023-10-19,E00288,Partnerships,Institutions,Universities,E00282,5,5,5,4,5,10
+R000272,2023-H2,2023-10-19,E00290,Partnerships,Institutions,Corporate Programs,E00281,4,4,4,4,4,8
+R000273,2023-H2,2023-10-19,E00291,Partnerships,Institutions,Corporate Programs,E00290,2,3,5,3,3,2
+R000274,2023-H2,2023-10-19,E00295,Partnerships,Community,Alumni Network,E00294,5,4,5,3,4,10
+R000275,2023-H2,2023-10-19,E00297,Partnerships,Community,Alumni Network,E00295,5,4,5,5,4,10
+R000276,2023-H2,2023-10-19,E00299,Partnerships,Community,Alumni Network,E00295,5,4,5,4,4,10
+R000277,2023-H2,2023-10-19,E00301,Partnerships,Community,Ambassadors,E00300,2,4,4,4,3,1
+R000278,2023-H2,2023-10-19,E00302,Partnerships,Community,Ambassadors,E00300,4,3,2,3,3,4
+R000279,2023-H2,2023-10-19,E00303,Partnerships,Community,Ambassadors,E00300,4,4,4,5,3,10
+R000280,2023-H2,2023-10-19,E00304,Partnerships,Community,Ambassadors,E00300,4,5,4,3,4,6
+R000281,2023-H2,2023-10-19,E00306,Partnerships,Community,Ambassadors,E00300,5,5,3,4,2,10
+R000282,2023-H2,2023-10-19,E00308,Partnerships,Community,Ambassadors,E00300,4,4,4,3,4,8
+R000283,2023-H2,2023-10-19,E00311,Partnerships,Community,Ambassadors,E00300,4,3,4,3,3,5
+R000284,2023-H2,2023-10-19,E00312,Partnerships,Community,Ambassadors,E00300,3,3,3,3,2,7
+R000285,2023-H2,2023-10-19,E00314,Partnerships,Community,Ambassadors,E00300,3,2,3,3,3,4
+R000286,2023-H2,2023-10-19,E00322,Outreach,Brand and Content,Editorial,E00321,4,3,4,5,4,6
+R000287,2023-H2,2023-10-19,E00323,Outreach,Brand and Content,Editorial,E00322,5,4,5,3,3,8
+R000288,2023-H2,2023-10-19,E00324,Outreach,Brand and Content,Editorial,E00322,4,5,3,3,5,8
+R000289,2023-H2,2023-10-19,E00325,Outreach,Brand and Content,Editorial,E00322,4,5,4,3,5,6
+R000290,2023-H2,2023-10-19,E00327,Outreach,Brand and Content,Editorial,E00322,4,3,3,4,5,4
+R000291,2023-H2,2023-10-19,E00329,Outreach,Brand and Content,Editorial,E00322,3,3,3,2,3,4
+R000292,2023-H2,2023-10-19,E00333,Outreach,Brand and Content,Campaigns,E00332,5,4,3,3,3,9
+R000293,2023-H2,2023-10-19,E00335,Outreach,Brand and Content,Campaigns,E00332,5,5,5,4,5,10
+R000294,2023-H2,2023-10-19,E00336,Outreach,Brand and Content,Campaigns,E00332,4,5,4,5,5,7
+R000295,2023-H2,2023-10-19,E00339,Outreach,Brand and Content,Campaigns,E00332,5,4,5,5,4,8
+R000296,2023-H2,2023-10-19,E00343,People and Culture,Talent,Recruiting,E00342,5,4,5,4,5,9
+R000297,2023-H2,2023-10-19,E00344,People and Culture,Talent,Recruiting,E00343,3,3,5,4,4,5
+R000298,2023-H2,2023-10-19,E00346,People and Culture,Talent,Recruiting,E00343,5,4,5,4,3,10
+R000299,2023-H2,2023-10-19,E00347,People and Culture,Talent,Recruiting,E00343,5,5,3,4,5,9
+R000300,2023-H2,2023-10-19,E00348,People and Culture,Talent,Recruiting,E00343,5,4,4,3,5,7
+R000301,2023-H2,2023-10-19,E00350,People and Culture,Workplace,Culture and Events,E00349,5,4,5,5,3,9
+R000302,2023-H2,2023-10-19,E00352,People and Culture,Workplace,Culture and Events,E00350,3,3,3,4,3,6
+R000303,2023-H2,2023-10-19,E00355,People and Culture,Workplace,Culture and Events,E00350,4,4,4,3,3,4
+R000304,2023-H2,2023-10-19,E00358,People and Culture,Workplace,Culture and Events,E00350,5,5,4,4,5,10
+R000305,2023-H2,2023-10-19,E00359,People and Culture,Workplace,Workplace Operations,E00349,5,4,4,5,5,8
+R000306,2023-H2,2023-10-19,E00361,People and Culture,Workplace,Workplace Operations,E00359,4,4,3,3,4,9
+R000307,2023-H2,2023-10-19,E00364,People and Culture,Workplace,Workplace Operations,E00359,4,2,4,4,4,9
+R000308,2023-H2,2023-10-19,E00368,Finance and Legal,Finance,Accounting,E00367,4,3,4,4,5,9
+R000309,2023-H2,2023-10-19,E00369,Finance and Legal,Finance,Accounting,E00368,4,4,5,3,5,8
+R000310,2023-H2,2023-10-19,E00370,Finance and Legal,Finance,Accounting,E00368,3,5,4,4,3,4
+R000311,2023-H2,2023-10-19,E00371,Finance and Legal,Finance,Accounting,E00368,3,5,5,4,3,6
+R000312,2023-H2,2023-10-19,E00372,Finance and Legal,Finance,Accounting,E00368,4,4,4,4,4,9
+R000313,2023-H2,2023-10-19,E00376,Finance and Legal,Finance,Planning,E00367,2,3,4,4,3,2
+R000314,2023-H2,2023-10-19,E00378,Finance and Legal,Finance,Planning,E00376,4,4,4,4,4,7
+R000315,2023-H2,2023-10-19,E00379,Finance and Legal,Finance,Planning,E00376,4,4,3,4,4,6
+R000316,2023-H2,2023-10-19,E00380,Finance and Legal,Finance,Planning,E00376,5,5,3,5,3,10
+R000317,2023-H2,2023-10-19,E00381,Finance and Legal,Finance,Planning,E00376,4,4,4,3,4,9
+R000318,2023-H2,2023-10-19,E00384,Finance and Legal,Legal,Contracts,E00383,5,5,4,4,4,9
+R000319,2024-H1,2024-04-18,E00004,Learning Experience,Curriculum,Course Design,E00003,5,5,4,4,5,8
+R000320,2024-H1,2024-04-18,E00005,Learning Experience,Curriculum,Course Design,E00004,4,3,3,4,2,6
+R000321,2024-H1,2024-04-18,E00015,Learning Experience,Curriculum,Assessment Design,E00014,4,3,3,3,4,7
+R000322,2024-H1,2024-04-18,E00018,Learning Experience,Curriculum,Assessment Design,E00014,5,4,2,4,4,10
+R000323,2024-H1,2024-04-18,E00019,Learning Experience,Curriculum,Assessment Design,E00014,5,3,5,4,3,8
+R000324,2024-H1,2024-04-18,E00020,Learning Experience,Curriculum,Assessment Design,E00014,4,4,5,3,4,8
+R000325,2024-H1,2024-04-18,E00021,Learning Experience,Curriculum,Assessment Design,E00014,4,5,2,5,4,5
+R000326,2024-H1,2024-04-18,E00022,Learning Experience,Curriculum,Assessment Design,E00014,4,4,4,3,3,9
+R000327,2024-H1,2024-04-18,E00029,Learning Experience,Learning Science,Learner Research,E00028,3,3,4,3,3,4
+R000328,2024-H1,2024-04-18,E00030,Learning Experience,Learning Science,Learner Research,E00028,5,4,5,4,5,9
+R000329,2024-H1,2024-04-18,E00031,Learning Experience,Learning Science,Learner Research,E00028,5,4,3,4,5,10
+R000330,2024-H1,2024-04-18,E00033,Learning Experience,Learning Science,Efficacy Studies,E00027,4,5,3,4,3,7
+R000331,2024-H1,2024-04-18,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,5,5,10
+R000332,2024-H1,2024-04-18,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,4,4,4,9
+R000333,2024-H1,2024-04-18,E00045,Technology,Platform,Core Platform,E00044,4,4,4,4,4,6
+R000334,2024-H1,2024-04-18,E00046,Technology,Platform,Core Platform,E00045,4,4,4,3,3,7
+R000335,2024-H1,2024-04-18,E00048,Technology,Platform,Core Platform,E00045,4,4,4,4,4,5
+R000336,2024-H1,2024-04-18,E00049,Technology,Platform,Core Platform,E00045,2,4,3,3,4,2
+R000337,2024-H1,2024-04-18,E00052,Technology,Platform,Core Platform,E00045,4,5,4,3,4,7
+R000338,2024-H1,2024-04-18,E00054,Technology,Platform,Core Platform,E00045,5,4,5,5,5,10
+R000339,2024-H1,2024-04-18,E00055,Technology,Platform,Cloud Operations,E00044,4,4,5,4,5,7
+R000340,2024-H1,2024-04-18,E00056,Technology,Platform,Cloud Operations,E00055,4,4,4,5,5,6
+R000341,2024-H1,2024-04-18,E00060,Technology,Platform,Cloud Operations,E00055,3,3,3,5,3,6
+R000342,2024-H1,2024-04-18,E00063,Technology,Platform,Cloud Operations,E00055,4,5,5,4,5,8
+R000343,2024-H1,2024-04-18,E00065,Technology,Platform,Cloud Operations,E00055,3,5,3,3,3,4
+R000344,2024-H1,2024-04-18,E00066,Technology,Platform,Cloud Operations,E00055,5,4,3,4,4,10
+R000345,2024-H1,2024-04-18,E00068,Technology,Platform,Cloud Operations,E00055,5,2,4,3,5,9
+R000346,2024-H1,2024-04-18,E00071,Technology,Applications,Web App,E00070,5,4,4,3,4,10
+R000347,2024-H1,2024-04-18,E00072,Technology,Applications,Web App,E00071,5,5,5,4,5,10
+R000348,2024-H1,2024-04-18,E00073,Technology,Applications,Web App,E00071,5,4,3,3,5,10
+R000349,2024-H1,2024-04-18,E00074,Technology,Applications,Web App,E00071,4,4,4,4,4,8
+R000350,2024-H1,2024-04-18,E00076,Technology,Applications,Web App,E00071,3,5,4,4,3,5
+R000351,2024-H1,2024-04-18,E00078,Technology,Applications,Web App,E00071,3,4,2,4,5,6
+R000352,2024-H1,2024-04-18,E00079,Technology,Applications,Web App,E00071,5,4,4,3,4,10
+R000353,2024-H1,2024-04-18,E00083,Technology,Applications,Web App,E00071,4,4,4,4,3,8
+R000354,2024-H1,2024-04-18,E00084,Technology,Applications,Web App,E00071,5,4,3,5,5,10
+R000355,2024-H1,2024-04-18,E00086,Technology,Applications,Mobile App,E00070,3,3,4,3,3,7
+R000356,2024-H1,2024-04-18,E00087,Technology,Applications,Mobile App,E00086,3,4,5,5,4,8
+R000357,2024-H1,2024-04-18,E00088,Technology,Applications,Mobile App,E00086,4,5,4,4,5,8
+R000358,2024-H1,2024-04-18,E00092,Technology,Applications,Mobile App,E00086,5,5,3,4,4,10
+R000359,2024-H1,2024-04-18,E00093,Technology,Applications,Mobile App,E00086,5,4,2,3,5,9
+R000360,2024-H1,2024-04-18,E00094,Technology,Applications,Mobile App,E00086,3,3,4,2,4,5
+R000361,2024-H1,2024-04-18,E00096,Technology,Applications,Mobile App,E00086,3,3,2,3,4,6
+R000362,2024-H1,2024-04-18,E00099,Technology,Applications,Mobile App,E00086,4,3,4,4,4,6
+R000363,2024-H1,2024-04-18,E00102,Technology,Applications,Mobile App,E00086,3,5,5,2,5,2
+R000364,2024-H1,2024-04-18,E00107,Technology,Applications,Mobile App,E00086,4,4,4,3,4,8
+R000365,2024-H1,2024-04-18,E00108,Technology,Applications,Classroom Tools,E00070,5,3,5,4,4,10
+R000366,2024-H1,2024-04-18,E00109,Technology,Applications,Classroom Tools,E00108,4,4,4,3,4,9
+R000367,2024-H1,2024-04-18,E00110,Technology,Applications,Classroom Tools,E00108,4,4,4,4,4,7
+R000368,2024-H1,2024-04-18,E00111,Technology,Applications,Classroom Tools,E00108,4,4,2,4,3,7
+R000369,2024-H1,2024-04-18,E00119,Technology,Data,Data Engineering,E00118,4,3,4,2,4,6
+R000370,2024-H1,2024-04-18,E00120,Technology,Data,Data Engineering,E00118,4,3,3,4,5,10
+R000371,2024-H1,2024-04-18,E00121,Technology,Data,Data Engineering,E00118,4,3,4,2,3,9
+R000372,2024-H1,2024-04-18,E00123,Technology,Data,Data Engineering,E00118,4,4,4,4,5,7
+R000373,2024-H1,2024-04-18,E00124,Technology,Data,Data Engineering,E00118,4,4,4,4,4,8
+R000374,2024-H1,2024-04-18,E00125,Technology,Data,Data Engineering,E00118,5,4,2,3,4,8
+R000375,2024-H1,2024-04-18,E00130,Technology,Data,Data Engineering,E00118,4,5,5,4,4,7
+R000376,2024-H1,2024-04-18,E00132,Technology,Data,Data Engineering,E00118,5,4,4,3,3,9
+R000377,2024-H1,2024-04-18,E00135,Technology,Data,Learning Insights,E00117,4,4,3,3,4,9
+R000378,2024-H1,2024-04-18,E00136,Technology,Data,Learning Insights,E00135,4,5,4,4,5,7
+R000379,2024-H1,2024-04-18,E00144,Technology,Data,Learning Insights,E00135,2,4,2,2,3,4
+R000380,2024-H1,2024-04-18,E00145,Technology,Data,Learning Insights,E00135,4,4,5,5,5,7
+R000381,2024-H1,2024-04-18,E00152,Technology,Data,Learning Insights,E00135,3,3,3,3,3,5
+R000382,2024-H1,2024-04-18,E00158,Technology,Data,Learning Insights,E00135,4,4,2,4,3,7
+R000383,2024-H1,2024-04-18,E00162,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,3,4,4,6
+R000384,2024-H1,2024-04-18,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,5,4,4,7
+R000385,2024-H1,2024-04-18,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,4,5,4,4,3,7
+R000386,2024-H1,2024-04-18,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,4,3,3,9
+R000387,2024-H1,2024-04-18,E00169,Learner Success,Coaching,Onboarding Coaches,E00161,3,5,5,4,4,6
+R000388,2024-H1,2024-04-18,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,4,4,5,5
+R000389,2024-H1,2024-04-18,E00172,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,4,2,4,5
+R000390,2024-H1,2024-04-18,E00179,Learner Success,Coaching,Onboarding Coaches,E00161,4,5,3,5,4,7
+R000391,2024-H1,2024-04-18,E00180,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,5,4,5,8
+R000392,2024-H1,2024-04-18,E00181,Learner Success,Coaching,Study Coaches,E00160,5,3,4,4,5,10
+R000393,2024-H1,2024-04-18,E00183,Learner Success,Coaching,Study Coaches,E00181,4,3,2,4,3,7
+R000394,2024-H1,2024-04-18,E00184,Learner Success,Coaching,Study Coaches,E00181,4,5,5,3,5,7
+R000395,2024-H1,2024-04-18,E00185,Learner Success,Coaching,Study Coaches,E00181,3,3,4,2,3,5
+R000396,2024-H1,2024-04-18,E00186,Learner Success,Coaching,Study Coaches,E00181,4,3,4,4,3,5
+R000397,2024-H1,2024-04-18,E00190,Learner Success,Coaching,Study Coaches,E00181,3,3,2,3,2,5
+R000398,2024-H1,2024-04-18,E00192,Learner Success,Coaching,Study Coaches,E00181,5,4,5,4,3,9
+R000399,2024-H1,2024-04-18,E00198,Learner Success,Coaching,Study Coaches,E00181,3,4,4,4,4,5
+R000400,2024-H1,2024-04-18,E00201,Learner Success,Coaching,Study Coaches,E00181,3,4,4,3,3,4
+R000401,2024-H1,2024-04-18,E00205,Learner Success,Help Desk,Tier A,E00204,4,4,3,4,3,8
+R000402,2024-H1,2024-04-18,E00207,Learner Success,Help Desk,Tier A,E00205,1,3,3,3,4,2
+R000403,2024-H1,2024-04-18,E00208,Learner Success,Help Desk,Tier A,E00205,2,4,3,4,4,5
+R000404,2024-H1,2024-04-18,E00209,Learner Success,Help Desk,Tier A,E00205,3,5,5,4,5,7
+R000405,2024-H1,2024-04-18,E00210,Learner Success,Help Desk,Tier A,E00205,5,3,4,5,4,10
+R000406,2024-H1,2024-04-18,E00211,Learner Success,Help Desk,Tier A,E00205,4,3,4,4,4,6
+R000407,2024-H1,2024-04-18,E00212,Learner Success,Help Desk,Tier A,E00205,4,2,3,3,4,6
+R000408,2024-H1,2024-04-18,E00213,Learner Success,Help Desk,Tier A,E00205,4,5,3,4,3,8
+R000409,2024-H1,2024-04-18,E00214,Learner Success,Help Desk,Tier A,E00205,3,3,3,2,2,7
+R000410,2024-H1,2024-04-18,E00215,Learner Success,Help Desk,Tier A,E00205,4,3,4,4,4,7
+R000411,2024-H1,2024-04-18,E00217,Learner Success,Help Desk,Tier A,E00205,4,3,3,5,3,7
+R000412,2024-H1,2024-04-18,E00226,Learner Success,Help Desk,Tier A,E00205,3,3,4,5,4,5
+R000413,2024-H1,2024-04-18,E00233,Learner Success,Help Desk,Tier A,E00205,5,4,5,5,5,10
+R000414,2024-H1,2024-04-18,E00234,Learner Success,Help Desk,Tier A,E00205,3,3,1,2,3,3
+R000415,2024-H1,2024-04-18,E00238,Learner Success,Help Desk,Tier A,E00205,3,4,5,4,5,3
+R000416,2024-H1,2024-04-18,E00241,Learner Success,Help Desk,Tier A,E00205,3,3,3,2,3,7
+R000417,2024-H1,2024-04-18,E00249,Learner Success,Help Desk,Tier A,E00205,4,4,3,5,3,8
+R000418,2024-H1,2024-04-18,E00250,Learner Success,Help Desk,Tier B,E00204,3,5,4,4,2,6
+R000419,2024-H1,2024-04-18,E00251,Learner Success,Help Desk,Tier B,E00250,2,3,3,4,5,2
+R000420,2024-H1,2024-04-18,E00253,Learner Success,Help Desk,Tier B,E00250,4,4,5,4,3,8
+R000421,2024-H1,2024-04-18,E00255,Learner Success,Help Desk,Tier B,E00250,3,4,4,3,3,5
+R000422,2024-H1,2024-04-18,E00256,Learner Success,Help Desk,Tier B,E00250,5,5,4,4,5,10
+R000423,2024-H1,2024-04-18,E00257,Learner Success,Help Desk,Tier B,E00250,5,4,5,5,5,9
+R000424,2024-H1,2024-04-18,E00258,Learner Success,Help Desk,Tier B,E00250,4,2,4,5,3,5
+R000425,2024-H1,2024-04-18,E00266,Learner Success,Help Desk,Tier B,E00250,3,3,2,3,3,5
+R000426,2024-H1,2024-04-18,E00272,Learner Success,Help Desk,Tier B,E00250,5,4,5,5,5,10
+R000427,2024-H1,2024-04-18,E00283,Partnerships,Institutions,Universities,E00282,5,5,3,3,5,10
+R000428,2024-H1,2024-04-18,E00284,Partnerships,Institutions,Universities,E00282,3,4,5,5,3,4
+R000429,2024-H1,2024-04-18,E00285,Partnerships,Institutions,Universities,E00282,4,3,3,3,3,7
+R000430,2024-H1,2024-04-18,E00287,Partnerships,Institutions,Universities,E00282,4,3,3,4,4,7
+R000431,2024-H1,2024-04-18,E00288,Partnerships,Institutions,Universities,E00282,5,5,4,4,5,9
+R000432,2024-H1,2024-04-18,E00290,Partnerships,Institutions,Corporate Programs,E00281,4,4,4,5,4,8
+R000433,2024-H1,2024-04-18,E00291,Partnerships,Institutions,Corporate Programs,E00290,5,3,4,3,2,10
+R000434,2024-H1,2024-04-18,E00295,Partnerships,Community,Alumni Network,E00294,5,5,3,4,5,10
+R000435,2024-H1,2024-04-18,E00296,Partnerships,Community,Alumni Network,E00295,4,4,3,4,3,7
+R000436,2024-H1,2024-04-18,E00297,Partnerships,Community,Alumni Network,E00295,4,4,5,5,4,7
+R000437,2024-H1,2024-04-18,E00299,Partnerships,Community,Alumni Network,E00295,5,5,4,4,5,9
+R000438,2024-H1,2024-04-18,E00301,Partnerships,Community,Ambassadors,E00300,4,3,4,3,4,7
+R000439,2024-H1,2024-04-18,E00302,Partnerships,Community,Ambassadors,E00300,4,2,4,3,2,5
+R000440,2024-H1,2024-04-18,E00304,Partnerships,Community,Ambassadors,E00300,4,5,4,4,4,6
+R000441,2024-H1,2024-04-18,E00305,Partnerships,Community,Ambassadors,E00300,3,4,3,2,3,5
+R000442,2024-H1,2024-04-18,E00306,Partnerships,Community,Ambassadors,E00300,4,2,3,4,5,7
+R000443,2024-H1,2024-04-18,E00307,Partnerships,Community,Ambassadors,E00300,4,3,3,3,4,8
+R000444,2024-H1,2024-04-18,E00308,Partnerships,Community,Ambassadors,E00300,4,3,2,4,3,6
+R000445,2024-H1,2024-04-18,E00311,Partnerships,Community,Ambassadors,E00300,4,4,3,3,4,7
+R000446,2024-H1,2024-04-18,E00312,Partnerships,Community,Ambassadors,E00300,3,3,4,4,2,6
+R000447,2024-H1,2024-04-18,E00314,Partnerships,Community,Ambassadors,E00300,4,3,2,4,4,8
+R000448,2024-H1,2024-04-18,E00322,Outreach,Brand and Content,Editorial,E00321,5,3,5,4,4,9
+R000449,2024-H1,2024-04-18,E00323,Outreach,Brand and Content,Editorial,E00322,3,4,4,5,4,5
+R000450,2024-H1,2024-04-18,E00324,Outreach,Brand and Content,Editorial,E00322,4,4,4,5,4,7
+R000451,2024-H1,2024-04-18,E00325,Outreach,Brand and Content,Editorial,E00322,2,4,3,5,4,0
+R000452,2024-H1,2024-04-18,E00327,Outreach,Brand and Content,Editorial,E00322,4,4,5,4,3,7
+R000453,2024-H1,2024-04-18,E00333,Outreach,Brand and Content,Campaigns,E00332,4,3,3,4,3,8
+R000454,2024-H1,2024-04-18,E00335,Outreach,Brand and Content,Campaigns,E00332,4,4,4,5,4,8
+R000455,2024-H1,2024-04-18,E00336,Outreach,Brand and Content,Campaigns,E00332,5,5,5,4,5,10
+R000456,2024-H1,2024-04-18,E00343,People and Culture,Talent,Recruiting,E00342,4,4,4,5,5,7
+R000457,2024-H1,2024-04-18,E00346,People and Culture,Talent,Recruiting,E00343,5,4,5,4,5,10
+R000458,2024-H1,2024-04-18,E00347,People and Culture,Talent,Recruiting,E00343,4,4,5,4,4,7
+R000459,2024-H1,2024-04-18,E00350,People and Culture,Workplace,Culture and Events,E00349,3,3,4,5,5,5
+R000460,2024-H1,2024-04-18,E00351,People and Culture,Workplace,Culture and Events,E00350,4,2,4,2,4,7
+R000461,2024-H1,2024-04-18,E00352,People and Culture,Workplace,Culture and Events,E00350,5,4,5,4,4,10
+R000462,2024-H1,2024-04-18,E00355,People and Culture,Workplace,Culture and Events,E00350,4,3,3,5,4,8
+R000463,2024-H1,2024-04-18,E00358,People and Culture,Workplace,Culture and Events,E00350,5,5,4,4,5,10
+R000464,2024-H1,2024-04-18,E00359,People and Culture,Workplace,Workplace Operations,E00349,5,5,4,4,3,9
+R000465,2024-H1,2024-04-18,E00361,People and Culture,Workplace,Workplace Operations,E00359,1,4,4,4,2,1
+R000466,2024-H1,2024-04-18,E00368,Finance and Legal,Finance,Accounting,E00367,4,4,5,4,5,8
+R000467,2024-H1,2024-04-18,E00370,Finance and Legal,Finance,Accounting,E00368,4,5,3,4,4,7
+R000468,2024-H1,2024-04-18,E00371,Finance and Legal,Finance,Accounting,E00368,5,4,5,5,5,10
+R000469,2024-H1,2024-04-18,E00372,Finance and Legal,Finance,Accounting,E00368,4,5,4,5,5,6
+R000470,2024-H1,2024-04-18,E00376,Finance and Legal,Finance,Planning,E00367,5,5,3,4,4,9
+R000471,2024-H1,2024-04-18,E00378,Finance and Legal,Finance,Planning,E00376,4,4,3,3,3,9
+R000472,2024-H1,2024-04-18,E00379,Finance and Legal,Finance,Planning,E00376,5,5,4,5,4,10
+R000473,2024-H1,2024-04-18,E00380,Finance and Legal,Finance,Planning,E00376,5,4,4,5,4,10
+R000474,2024-H1,2024-04-18,E00381,Finance and Legal,Finance,Planning,E00376,5,5,5,4,3,9
+R000475,2024-H1,2024-04-18,E00384,Finance and Legal,Legal,Contracts,E00383,4,4,4,5,3,8
+R000476,2024-H1,2024-04-18,E00386,Finance and Legal,Legal,Contracts,E00384,3,3,3,4,3,3
+R000477,2024-H2,2024-10-17,E00005,Learning Experience,Curriculum,Course Design,E00004,3,3,4,2,2,4
+R000478,2024-H2,2024-10-17,E00006,Learning Experience,Curriculum,Course Design,E00004,5,5,5,3,4,10
+R000479,2024-H2,2024-10-17,E00007,Learning Experience,Curriculum,Course Design,E00004,5,5,4,4,5,8
+R000480,2024-H2,2024-10-17,E00009,Learning Experience,Curriculum,Course Design,E00004,5,4,4,3,2,10
+R000481,2024-H2,2024-10-17,E00014,Learning Experience,Curriculum,Assessment Design,E00003,5,5,5,5,5,10
+R000482,2024-H2,2024-10-17,E00018,Learning Experience,Curriculum,Assessment Design,E00014,4,4,5,5,4,8
+R000483,2024-H2,2024-10-17,E00019,Learning Experience,Curriculum,Assessment Design,E00014,3,4,4,3,4,4
+R000484,2024-H2,2024-10-17,E00022,Learning Experience,Curriculum,Assessment Design,E00014,4,5,3,4,3,7
+R000485,2024-H2,2024-10-17,E00029,Learning Experience,Learning Science,Learner Research,E00028,3,3,3,3,3,6
+R000486,2024-H2,2024-10-17,E00030,Learning Experience,Learning Science,Learner Research,E00028,4,3,5,4,3,6
+R000487,2024-H2,2024-10-17,E00031,Learning Experience,Learning Science,Learner Research,E00028,5,4,4,3,3,10
+R000488,2024-H2,2024-10-17,E00033,Learning Experience,Learning Science,Efficacy Studies,E00027,4,4,4,4,3,9
+R000489,2024-H2,2024-10-17,E00034,Learning Experience,Learning Science,Efficacy Studies,E00033,4,4,5,4,5,7
+R000490,2024-H2,2024-10-17,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,4,5,10
+R000491,2024-H2,2024-10-17,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,3,4,10
+R000492,2024-H2,2024-10-17,E00045,Technology,Platform,Core Platform,E00044,4,4,5,4,3,9
+R000493,2024-H2,2024-10-17,E00047,Technology,Platform,Core Platform,E00045,5,5,5,5,5,10
+R000494,2024-H2,2024-10-17,E00048,Technology,Platform,Core Platform,E00045,3,4,3,3,4,5
+R000495,2024-H2,2024-10-17,E00049,Technology,Platform,Core Platform,E00045,4,4,3,4,3,7
+R000496,2024-H2,2024-10-17,E00052,Technology,Platform,Core Platform,E00045,4,3,4,5,3,6
+R000497,2024-H2,2024-10-17,E00054,Technology,Platform,Core Platform,E00045,5,5,4,4,5,10
+R000498,2024-H2,2024-10-17,E00055,Technology,Platform,Cloud Operations,E00044,5,5,4,4,4,9
+R000499,2024-H2,2024-10-17,E00056,Technology,Platform,Cloud Operations,E00055,5,5,5,4,5,10
+R000500,2024-H2,2024-10-17,E00058,Technology,Platform,Cloud Operations,E00055,5,4,4,3,3,9
+R000501,2024-H2,2024-10-17,E00060,Technology,Platform,Cloud Operations,E00055,4,3,4,4,5,9
+R000502,2024-H2,2024-10-17,E00063,Technology,Platform,Cloud Operations,E00055,4,4,4,5,4,7
+R000503,2024-H2,2024-10-17,E00065,Technology,Platform,Cloud Operations,E00055,5,4,5,3,3,10
+R000504,2024-H2,2024-10-17,E00066,Technology,Platform,Cloud Operations,E00055,3,4,4,4,5,4
+R000505,2024-H2,2024-10-17,E00071,Technology,Applications,Web App,E00070,5,3,4,4,3,9
+R000506,2024-H2,2024-10-17,E00072,Technology,Applications,Web App,E00071,3,3,5,4,4,5
+R000507,2024-H2,2024-10-17,E00073,Technology,Applications,Web App,E00071,4,3,4,5,4,7
+R000508,2024-H2,2024-10-17,E00074,Technology,Applications,Web App,E00071,4,4,4,5,4,7
+R000509,2024-H2,2024-10-17,E00075,Technology,Applications,Web App,E00071,5,4,5,4,4,10
+R000510,2024-H2,2024-10-17,E00076,Technology,Applications,Web App,E00071,4,3,3,4,4,8
+R000511,2024-H2,2024-10-17,E00078,Technology,Applications,Web App,E00071,5,3,5,4,4,9
+R000512,2024-H2,2024-10-17,E00079,Technology,Applications,Web App,E00071,4,5,4,3,4,9
+R000513,2024-H2,2024-10-17,E00083,Technology,Applications,Web App,E00071,3,3,3,2,3,5
+R000514,2024-H2,2024-10-17,E00084,Technology,Applications,Web App,E00071,4,5,3,5,5,9
+R000515,2024-H2,2024-10-17,E00085,Technology,Applications,Web App,E00071,5,3,4,4,3,8
+R000516,2024-H2,2024-10-17,E00087,Technology,Applications,Mobile App,E00086,5,4,4,2,2,10
+R000517,2024-H2,2024-10-17,E00088,Technology,Applications,Mobile App,E00086,4,4,4,4,5,6
+R000518,2024-H2,2024-10-17,E00089,Technology,Applications,Mobile App,E00086,4,4,4,4,3,7
+R000519,2024-H2,2024-10-17,E00092,Technology,Applications,Mobile App,E00086,4,4,4,5,5,7
+R000520,2024-H2,2024-10-17,E00093,Technology,Applications,Mobile App,E00086,5,3,3,4,5,10
+R000521,2024-H2,2024-10-17,E00094,Technology,Applications,Mobile App,E00086,2,3,4,3,3,5
+R000522,2024-H2,2024-10-17,E00099,Technology,Applications,Mobile App,E00086,4,3,1,2,3,7
+R000523,2024-H2,2024-10-17,E00102,Technology,Applications,Mobile App,E00086,5,3,4,3,5,10
+R000524,2024-H2,2024-10-17,E00104,Technology,Applications,Mobile App,E00086,3,3,3,3,2,5
+R000525,2024-H2,2024-10-17,E00109,Technology,Applications,Classroom Tools,E00108,4,4,5,3,4,8
+R000526,2024-H2,2024-10-17,E00110,Technology,Applications,Classroom Tools,E00108,4,4,3,4,4,6
+R000527,2024-H2,2024-10-17,E00111,Technology,Applications,Classroom Tools,E00108,4,4,3,4,3,9
+R000528,2024-H2,2024-10-17,E00114,Technology,Applications,Classroom Tools,E00108,3,4,4,4,5,5
+R000529,2024-H2,2024-10-17,E00120,Technology,Data,Data Engineering,E00118,3,4,2,3,4,5
+R000530,2024-H2,2024-10-17,E00121,Technology,Data,Data Engineering,E00118,3,4,3,2,2,4
+R000531,2024-H2,2024-10-17,E00123,Technology,Data,Data Engineering,E00118,5,3,4,4,3,10
+R000532,2024-H2,2024-10-17,E00124,Technology,Data,Data Engineering,E00118,5,3,4,3,4,9
+R000533,2024-H2,2024-10-17,E00126,Technology,Data,Data Engineering,E00118,4,4,3,3,4,6
+R000534,2024-H2,2024-10-17,E00128,Technology,Data,Data Engineering,E00118,3,4,4,3,5,2
+R000535,2024-H2,2024-10-17,E00130,Technology,Data,Data Engineering,E00118,3,4,4,3,3,5
+R000536,2024-H2,2024-10-17,E00132,Technology,Data,Data Engineering,E00118,3,3,4,4,4,5
+R000537,2024-H2,2024-10-17,E00133,Technology,Data,Data Engineering,E00118,5,3,3,3,4,9
+R000538,2024-H2,2024-10-17,E00134,Technology,Data,Data Engineering,E00118,3,3,4,4,5,4
+R000539,2024-H2,2024-10-17,E00135,Technology,Data,Learning Insights,E00117,3,3,3,3,3,5
+R000540,2024-H2,2024-10-17,E00136,Technology,Data,Learning Insights,E00135,5,4,3,3,4,10
+R000541,2024-H2,2024-10-17,E00143,Technology,Data,Learning Insights,E00135,5,4,3,5,5,8
+R000542,2024-H2,2024-10-17,E00144,Technology,Data,Learning Insights,E00135,3,2,3,3,5,6
+R000543,2024-H2,2024-10-17,E00145,Technology,Data,Learning Insights,E00135,4,5,4,3,4,8
+R000544,2024-H2,2024-10-17,E00146,Technology,Data,Learning Insights,E00135,4,3,3,5,4,8
+R000545,2024-H2,2024-10-17,E00147,Technology,Data,Learning Insights,E00135,3,3,2,3,4,6
+R000546,2024-H2,2024-10-17,E00148,Technology,Data,Learning Insights,E00135,3,4,3,3,3,6
+R000547,2024-H2,2024-10-17,E00151,Technology,Data,Learning Insights,E00135,5,4,4,4,3,10
+R000548,2024-H2,2024-10-17,E00158,Technology,Data,Learning Insights,E00135,2,4,1,2,3,4
+R000549,2024-H2,2024-10-17,E00161,Learner Success,Coaching,Onboarding Coaches,E00160,4,3,5,4,3,9
+R000550,2024-H2,2024-10-17,E00162,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,3,4,4,10
+R000551,2024-H2,2024-10-17,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,2,3,3,7
+R000552,2024-H2,2024-10-17,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,5,4,4,9
+R000553,2024-H2,2024-10-17,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,4,3,5,9
+R000554,2024-H2,2024-10-17,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,4,3,3,7
+R000555,2024-H2,2024-10-17,E00169,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,4,4,4,6
+R000556,2024-H2,2024-10-17,E00180,Learner Success,Coaching,Onboarding Coaches,E00161,5,4,4,5,4,10
+R000557,2024-H2,2024-10-17,E00181,Learner Success,Coaching,Study Coaches,E00160,5,2,3,5,4,9
+R000558,2024-H2,2024-10-17,E00182,Learner Success,Coaching,Study Coaches,E00181,4,3,4,4,5,7
+R000559,2024-H2,2024-10-17,E00183,Learner Success,Coaching,Study Coaches,E00181,4,4,4,3,3,5
+R000560,2024-H2,2024-10-17,E00184,Learner Success,Coaching,Study Coaches,E00181,3,4,3,4,4,4
+R000561,2024-H2,2024-10-17,E00185,Learner Success,Coaching,Study Coaches,E00181,4,3,3,5,5,7
+R000562,2024-H2,2024-10-17,E00186,Learner Success,Coaching,Study Coaches,E00181,4,5,4,3,5,7
+R000563,2024-H2,2024-10-17,E00190,Learner Success,Coaching,Study Coaches,E00181,3,3,4,2,3,4
+R000564,2024-H2,2024-10-17,E00192,Learner Success,Coaching,Study Coaches,E00181,5,4,4,5,3,10
+R000565,2024-H2,2024-10-17,E00201,Learner Success,Coaching,Study Coaches,E00181,4,3,4,3,4,9
+R000566,2024-H2,2024-10-17,E00208,Learner Success,Help Desk,Tier A,E00205,3,4,3,3,1,6
+R000567,2024-H2,2024-10-17,E00209,Learner Success,Help Desk,Tier A,E00205,3,4,3,4,4,4
+R000568,2024-H2,2024-10-17,E00210,Learner Success,Help Desk,Tier A,E00205,5,2,4,3,5,10
+R000569,2024-H2,2024-10-17,E00211,Learner Success,Help Desk,Tier A,E00205,3,2,2,3,4,5
+R000570,2024-H2,2024-10-17,E00212,Learner Success,Help Desk,Tier A,E00205,3,4,4,3,3,4
+R000571,2024-H2,2024-10-17,E00213,Learner Success,Help Desk,Tier A,E00205,2,5,3,4,4,1
+R000572,2024-H2,2024-10-17,E00214,Learner Success,Help Desk,Tier A,E00205,2,4,2,3,2,5
+R000573,2024-H2,2024-10-17,E00215,Learner Success,Help Desk,Tier A,E00205,3,2,3,3,3,4
+R000574,2024-H2,2024-10-17,E00217,Learner Success,Help Desk,Tier A,E00205,5,4,3,3,4,10
+R000575,2024-H2,2024-10-17,E00226,Learner Success,Help Desk,Tier A,E00205,3,4,4,4,4,6
+R000576,2024-H2,2024-10-17,E00232,Learner Success,Help Desk,Tier A,E00205,4,4,4,3,4,8
+R000577,2024-H2,2024-10-17,E00233,Learner Success,Help Desk,Tier A,E00205,2,5,3,2,4,4
+R000578,2024-H2,2024-10-17,E00238,Learner Success,Help Desk,Tier A,E00205,4,4,3,3,3,8
+R000579,2024-H2,2024-10-17,E00241,Learner Success,Help Desk,Tier A,E00205,3,3,2,3,2,6
+R000580,2024-H2,2024-10-17,E00249,Learner Success,Help Desk,Tier A,E00205,3,3,2,1,3,4
+R000581,2024-H2,2024-10-17,E00250,Learner Success,Help Desk,Tier B,E00204,5,3,3,3,3,9
+R000582,2024-H2,2024-10-17,E00251,Learner Success,Help Desk,Tier B,E00250,4,3,4,5,4,8
+R000583,2024-H2,2024-10-17,E00253,Learner Success,Help Desk,Tier B,E00250,4,3,5,4,4,9
+R000584,2024-H2,2024-10-17,E00256,Learner Success,Help Desk,Tier B,E00250,5,4,5,4,3,9
+R000585,2024-H2,2024-10-17,E00257,Learner Success,Help Desk,Tier B,E00250,5,3,3,4,5,10
+R000586,2024-H2,2024-10-17,E00258,Learner Success,Help Desk,Tier B,E00250,2,3,3,2,4,3
+R000587,2024-H2,2024-10-17,E00266,Learner Success,Help Desk,Tier B,E00250,2,2,2,3,3,2
+R000588,2024-H2,2024-10-17,E00272,Learner Success,Help Desk,Tier B,E00250,4,5,3,4,4,6
+R000589,2024-H2,2024-10-17,E00273,Learner Success,Help Desk,Tier B,E00250,2,4,2,1,3,4
+R000590,2024-H2,2024-10-17,E00282,Partnerships,Institutions,Universities,E00281,4,4,4,5,3,9
+R000591,2024-H2,2024-10-17,E00283,Partnerships,Institutions,Universities,E00282,5,5,4,3,5,10
+R000592,2024-H2,2024-10-17,E00285,Partnerships,Institutions,Universities,E00282,3,3,2,3,3,5
+R000593,2024-H2,2024-10-17,E00287,Partnerships,Institutions,Universities,E00282,3,2,3,4,4,7
+R000594,2024-H2,2024-10-17,E00288,Partnerships,Institutions,Universities,E00282,4,4,4,5,5,8
+R000595,2024-H2,2024-10-17,E00290,Partnerships,Institutions,Corporate Programs,E00281,5,5,5,4,4,10
+R000596,2024-H2,2024-10-17,E00291,Partnerships,Institutions,Corporate Programs,E00290,3,3,4,3,3,5
+R000597,2024-H2,2024-10-17,E00295,Partnerships,Community,Alumni Network,E00294,5,4,5,5,3,10
+R000598,2024-H2,2024-10-17,E00296,Partnerships,Community,Alumni Network,E00295,5,4,4,4,4,10
+R000599,2024-H2,2024-10-17,E00297,Partnerships,Community,Alumni Network,E00295,4,4,4,4,5,9
+R000600,2024-H2,2024-10-17,E00299,Partnerships,Community,Alumni Network,E00295,3,3,5,3,3,5
+R000601,2024-H2,2024-10-17,E00301,Partnerships,Community,Ambassadors,E00300,3,3,4,3,3,4
+R000602,2024-H2,2024-10-17,E00302,Partnerships,Community,Ambassadors,E00300,3,4,2,3,4,6
+R000603,2024-H2,2024-10-17,E00304,Partnerships,Community,Ambassadors,E00300,3,4,5,4,4,7
+R000604,2024-H2,2024-10-17,E00305,Partnerships,Community,Ambassadors,E00300,3,2,3,3,3,6
+R000605,2024-H2,2024-10-17,E00307,Partnerships,Community,Ambassadors,E00300,3,3,3,3,5,5
+R000606,2024-H2,2024-10-17,E00312,Partnerships,Community,Ambassadors,E00300,3,2,2,2,3,5
+R000607,2024-H2,2024-10-17,E00314,Partnerships,Community,Ambassadors,E00300,2,3,4,1,4,5
+R000608,2024-H2,2024-10-17,E00322,Outreach,Brand and Content,Editorial,E00321,5,2,5,4,4,10
+R000609,2024-H2,2024-10-17,E00323,Outreach,Brand and Content,Editorial,E00322,4,4,3,3,4,7
+R000610,2024-H2,2024-10-17,E00324,Outreach,Brand and Content,Editorial,E00322,4,4,4,3,5,8
+R000611,2024-H2,2024-10-17,E00325,Outreach,Brand and Content,Editorial,E00322,4,4,1,3,4,5
+R000612,2024-H2,2024-10-17,E00327,Outreach,Brand and Content,Editorial,E00322,4,3,3,4,4,9
+R000613,2024-H2,2024-10-17,E00335,Outreach,Brand and Content,Campaigns,E00332,5,2,3,3,4,10
+R000614,2024-H2,2024-10-17,E00336,Outreach,Brand and Content,Campaigns,E00332,5,5,4,4,5,10
+R000615,2024-H2,2024-10-17,E00337,Outreach,Brand and Content,Campaigns,E00332,5,3,4,4,3,10
+R000616,2024-H2,2024-10-17,E00343,People and Culture,Talent,Recruiting,E00342,3,5,4,2,3,3
+R000617,2024-H2,2024-10-17,E00344,People and Culture,Talent,Recruiting,E00343,3,3,3,4,3,5
+R000618,2024-H2,2024-10-17,E00346,People and Culture,Talent,Recruiting,E00343,4,5,4,3,4,7
+R000619,2024-H2,2024-10-17,E00347,People and Culture,Talent,Recruiting,E00343,5,5,4,4,4,10
+R000620,2024-H2,2024-10-17,E00350,People and Culture,Workplace,Culture and Events,E00349,4,5,5,4,4,7
+R000621,2024-H2,2024-10-17,E00351,People and Culture,Workplace,Culture and Events,E00350,4,3,5,5,4,5
+R000622,2024-H2,2024-10-17,E00352,People and Culture,Workplace,Culture and Events,E00350,4,4,4,4,5,7
+R000623,2024-H2,2024-10-17,E00354,People and Culture,Workplace,Culture and Events,E00350,4,3,3,3,2,6
+R000624,2024-H2,2024-10-17,E00355,People and Culture,Workplace,Culture and Events,E00350,4,4,4,4,3,7
+R000625,2024-H2,2024-10-17,E00358,People and Culture,Workplace,Culture and Events,E00350,3,3,3,3,3,6
+R000626,2024-H2,2024-10-17,E00359,People and Culture,Workplace,Workplace Operations,E00349,3,4,4,4,4,6
+R000627,2024-H2,2024-10-17,E00361,People and Culture,Workplace,Workplace Operations,E00359,3,3,4,3,3,4
+R000628,2024-H2,2024-10-17,E00368,Finance and Legal,Finance,Accounting,E00367,5,5,5,4,5,9
+R000629,2024-H2,2024-10-17,E00370,Finance and Legal,Finance,Accounting,E00368,4,4,4,4,3,7
+R000630,2024-H2,2024-10-17,E00371,Finance and Legal,Finance,Accounting,E00368,4,4,4,4,5,9
+R000631,2024-H2,2024-10-17,E00372,Finance and Legal,Finance,Accounting,E00368,5,5,5,4,3,7
+R000632,2024-H2,2024-10-17,E00376,Finance and Legal,Finance,Planning,E00367,3,3,3,3,3,6
+R000633,2024-H2,2024-10-17,E00378,Finance and Legal,Finance,Planning,E00376,4,4,5,3,3,7
+R000634,2024-H2,2024-10-17,E00379,Finance and Legal,Finance,Planning,E00376,3,3,4,4,5,5
+R000635,2024-H2,2024-10-17,E00380,Finance and Legal,Finance,Planning,E00376,5,4,2,4,5,10
+R000636,2024-H2,2024-10-17,E00381,Finance and Legal,Finance,Planning,E00376,5,5,3,4,4,10
+R000637,2024-H2,2024-10-17,E00384,Finance and Legal,Legal,Contracts,E00383,5,3,5,4,4,10
+R000638,2025-H1,2025-04-17,E00004,Learning Experience,Curriculum,Course Design,E00003,4,3,4,3,3,7
+R000639,2025-H1,2025-04-17,E00005,Learning Experience,Curriculum,Course Design,E00004,4,3,3,2,4,5
+R000640,2025-H1,2025-04-17,E00006,Learning Experience,Curriculum,Course Design,E00004,5,5,2,5,4,10
+R000641,2025-H1,2025-04-17,E00007,Learning Experience,Curriculum,Course Design,E00004,4,5,3,4,4,8
+R000642,2025-H1,2025-04-17,E00008,Learning Experience,Curriculum,Course Design,E00004,4,4,4,4,5,6
+R000643,2025-H1,2025-04-17,E00009,Learning Experience,Curriculum,Course Design,E00004,5,5,2,3,5,9
+R000644,2025-H1,2025-04-17,E00014,Learning Experience,Curriculum,Assessment Design,E00003,5,3,5,5,4,7
+R000645,2025-H1,2025-04-17,E00017,Learning Experience,Curriculum,Assessment Design,E00014,3,3,3,2,4,6
+R000646,2025-H1,2025-04-17,E00018,Learning Experience,Curriculum,Assessment Design,E00014,4,4,4,3,4,6
+R000647,2025-H1,2025-04-17,E00019,Learning Experience,Curriculum,Assessment Design,E00014,3,3,3,3,3,5
+R000648,2025-H1,2025-04-17,E00020,Learning Experience,Curriculum,Assessment Design,E00014,4,5,3,3,5,7
+R000649,2025-H1,2025-04-17,E00021,Learning Experience,Curriculum,Assessment Design,E00014,4,4,4,5,4,8
+R000650,2025-H1,2025-04-17,E00022,Learning Experience,Curriculum,Assessment Design,E00014,4,3,4,4,4,10
+R000651,2025-H1,2025-04-17,E00029,Learning Experience,Learning Science,Learner Research,E00028,3,2,3,3,3,4
+R000652,2025-H1,2025-04-17,E00030,Learning Experience,Learning Science,Learner Research,E00028,3,4,3,4,4,7
+R000653,2025-H1,2025-04-17,E00031,Learning Experience,Learning Science,Learner Research,E00028,4,4,4,4,4,8
+R000654,2025-H1,2025-04-17,E00032,Learning Experience,Learning Science,Learner Research,E00028,4,5,5,5,5,7
+R000655,2025-H1,2025-04-17,E00033,Learning Experience,Learning Science,Efficacy Studies,E00027,5,4,4,4,4,8
+R000656,2025-H1,2025-04-17,E00034,Learning Experience,Learning Science,Efficacy Studies,E00033,4,4,5,5,5,7
+R000657,2025-H1,2025-04-17,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,4,5,5,9
+R000658,2025-H1,2025-04-17,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,5,4,4,4,3,7
+R000659,2025-H1,2025-04-17,E00045,Technology,Platform,Core Platform,E00044,4,4,4,4,4,8
+R000660,2025-H1,2025-04-17,E00047,Technology,Platform,Core Platform,E00045,5,5,5,4,5,10
+R000661,2025-H1,2025-04-17,E00048,Technology,Platform,Core Platform,E00045,3,3,4,3,4,4
+R000662,2025-H1,2025-04-17,E00049,Technology,Platform,Core Platform,E00045,4,3,2,3,3,5
+R000663,2025-H1,2025-04-17,E00052,Technology,Platform,Core Platform,E00045,5,3,3,4,5,10
+R000664,2025-H1,2025-04-17,E00054,Technology,Platform,Core Platform,E00045,4,4,4,5,5,10
+R000665,2025-H1,2025-04-17,E00055,Technology,Platform,Cloud Operations,E00044,3,4,4,5,4,5
+R000666,2025-H1,2025-04-17,E00056,Technology,Platform,Cloud Operations,E00055,5,4,4,5,5,10
+R000667,2025-H1,2025-04-17,E00058,Technology,Platform,Cloud Operations,E00055,3,5,3,4,5,4
+R000668,2025-H1,2025-04-17,E00059,Technology,Platform,Cloud Operations,E00055,4,3,4,5,4,7
+R000669,2025-H1,2025-04-17,E00063,Technology,Platform,Cloud Operations,E00055,5,5,4,5,4,10
+R000670,2025-H1,2025-04-17,E00065,Technology,Platform,Cloud Operations,E00055,3,3,4,3,4,4
+R000671,2025-H1,2025-04-17,E00066,Technology,Platform,Cloud Operations,E00055,3,4,4,2,3,8
+R000672,2025-H1,2025-04-17,E00071,Technology,Applications,Web App,E00070,4,3,4,4,5,8
+R000673,2025-H1,2025-04-17,E00072,Technology,Applications,Web App,E00071,5,4,5,4,5,10
+R000674,2025-H1,2025-04-17,E00073,Technology,Applications,Web App,E00071,4,4,4,5,4,7
+R000675,2025-H1,2025-04-17,E00074,Technology,Applications,Web App,E00071,5,3,3,3,5,10
+R000676,2025-H1,2025-04-17,E00075,Technology,Applications,Web App,E00071,4,5,4,5,4,8
+R000677,2025-H1,2025-04-17,E00076,Technology,Applications,Web App,E00071,4,3,4,4,4,8
+R000678,2025-H1,2025-04-17,E00078,Technology,Applications,Web App,E00071,3,4,3,4,4,3
+R000679,2025-H1,2025-04-17,E00079,Technology,Applications,Web App,E00071,3,3,4,4,5,6
+R000680,2025-H1,2025-04-17,E00080,Technology,Applications,Web App,E00071,3,4,3,4,5,5
+R000681,2025-H1,2025-04-17,E00084,Technology,Applications,Web App,E00071,4,5,5,5,4,9
+R000682,2025-H1,2025-04-17,E00085,Technology,Applications,Web App,E00071,4,4,3,4,4,7
+R000683,2025-H1,2025-04-17,E00086,Technology,Applications,Mobile App,E00070,4,2,4,4,4,7
+R000684,2025-H1,2025-04-17,E00087,Technology,Applications,Mobile App,E00086,4,4,4,4,2,8
+R000685,2025-H1,2025-04-17,E00088,Technology,Applications,Mobile App,E00086,5,5,4,4,4,10
+R000686,2025-H1,2025-04-17,E00089,Technology,Applications,Mobile App,E00086,3,4,3,4,5,6
+R000687,2025-H1,2025-04-17,E00092,Technology,Applications,Mobile App,E00086,3,4,4,3,4,6
+R000688,2025-H1,2025-04-17,E00093,Technology,Applications,Mobile App,E00086,4,3,3,4,3,7
+R000689,2025-H1,2025-04-17,E00094,Technology,Applications,Mobile App,E00086,3,3,4,3,5,5
+R000690,2025-H1,2025-04-17,E00096,Technology,Applications,Mobile App,E00086,2,4,3,3,3,4
+R000691,2025-H1,2025-04-17,E00102,Technology,Applications,Mobile App,E00086,4,3,4,4,4,7
+R000692,2025-H1,2025-04-17,E00104,Technology,Applications,Mobile App,E00086,3,3,3,1,4,5
+R000693,2025-H1,2025-04-17,E00108,Technology,Applications,Classroom Tools,E00070,3,5,4,3,4,6
+R000694,2025-H1,2025-04-17,E00109,Technology,Applications,Classroom Tools,E00108,5,4,2,5,4,10
+R000695,2025-H1,2025-04-17,E00110,Technology,Applications,Classroom Tools,E00108,4,4,2,4,3,6
+R000696,2025-H1,2025-04-17,E00111,Technology,Applications,Classroom Tools,E00108,4,3,4,3,3,7
+R000697,2025-H1,2025-04-17,E00119,Technology,Data,Data Engineering,E00118,3,2,2,4,2,4
+R000698,2025-H1,2025-04-17,E00120,Technology,Data,Data Engineering,E00118,4,2,3,3,3,7
+R000699,2025-H1,2025-04-17,E00121,Technology,Data,Data Engineering,E00118,3,4,3,4,4,4
+R000700,2025-H1,2025-04-17,E00122,Technology,Data,Data Engineering,E00118,5,3,3,4,4,8
+R000701,2025-H1,2025-04-17,E00123,Technology,Data,Data Engineering,E00118,5,4,4,4,3,10
+R000702,2025-H1,2025-04-17,E00124,Technology,Data,Data Engineering,E00118,3,4,5,4,5,7
+R000703,2025-H1,2025-04-17,E00125,Technology,Data,Data Engineering,E00118,4,3,3,4,4,7
+R000704,2025-H1,2025-04-17,E00126,Technology,Data,Data Engineering,E00118,4,4,4,3,4,8
+R000705,2025-H1,2025-04-17,E00127,Technology,Data,Data Engineering,E00118,4,4,4,2,4,5
+R000706,2025-H1,2025-04-17,E00128,Technology,Data,Data Engineering,E00118,4,4,4,4,4,7
+R000707,2025-H1,2025-04-17,E00132,Technology,Data,Data Engineering,E00118,3,4,4,2,5,3
+R000708,2025-H1,2025-04-17,E00133,Technology,Data,Data Engineering,E00118,4,3,3,4,5,7
+R000709,2025-H1,2025-04-17,E00134,Technology,Data,Data Engineering,E00118,4,5,3,3,4,6
+R000710,2025-H1,2025-04-17,E00136,Technology,Data,Learning Insights,E00135,5,5,4,3,4,9
+R000711,2025-H1,2025-04-17,E00139,Technology,Data,Learning Insights,E00135,4,3,4,3,4,6
+R000712,2025-H1,2025-04-17,E00140,Technology,Data,Learning Insights,E00135,4,3,4,4,4,10
+R000713,2025-H1,2025-04-17,E00143,Technology,Data,Learning Insights,E00135,4,5,5,4,5,8
+R000714,2025-H1,2025-04-17,E00145,Technology,Data,Learning Insights,E00135,4,4,4,3,5,7
+R000715,2025-H1,2025-04-17,E00146,Technology,Data,Learning Insights,E00135,2,4,4,3,4,2
+R000716,2025-H1,2025-04-17,E00151,Technology,Data,Learning Insights,E00135,3,2,4,5,4,3
+R000717,2025-H1,2025-04-17,E00155,Technology,Data,Learning Insights,E00135,4,4,5,4,4,8
+R000718,2025-H1,2025-04-17,E00158,Technology,Data,Learning Insights,E00135,3,3,3,2,1,2
+R000719,2025-H1,2025-04-17,E00161,Learner Success,Coaching,Onboarding Coaches,E00160,4,2,3,3,4,7
+R000720,2025-H1,2025-04-17,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,2,3,5,7
+R000721,2025-H1,2025-04-17,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,4,5,4,4
+R000722,2025-H1,2025-04-17,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,5,4,3,2,3,9
+R000723,2025-H1,2025-04-17,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,4,3,3,10
+R000724,2025-H1,2025-04-17,E00169,Learner Success,Coaching,Onboarding Coaches,E00161,4,2,5,5,3,6
+R000725,2025-H1,2025-04-17,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,4,3,3,6
+R000726,2025-H1,2025-04-17,E00173,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,3,1,3,5
+R000727,2025-H1,2025-04-17,E00180,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,2,3,4,8
+R000728,2025-H1,2025-04-17,E00181,Learner Success,Coaching,Study Coaches,E00160,4,4,3,4,3,7
+R000729,2025-H1,2025-04-17,E00182,Learner Success,Coaching,Study Coaches,E00181,5,4,4,4,5,10
+R000730,2025-H1,2025-04-17,E00183,Learner Success,Coaching,Study Coaches,E00181,3,3,3,2,4,6
+R000731,2025-H1,2025-04-17,E00184,Learner Success,Coaching,Study Coaches,E00181,5,3,4,4,4,10
+R000732,2025-H1,2025-04-17,E00186,Learner Success,Coaching,Study Coaches,E00181,5,5,4,4,2,9
+R000733,2025-H1,2025-04-17,E00190,Learner Success,Coaching,Study Coaches,E00181,4,3,2,3,4,7
+R000734,2025-H1,2025-04-17,E00191,Learner Success,Coaching,Study Coaches,E00181,4,4,3,3,4,8
+R000735,2025-H1,2025-04-17,E00192,Learner Success,Coaching,Study Coaches,E00181,4,5,3,4,4,8
+R000736,2025-H1,2025-04-17,E00201,Learner Success,Coaching,Study Coaches,E00181,5,2,3,4,3,10
+R000737,2025-H1,2025-04-17,E00205,Learner Success,Help Desk,Tier A,E00204,3,2,3,4,5,5
+R000738,2025-H1,2025-04-17,E00206,Learner Success,Help Desk,Tier A,E00205,3,4,2,4,3,8
+R000739,2025-H1,2025-04-17,E00208,Learner Success,Help Desk,Tier A,E00205,3,3,4,3,3,5
+R000740,2025-H1,2025-04-17,E00211,Learner Success,Help Desk,Tier A,E00205,1,2,2,4,3,0
+R000741,2025-H1,2025-04-17,E00212,Learner Success,Help Desk,Tier A,E00205,4,3,3,3,4,7
+R000742,2025-H1,2025-04-17,E00213,Learner Success,Help Desk,Tier A,E00205,2,3,4,3,5,3
+R000743,2025-H1,2025-04-17,E00215,Learner Success,Help Desk,Tier A,E00205,4,2,4,1,4,6
+R000744,2025-H1,2025-04-17,E00217,Learner Success,Help Desk,Tier A,E00205,5,3,4,4,4,9
+R000745,2025-H1,2025-04-17,E00218,Learner Success,Help Desk,Tier A,E00205,4,2,2,5,3,9
+R000746,2025-H1,2025-04-17,E00226,Learner Success,Help Desk,Tier A,E00205,4,5,4,4,4,6
+R000747,2025-H1,2025-04-17,E00246,Learner Success,Help Desk,Tier A,E00205,3,2,3,2,2,4
+R000748,2025-H1,2025-04-17,E00250,Learner Success,Help Desk,Tier B,E00204,5,5,5,4,4,10
+R000749,2025-H1,2025-04-17,E00252,Learner Success,Help Desk,Tier B,E00250,3,4,3,5,3,5
+R000750,2025-H1,2025-04-17,E00253,Learner Success,Help Desk,Tier B,E00250,4,3,5,5,3,10
+R000751,2025-H1,2025-04-17,E00254,Learner Success,Help Desk,Tier B,E00250,4,5,4,4,3,7
+R000752,2025-H1,2025-04-17,E00255,Learner Success,Help Desk,Tier B,E00250,3,2,3,2,3,3
+R000753,2025-H1,2025-04-17,E00256,Learner Success,Help Desk,Tier B,E00250,4,5,4,5,4,7
+R000754,2025-H1,2025-04-17,E00257,Learner Success,Help Desk,Tier B,E00250,4,5,5,4,4,8
+R000755,2025-H1,2025-04-17,E00258,Learner Success,Help Desk,Tier B,E00250,4,4,2,3,3,8
+R000756,2025-H1,2025-04-17,E00259,Learner Success,Help Desk,Tier B,E00250,4,5,4,4,4,5
+R000757,2025-H1,2025-04-17,E00261,Learner Success,Help Desk,Tier B,E00250,3,5,4,4,4,5
+R000758,2025-H1,2025-04-17,E00266,Learner Success,Help Desk,Tier B,E00250,2,3,3,3,2,4
+R000759,2025-H1,2025-04-17,E00272,Learner Success,Help Desk,Tier B,E00250,3,4,4,3,4,7
+R000760,2025-H1,2025-04-17,E00277,Learner Success,Help Desk,Tier B,E00250,3,4,3,4,4,6
+R000761,2025-H1,2025-04-17,E00282,Partnerships,Institutions,Universities,E00281,4,4,3,4,4,6
+R000762,2025-H1,2025-04-17,E00283,Partnerships,Institutions,Universities,E00282,4,4,5,5,3,8
+R000763,2025-H1,2025-04-17,E00284,Partnerships,Institutions,Universities,E00282,4,5,3,3,3,8
+R000764,2025-H1,2025-04-17,E00285,Partnerships,Institutions,Universities,E00282,4,5,4,5,4,9
+R000765,2025-H1,2025-04-17,E00287,Partnerships,Institutions,Universities,E00282,4,3,3,3,3,6
+R000766,2025-H1,2025-04-17,E00288,Partnerships,Institutions,Universities,E00282,5,4,4,4,4,10
+R000767,2025-H1,2025-04-17,E00290,Partnerships,Institutions,Corporate Programs,E00281,5,4,3,2,4,7
+R000768,2025-H1,2025-04-17,E00292,Partnerships,Institutions,Corporate Programs,E00290,4,4,4,3,1,9
+R000769,2025-H1,2025-04-17,E00293,Partnerships,Institutions,Corporate Programs,E00290,5,4,4,4,3,8
+R000770,2025-H1,2025-04-17,E00295,Partnerships,Community,Alumni Network,E00294,5,5,5,4,5,9
+R000771,2025-H1,2025-04-17,E00296,Partnerships,Community,Alumni Network,E00295,5,3,4,4,4,10
+R000772,2025-H1,2025-04-17,E00297,Partnerships,Community,Alumni Network,E00295,5,5,4,4,5,10
+R000773,2025-H1,2025-04-17,E00299,Partnerships,Community,Alumni Network,E00295,3,4,4,3,4,5
+R000774,2025-H1,2025-04-17,E00300,Partnerships,Community,Ambassadors,E00294,3,3,2,2,3,5
+R000775,2025-H1,2025-04-17,E00301,Partnerships,Community,Ambassadors,E00300,4,3,4,2,3,8
+R000776,2025-H1,2025-04-17,E00302,Partnerships,Community,Ambassadors,E00300,3,2,2,2,2,4
+R000777,2025-H1,2025-04-17,E00303,Partnerships,Community,Ambassadors,E00300,3,3,3,3,4,4
+R000778,2025-H1,2025-04-17,E00304,Partnerships,Community,Ambassadors,E00300,4,4,4,5,4,8
+R000779,2025-H1,2025-04-17,E00305,Partnerships,Community,Ambassadors,E00300,3,4,4,4,3,4
+R000780,2025-H1,2025-04-17,E00306,Partnerships,Community,Ambassadors,E00300,3,2,3,3,4,5
+R000781,2025-H1,2025-04-17,E00312,Partnerships,Community,Ambassadors,E00300,4,3,2,3,3,8
+R000782,2025-H1,2025-04-17,E00318,Partnerships,Community,Ambassadors,E00300,3,4,2,3,3,5
+R000783,2025-H1,2025-04-17,E00319,Partnerships,Community,Ambassadors,E00300,5,5,3,3,3,10
+R000784,2025-H1,2025-04-17,E00322,Outreach,Brand and Content,Editorial,E00321,5,4,3,5,4,10
+R000785,2025-H1,2025-04-17,E00323,Outreach,Brand and Content,Editorial,E00322,4,4,4,3,5,8
+R000786,2025-H1,2025-04-17,E00324,Outreach,Brand and Content,Editorial,E00322,3,5,3,4,4,7
+R000787,2025-H1,2025-04-17,E00325,Outreach,Brand and Content,Editorial,E00322,5,5,3,3,3,9
+R000788,2025-H1,2025-04-17,E00327,Outreach,Brand and Content,Editorial,E00322,5,3,5,3,4,9
+R000789,2025-H1,2025-04-17,E00332,Outreach,Brand and Content,Campaigns,E00321,3,4,3,3,3,4
+R000790,2025-H1,2025-04-17,E00333,Outreach,Brand and Content,Campaigns,E00332,3,4,4,2,4,4
+R000791,2025-H1,2025-04-17,E00335,Outreach,Brand and Content,Campaigns,E00332,4,4,3,3,5,7
+R000792,2025-H1,2025-04-17,E00336,Outreach,Brand and Content,Campaigns,E00332,3,5,5,5,4,5
+R000793,2025-H1,2025-04-17,E00337,Outreach,Brand and Content,Campaigns,E00332,4,4,4,3,5,10
+R000794,2025-H1,2025-04-17,E00343,People and Culture,Talent,Recruiting,E00342,3,3,4,3,4,5
+R000795,2025-H1,2025-04-17,E00344,People and Culture,Talent,Recruiting,E00343,4,3,3,4,4,7
+R000796,2025-H1,2025-04-17,E00346,People and Culture,Talent,Recruiting,E00343,4,3,4,3,4,9
+R000797,2025-H1,2025-04-17,E00350,People and Culture,Workplace,Culture and Events,E00349,4,4,4,4,5,8
+R000798,2025-H1,2025-04-17,E00351,People and Culture,Workplace,Culture and Events,E00350,4,4,4,5,5,6
+R000799,2025-H1,2025-04-17,E00352,People and Culture,Workplace,Culture and Events,E00350,3,3,5,3,3,5
+R000800,2025-H1,2025-04-17,E00353,People and Culture,Workplace,Culture and Events,E00350,4,3,2,3,4,6
+R000801,2025-H1,2025-04-17,E00354,People and Culture,Workplace,Culture and Events,E00350,2,3,3,4,2,3
+R000802,2025-H1,2025-04-17,E00355,People and Culture,Workplace,Culture and Events,E00350,2,4,4,4,4,0
+R000803,2025-H1,2025-04-17,E00359,People and Culture,Workplace,Workplace Operations,E00349,5,4,4,5,4,10
+R000804,2025-H1,2025-04-17,E00360,People and Culture,Workplace,Workplace Operations,E00359,5,4,5,5,4,10
+R000805,2025-H1,2025-04-17,E00361,People and Culture,Workplace,Workplace Operations,E00359,3,3,3,3,4,6
+R000806,2025-H1,2025-04-17,E00364,People and Culture,Workplace,Workplace Operations,E00359,2,4,3,3,4,2
+R000807,2025-H1,2025-04-17,E00365,People and Culture,Workplace,Workplace Operations,E00359,3,2,4,3,4,4
+R000808,2025-H1,2025-04-17,E00368,Finance and Legal,Finance,Accounting,E00367,4,4,3,4,5,7
+R000809,2025-H1,2025-04-17,E00369,Finance and Legal,Finance,Accounting,E00368,3,4,5,3,4,5
+R000810,2025-H1,2025-04-17,E00370,Finance and Legal,Finance,Accounting,E00368,3,4,4,4,3,6
+R000811,2025-H1,2025-04-17,E00371,Finance and Legal,Finance,Accounting,E00368,5,3,4,5,4,10
+R000812,2025-H1,2025-04-17,E00372,Finance and Legal,Finance,Accounting,E00368,5,4,5,5,4,10
+R000813,2025-H1,2025-04-17,E00376,Finance and Legal,Finance,Planning,E00367,5,4,3,4,3,9
+R000814,2025-H1,2025-04-17,E00378,Finance and Legal,Finance,Planning,E00376,3,5,4,4,5,5
+R000815,2025-H1,2025-04-17,E00379,Finance and Legal,Finance,Planning,E00376,4,5,5,4,4,7
+R000816,2025-H1,2025-04-17,E00380,Finance and Legal,Finance,Planning,E00376,4,5,5,4,4,8
+R000817,2025-H1,2025-04-17,E00381,Finance and Legal,Finance,Planning,E00376,4,5,3,2,4,5
+R000818,2025-H1,2025-04-17,E00384,Finance and Legal,Legal,Contracts,E00383,3,5,5,2,5,5
+R000819,2025-H2,2025-10-16,E00004,Learning Experience,Curriculum,Course Design,E00003,4,4,3,3,5,10
+R000820,2025-H2,2025-10-16,E00005,Learning Experience,Curriculum,Course Design,E00004,3,4,4,4,3,5
+R000821,2025-H2,2025-10-16,E00006,Learning Experience,Curriculum,Course Design,E00004,5,3,4,3,5,10
+R000822,2025-H2,2025-10-16,E00007,Learning Experience,Curriculum,Course Design,E00004,4,4,3,5,5,7
+R000823,2025-H2,2025-10-16,E00008,Learning Experience,Curriculum,Course Design,E00004,3,3,4,1,4,2
+R000824,2025-H2,2025-10-16,E00009,Learning Experience,Curriculum,Course Design,E00004,4,4,3,5,5,8
+R000825,2025-H2,2025-10-16,E00014,Learning Experience,Curriculum,Assessment Design,E00003,4,3,3,5,5,7
+R000826,2025-H2,2025-10-16,E00015,Learning Experience,Curriculum,Assessment Design,E00014,3,1,3,1,3,4
+R000827,2025-H2,2025-10-16,E00017,Learning Experience,Curriculum,Assessment Design,E00014,4,2,3,2,3,7
+R000828,2025-H2,2025-10-16,E00018,Learning Experience,Curriculum,Assessment Design,E00014,4,3,4,3,3,4
+R000829,2025-H2,2025-10-16,E00019,Learning Experience,Curriculum,Assessment Design,E00014,3,4,3,4,4,4
+R000830,2025-H2,2025-10-16,E00020,Learning Experience,Curriculum,Assessment Design,E00014,2,4,3,4,4,4
+R000831,2025-H2,2025-10-16,E00021,Learning Experience,Curriculum,Assessment Design,E00014,4,5,4,3,4,8
+R000832,2025-H2,2025-10-16,E00022,Learning Experience,Curriculum,Assessment Design,E00014,3,4,4,4,3,5
+R000833,2025-H2,2025-10-16,E00028,Learning Experience,Learning Science,Learner Research,E00027,4,5,5,5,5,8
+R000834,2025-H2,2025-10-16,E00029,Learning Experience,Learning Science,Learner Research,E00028,3,3,3,2,3,6
+R000835,2025-H2,2025-10-16,E00030,Learning Experience,Learning Science,Learner Research,E00028,5,4,5,4,4,10
+R000836,2025-H2,2025-10-16,E00031,Learning Experience,Learning Science,Learner Research,E00028,4,5,5,4,4,6
+R000837,2025-H2,2025-10-16,E00032,Learning Experience,Learning Science,Learner Research,E00028,4,5,5,5,5,8
+R000838,2025-H2,2025-10-16,E00033,Learning Experience,Learning Science,Efficacy Studies,E00027,4,3,4,4,5,7
+R000839,2025-H2,2025-10-16,E00034,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,4,5,10
+R000840,2025-H2,2025-10-16,E00037,Learning Experience,Learning Science,Efficacy Studies,E00033,5,4,3,5,5,6
+R000841,2025-H2,2025-10-16,E00038,Learning Experience,Learning Science,Efficacy Studies,E00033,4,5,5,3,4,8
+R000842,2025-H2,2025-10-16,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,5,4,4,5,5,10
+R000843,2025-H2,2025-10-16,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,4,4,3,4,4,9
+R000844,2025-H2,2025-10-16,E00042,Learning Experience,Learning Science,Efficacy Studies,E00033,5,4,3,5,3,9
+R000845,2025-H2,2025-10-16,E00046,Technology,Platform,Core Platform,E00045,5,3,3,3,3,8
+R000846,2025-H2,2025-10-16,E00047,Technology,Platform,Core Platform,E00045,5,5,5,4,5,10
+R000847,2025-H2,2025-10-16,E00048,Technology,Platform,Core Platform,E00045,3,2,4,4,5,4
+R000848,2025-H2,2025-10-16,E00049,Technology,Platform,Core Platform,E00045,4,4,4,4,4,8
+R000849,2025-H2,2025-10-16,E00052,Technology,Platform,Core Platform,E00045,4,4,3,4,4,7
+R000850,2025-H2,2025-10-16,E00054,Technology,Platform,Core Platform,E00045,3,4,4,5,5,4
+R000851,2025-H2,2025-10-16,E00055,Technology,Platform,Cloud Operations,E00044,4,5,3,3,4,9
+R000852,2025-H2,2025-10-16,E00056,Technology,Platform,Cloud Operations,E00055,4,4,4,4,5,7
+R000853,2025-H2,2025-10-16,E00057,Technology,Platform,Cloud Operations,E00055,4,4,5,3,5,9
+R000854,2025-H2,2025-10-16,E00058,Technology,Platform,Cloud Operations,E00055,4,4,4,3,4,7
+R000855,2025-H2,2025-10-16,E00059,Technology,Platform,Cloud Operations,E00055,5,5,3,5,3,10
+R000856,2025-H2,2025-10-16,E00060,Technology,Platform,Cloud Operations,E00055,4,4,5,4,4,7
+R000857,2025-H2,2025-10-16,E00063,Technology,Platform,Cloud Operations,E00055,4,5,4,3,5,6
+R000858,2025-H2,2025-10-16,E00065,Technology,Platform,Cloud Operations,E00055,4,4,3,4,4,6
+R000859,2025-H2,2025-10-16,E00066,Technology,Platform,Cloud Operations,E00055,2,3,4,3,3,2
+R000860,2025-H2,2025-10-16,E00071,Technology,Applications,Web App,E00070,4,3,4,4,4,8
+R000861,2025-H2,2025-10-16,E00072,Technology,Applications,Web App,E00071,4,5,5,3,5,9
+R000862,2025-H2,2025-10-16,E00073,Technology,Applications,Web App,E00071,4,4,4,4,3,9
+R000863,2025-H2,2025-10-16,E00074,Technology,Applications,Web App,E00071,5,5,4,3,5,9
+R000864,2025-H2,2025-10-16,E00075,Technology,Applications,Web App,E00071,5,3,5,4,4,10
+R000865,2025-H2,2025-10-16,E00076,Technology,Applications,Web App,E00071,4,3,4,4,4,7
+R000866,2025-H2,2025-10-16,E00078,Technology,Applications,Web App,E00071,5,5,2,4,5,8
+R000867,2025-H2,2025-10-16,E00079,Technology,Applications,Web App,E00071,3,4,4,3,3,7
+R000868,2025-H2,2025-10-16,E00080,Technology,Applications,Web App,E00071,3,4,5,2,4,6
+R000869,2025-H2,2025-10-16,E00084,Technology,Applications,Web App,E00071,5,4,4,4,5,10
+R000870,2025-H2,2025-10-16,E00085,Technology,Applications,Web App,E00071,4,5,3,3,4,6
+R000871,2025-H2,2025-10-16,E00086,Technology,Applications,Mobile App,E00070,3,3,3,3,4,6
+R000872,2025-H2,2025-10-16,E00087,Technology,Applications,Mobile App,E00086,2,4,3,3,4,3
+R000873,2025-H2,2025-10-16,E00089,Technology,Applications,Mobile App,E00086,4,4,4,3,4,6
+R000874,2025-H2,2025-10-16,E00090,Technology,Applications,Mobile App,E00086,5,4,4,4,3,10
+R000875,2025-H2,2025-10-16,E00091,Technology,Applications,Mobile App,E00086,2,3,2,3,3,5
+R000876,2025-H2,2025-10-16,E00092,Technology,Applications,Mobile App,E00086,5,5,3,5,4,9
+R000877,2025-H2,2025-10-16,E00096,Technology,Applications,Mobile App,E00086,2,4,3,2,4,4
+R000878,2025-H2,2025-10-16,E00108,Technology,Applications,Classroom Tools,E00070,4,5,4,5,4,7
+R000879,2025-H2,2025-10-16,E00110,Technology,Applications,Classroom Tools,E00108,3,4,5,4,4,6
+R000880,2025-H2,2025-10-16,E00111,Technology,Applications,Classroom Tools,E00108,4,4,3,3,5,9
+R000881,2025-H2,2025-10-16,E00114,Technology,Applications,Classroom Tools,E00108,3,4,4,5,4,4
+R000882,2025-H2,2025-10-16,E00118,Technology,Data,Data Engineering,E00117,4,4,4,5,4,8
+R000883,2025-H2,2025-10-16,E00119,Technology,Data,Data Engineering,E00118,3,3,2,2,3,5
+R000884,2025-H2,2025-10-16,E00120,Technology,Data,Data Engineering,E00118,5,3,4,3,4,8
+R000885,2025-H2,2025-10-16,E00121,Technology,Data,Data Engineering,E00118,4,4,5,5,3,9
+R000886,2025-H2,2025-10-16,E00122,Technology,Data,Data Engineering,E00118,4,3,3,3,4,6
+R000887,2025-H2,2025-10-16,E00123,Technology,Data,Data Engineering,E00118,4,4,4,4,3,8
+R000888,2025-H2,2025-10-16,E00124,Technology,Data,Data Engineering,E00118,4,5,4,2,5,9
+R000889,2025-H2,2025-10-16,E00126,Technology,Data,Data Engineering,E00118,3,4,4,3,4,6
+R000890,2025-H2,2025-10-16,E00127,Technology,Data,Data Engineering,E00118,4,4,5,4,3,8
+R000891,2025-H2,2025-10-16,E00128,Technology,Data,Data Engineering,E00118,2,3,3,5,5,2
+R000892,2025-H2,2025-10-16,E00134,Technology,Data,Data Engineering,E00118,2,5,3,3,3,4
+R000893,2025-H2,2025-10-16,E00135,Technology,Data,Learning Insights,E00117,4,2,3,2,3,9
+R000894,2025-H2,2025-10-16,E00138,Technology,Data,Learning Insights,E00135,5,4,2,4,5,10
+R000895,2025-H2,2025-10-16,E00139,Technology,Data,Learning Insights,E00135,3,4,3,4,4,7
+R000896,2025-H2,2025-10-16,E00140,Technology,Data,Learning Insights,E00135,4,4,5,3,5,10
+R000897,2025-H2,2025-10-16,E00141,Technology,Data,Learning Insights,E00135,3,4,2,2,2,5
+R000898,2025-H2,2025-10-16,E00143,Technology,Data,Learning Insights,E00135,4,4,5,5,5,7
+R000899,2025-H2,2025-10-16,E00144,Technology,Data,Learning Insights,E00135,3,2,3,1,3,4
+R000900,2025-H2,2025-10-16,E00145,Technology,Data,Learning Insights,E00135,3,5,3,4,4,6
+R000901,2025-H2,2025-10-16,E00146,Technology,Data,Learning Insights,E00135,4,3,4,5,5,9
+R000902,2025-H2,2025-10-16,E00147,Technology,Data,Learning Insights,E00135,4,4,3,3,4,9
+R000903,2025-H2,2025-10-16,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,3,3,2,5
+R000904,2025-H2,2025-10-16,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,3,4,4,4
+R000905,2025-H2,2025-10-16,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,4,3,3,4
+R000906,2025-H2,2025-10-16,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,4,2,3,6
+R000907,2025-H2,2025-10-16,E00169,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,2,5,5,9
+R000908,2025-H2,2025-10-16,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,3,4,5,3,5,6
+R000909,2025-H2,2025-10-16,E00177,Learner Success,Coaching,Onboarding Coaches,E00161,5,4,4,4,4,9
+R000910,2025-H2,2025-10-16,E00179,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,4,2,3,6
+R000911,2025-H2,2025-10-16,E00181,Learner Success,Coaching,Study Coaches,E00160,4,4,3,3,4,9
+R000912,2025-H2,2025-10-16,E00182,Learner Success,Coaching,Study Coaches,E00181,4,5,4,4,5,5
+R000913,2025-H2,2025-10-16,E00183,Learner Success,Coaching,Study Coaches,E00181,4,4,3,4,3,8
+R000914,2025-H2,2025-10-16,E00184,Learner Success,Coaching,Study Coaches,E00181,4,3,2,4,3,8
+R000915,2025-H2,2025-10-16,E00185,Learner Success,Coaching,Study Coaches,E00181,4,3,4,3,3,9
+R000916,2025-H2,2025-10-16,E00189,Learner Success,Coaching,Study Coaches,E00181,4,5,4,3,4,6
+R000917,2025-H2,2025-10-16,E00190,Learner Success,Coaching,Study Coaches,E00181,3,4,3,3,4,5
+R000918,2025-H2,2025-10-16,E00191,Learner Success,Coaching,Study Coaches,E00181,3,3,3,3,4,6
+R000919,2025-H2,2025-10-16,E00192,Learner Success,Coaching,Study Coaches,E00181,5,3,4,4,5,8
+R000920,2025-H2,2025-10-16,E00205,Learner Success,Help Desk,Tier A,E00204,4,5,4,3,3,7
+R000921,2025-H2,2025-10-16,E00206,Learner Success,Help Desk,Tier A,E00205,4,5,3,4,2,8
+R000922,2025-H2,2025-10-16,E00207,Learner Success,Help Desk,Tier A,E00205,2,2,2,3,4,5
+R000923,2025-H2,2025-10-16,E00208,Learner Success,Help Desk,Tier A,E00205,3,3,4,3,4,6
+R000924,2025-H2,2025-10-16,E00209,Learner Success,Help Desk,Tier A,E00205,5,4,5,5,5,10
+R000925,2025-H2,2025-10-16,E00210,Learner Success,Help Desk,Tier A,E00205,3,4,4,4,5,5
+R000926,2025-H2,2025-10-16,E00211,Learner Success,Help Desk,Tier A,E00205,2,2,4,2,4,3
+R000927,2025-H2,2025-10-16,E00212,Learner Success,Help Desk,Tier A,E00205,4,3,3,3,3,6
+R000928,2025-H2,2025-10-16,E00214,Learner Success,Help Desk,Tier A,E00205,3,3,3,4,3,6
+R000929,2025-H2,2025-10-16,E00217,Learner Success,Help Desk,Tier A,E00205,4,2,4,3,4,8
+R000930,2025-H2,2025-10-16,E00218,Learner Success,Help Desk,Tier A,E00205,3,4,4,5,3,4
+R000931,2025-H2,2025-10-16,E00220,Learner Success,Help Desk,Tier A,E00205,4,3,4,2,4,7
+R000932,2025-H2,2025-10-16,E00246,Learner Success,Help Desk,Tier A,E00205,3,2,2,3,3,5
+R000933,2025-H2,2025-10-16,E00250,Learner Success,Help Desk,Tier B,E00204,4,4,4,4,2,7
+R000934,2025-H2,2025-10-16,E00251,Learner Success,Help Desk,Tier B,E00250,4,5,3,4,4,8
+R000935,2025-H2,2025-10-16,E00252,Learner Success,Help Desk,Tier B,E00250,3,4,3,4,4,4
+R000936,2025-H2,2025-10-16,E00253,Learner Success,Help Desk,Tier B,E00250,4,5,3,3,5,6
+R000937,2025-H2,2025-10-16,E00254,Learner Success,Help Desk,Tier B,E00250,4,5,3,3,4,9
+R000938,2025-H2,2025-10-16,E00255,Learner Success,Help Desk,Tier B,E00250,4,3,4,2,3,9
+R000939,2025-H2,2025-10-16,E00257,Learner Success,Help Desk,Tier B,E00250,5,4,4,4,5,9
+R000940,2025-H2,2025-10-16,E00258,Learner Success,Help Desk,Tier B,E00250,3,4,4,4,4,6
+R000941,2025-H2,2025-10-16,E00259,Learner Success,Help Desk,Tier B,E00250,4,5,3,4,4,9
+R000942,2025-H2,2025-10-16,E00260,Learner Success,Help Desk,Tier B,E00250,3,4,3,3,4,5
+R000943,2025-H2,2025-10-16,E00261,Learner Success,Help Desk,Tier B,E00250,2,3,3,4,3,4
+R000944,2025-H2,2025-10-16,E00266,Learner Success,Help Desk,Tier B,E00250,3,1,2,2,3,5
+R000945,2025-H2,2025-10-16,E00277,Learner Success,Help Desk,Tier B,E00250,4,3,2,3,4,7
+R000946,2025-H2,2025-10-16,E00282,Partnerships,Institutions,Universities,E00281,4,4,4,4,3,8
+R000947,2025-H2,2025-10-16,E00283,Partnerships,Institutions,Universities,E00282,4,4,4,4,4,7
+R000948,2025-H2,2025-10-16,E00285,Partnerships,Institutions,Universities,E00282,4,4,3,3,5,7
+R000949,2025-H2,2025-10-16,E00287,Partnerships,Institutions,Universities,E00282,3,3,2,4,3,5
+R000950,2025-H2,2025-10-16,E00290,Partnerships,Institutions,Corporate Programs,E00281,4,4,5,5,4,8
+R000951,2025-H2,2025-10-16,E00291,Partnerships,Institutions,Corporate Programs,E00290,5,3,4,1,4,10
+R000952,2025-H2,2025-10-16,E00292,Partnerships,Institutions,Corporate Programs,E00290,3,4,4,4,4,6
+R000953,2025-H2,2025-10-16,E00293,Partnerships,Institutions,Corporate Programs,E00290,4,5,3,4,4,7
+R000954,2025-H2,2025-10-16,E00295,Partnerships,Community,Alumni Network,E00294,5,5,4,5,3,10
+R000955,2025-H2,2025-10-16,E00296,Partnerships,Community,Alumni Network,E00295,4,4,4,4,5,6
+R000956,2025-H2,2025-10-16,E00297,Partnerships,Community,Alumni Network,E00295,5,4,4,3,4,7
+R000957,2025-H2,2025-10-16,E00299,Partnerships,Community,Alumni Network,E00295,3,3,3,4,4,4
+R000958,2025-H2,2025-10-16,E00301,Partnerships,Community,Ambassadors,E00300,4,4,4,3,3,8
+R000959,2025-H2,2025-10-16,E00302,Partnerships,Community,Ambassadors,E00300,3,2,3,2,4,5
+R000960,2025-H2,2025-10-16,E00303,Partnerships,Community,Ambassadors,E00300,4,3,3,4,3,10
+R000961,2025-H2,2025-10-16,E00304,Partnerships,Community,Ambassadors,E00300,5,4,5,4,4,8
+R000962,2025-H2,2025-10-16,E00305,Partnerships,Community,Ambassadors,E00300,3,3,3,4,2,7
+R000963,2025-H2,2025-10-16,E00318,Partnerships,Community,Ambassadors,E00300,4,3,4,2,2,9
+R000964,2025-H2,2025-10-16,E00319,Partnerships,Community,Ambassadors,E00300,3,5,2,3,4,4
+R000965,2025-H2,2025-10-16,E00322,Outreach,Brand and Content,Editorial,E00321,5,5,3,4,4,10
+R000966,2025-H2,2025-10-16,E00323,Outreach,Brand and Content,Editorial,E00322,5,2,5,3,3,10
+R000967,2025-H2,2025-10-16,E00324,Outreach,Brand and Content,Editorial,E00322,4,4,3,3,4,9
+R000968,2025-H2,2025-10-16,E00325,Outreach,Brand and Content,Editorial,E00322,5,3,4,3,5,10
+R000969,2025-H2,2025-10-16,E00326,Outreach,Brand and Content,Editorial,E00322,3,4,3,4,4,3
+R000970,2025-H2,2025-10-16,E00327,Outreach,Brand and Content,Editorial,E00322,4,4,3,4,3,8
+R000971,2025-H2,2025-10-16,E00332,Outreach,Brand and Content,Campaigns,E00321,3,5,3,5,5,6
+R000972,2025-H2,2025-10-16,E00333,Outreach,Brand and Content,Campaigns,E00332,3,3,3,3,3,5
+R000973,2025-H2,2025-10-16,E00334,Outreach,Brand and Content,Campaigns,E00332,5,4,5,5,5,10
+R000974,2025-H2,2025-10-16,E00335,Outreach,Brand and Content,Campaigns,E00332,3,5,2,3,5,7
+R000975,2025-H2,2025-10-16,E00336,Outreach,Brand and Content,Campaigns,E00332,5,5,5,5,5,10
+R000976,2025-H2,2025-10-16,E00337,Outreach,Brand and Content,Campaigns,E00332,4,4,4,4,4,8
+R000977,2025-H2,2025-10-16,E00338,Outreach,Brand and Content,Campaigns,E00332,4,5,4,4,3,9
+R000978,2025-H2,2025-10-16,E00343,People and Culture,Talent,Recruiting,E00342,3,3,4,3,4,4
+R000979,2025-H2,2025-10-16,E00344,People and Culture,Talent,Recruiting,E00343,3,4,4,4,4,6
+R000980,2025-H2,2025-10-16,E00346,People and Culture,Talent,Recruiting,E00343,4,3,5,2,4,7
+R000981,2025-H2,2025-10-16,E00350,People and Culture,Workplace,Culture and Events,E00349,4,5,5,5,4,6
+R000982,2025-H2,2025-10-16,E00351,People and Culture,Workplace,Culture and Events,E00350,3,3,5,2,3,5
+R000983,2025-H2,2025-10-16,E00352,People and Culture,Workplace,Culture and Events,E00350,5,4,4,4,3,8
+R000984,2025-H2,2025-10-16,E00353,People and Culture,Workplace,Culture and Events,E00350,3,3,4,2,2,4
+R000985,2025-H2,2025-10-16,E00354,People and Culture,Workplace,Culture and Events,E00350,3,3,3,2,3,7
+R000986,2025-H2,2025-10-16,E00355,People and Culture,Workplace,Culture and Events,E00350,3,4,4,3,3,5
+R000987,2025-H2,2025-10-16,E00359,People and Culture,Workplace,Workplace Operations,E00349,4,4,3,4,5,6
+R000988,2025-H2,2025-10-16,E00360,People and Culture,Workplace,Workplace Operations,E00359,4,5,4,4,5,7
+R000989,2025-H2,2025-10-16,E00361,People and Culture,Workplace,Workplace Operations,E00359,3,3,4,3,3,6
+R000990,2025-H2,2025-10-16,E00363,People and Culture,Workplace,Workplace Operations,E00359,4,4,3,5,4,10
+R000991,2025-H2,2025-10-16,E00364,People and Culture,Workplace,Workplace Operations,E00359,5,4,4,4,3,9
+R000992,2025-H2,2025-10-16,E00365,People and Culture,Workplace,Workplace Operations,E00359,4,3,2,3,3,7
+R000993,2025-H2,2025-10-16,E00368,Finance and Legal,Finance,Accounting,E00367,5,4,4,3,4,10
+R000994,2025-H2,2025-10-16,E00369,Finance and Legal,Finance,Accounting,E00368,4,3,3,4,5,6
+R000995,2025-H2,2025-10-16,E00370,Finance and Legal,Finance,Accounting,E00368,4,4,3,3,5,7
+R000996,2025-H2,2025-10-16,E00371,Finance and Legal,Finance,Accounting,E00368,5,4,3,4,4,9
+R000997,2025-H2,2025-10-16,E00376,Finance and Legal,Finance,Planning,E00367,5,4,3,4,5,9
+R000998,2025-H2,2025-10-16,E00378,Finance and Legal,Finance,Planning,E00376,4,4,4,4,5,8
+R000999,2025-H2,2025-10-16,E00379,Finance and Legal,Finance,Planning,E00376,4,4,4,4,5,8
+R001000,2025-H2,2025-10-16,E00380,Finance and Legal,Finance,Planning,E00376,3,5,4,3,5,7
+R001001,2025-H2,2025-10-16,E00381,Finance and Legal,Finance,Planning,E00376,5,4,3,3,5,10
+R001002,2025-H2,2025-10-16,E00384,Finance and Legal,Legal,Contracts,E00383,4,4,4,3,3,8
+R001003,2025-H2,2025-10-16,E00386,Finance and Legal,Legal,Contracts,E00384,3,3,3,4,2,4
+R001004,2026-H1,2026-04-16,E00004,Learning Experience,Curriculum,Course Design,E00003,4,5,3,4,5,7
+R001005,2026-H1,2026-04-16,E00005,Learning Experience,Curriculum,Course Design,E00004,4,4,4,5,3,8
+R001006,2026-H1,2026-04-16,E00006,Learning Experience,Curriculum,Course Design,E00004,5,5,3,4,4,10
+R001007,2026-H1,2026-04-16,E00007,Learning Experience,Curriculum,Course Design,E00004,4,4,4,3,5,7
+R001008,2026-H1,2026-04-16,E00008,Learning Experience,Curriculum,Course Design,E00004,4,3,4,3,4,7
+R001009,2026-H1,2026-04-16,E00009,Learning Experience,Curriculum,Course Design,E00004,4,3,4,4,5,8
+R001010,2026-H1,2026-04-16,E00014,Learning Experience,Curriculum,Assessment Design,E00003,5,5,4,4,5,10
+R001011,2026-H1,2026-04-16,E00016,Learning Experience,Curriculum,Assessment Design,E00014,3,3,3,3,4,3
+R001012,2026-H1,2026-04-16,E00017,Learning Experience,Curriculum,Assessment Design,E00014,3,4,4,3,3,4
+R001013,2026-H1,2026-04-16,E00018,Learning Experience,Curriculum,Assessment Design,E00014,4,4,5,3,3,8
+R001014,2026-H1,2026-04-16,E00020,Learning Experience,Curriculum,Assessment Design,E00014,5,2,3,3,4,10
+R001015,2026-H1,2026-04-16,E00021,Learning Experience,Curriculum,Assessment Design,E00014,4,4,4,5,4,6
+R001016,2026-H1,2026-04-16,E00022,Learning Experience,Curriculum,Assessment Design,E00014,3,4,4,4,4,7
+R001017,2026-H1,2026-04-16,E00028,Learning Experience,Learning Science,Learner Research,E00027,5,4,4,3,5,9
+R001018,2026-H1,2026-04-16,E00029,Learning Experience,Learning Science,Learner Research,E00028,3,3,3,2,3,5
+R001019,2026-H1,2026-04-16,E00030,Learning Experience,Learning Science,Learner Research,E00028,4,4,4,3,5,7
+R001020,2026-H1,2026-04-16,E00031,Learning Experience,Learning Science,Learner Research,E00028,5,5,5,3,4,10
+R001021,2026-H1,2026-04-16,E00032,Learning Experience,Learning Science,Learner Research,E00028,5,5,4,5,5,10
+R001022,2026-H1,2026-04-16,E00033,Learning Experience,Learning Science,Efficacy Studies,E00027,4,4,4,4,3,8
+R001023,2026-H1,2026-04-16,E00034,Learning Experience,Learning Science,Efficacy Studies,E00033,5,4,4,4,5,10
+R001024,2026-H1,2026-04-16,E00037,Learning Experience,Learning Science,Efficacy Studies,E00033,4,5,5,4,5,9
+R001025,2026-H1,2026-04-16,E00038,Learning Experience,Learning Science,Efficacy Studies,E00033,4,4,4,4,5,8
+R001026,2026-H1,2026-04-16,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,2,4,5,4,4,3
+R001027,2026-H1,2026-04-16,E00042,Learning Experience,Learning Science,Efficacy Studies,E00033,2,3,2,3,3,3
+R001028,2026-H1,2026-04-16,E00045,Technology,Platform,Core Platform,E00044,4,4,4,4,4,9
+R001029,2026-H1,2026-04-16,E00046,Technology,Platform,Core Platform,E00045,3,4,2,3,3,6
+R001030,2026-H1,2026-04-16,E00047,Technology,Platform,Core Platform,E00045,5,4,5,5,5,10
+R001031,2026-H1,2026-04-16,E00048,Technology,Platform,Core Platform,E00045,3,3,3,5,4,6
+R001032,2026-H1,2026-04-16,E00049,Technology,Platform,Core Platform,E00045,5,4,4,2,3,8
+R001033,2026-H1,2026-04-16,E00050,Technology,Platform,Core Platform,E00045,5,5,4,4,4,8
+R001034,2026-H1,2026-04-16,E00051,Technology,Platform,Core Platform,E00045,4,4,4,5,4,7
+R001035,2026-H1,2026-04-16,E00052,Technology,Platform,Core Platform,E00045,5,4,5,3,5,10
+R001036,2026-H1,2026-04-16,E00054,Technology,Platform,Core Platform,E00045,3,4,4,4,4,4
+R001037,2026-H1,2026-04-16,E00055,Technology,Platform,Cloud Operations,E00044,3,3,4,3,5,7
+R001038,2026-H1,2026-04-16,E00056,Technology,Platform,Cloud Operations,E00055,4,4,4,5,5,7
+R001039,2026-H1,2026-04-16,E00057,Technology,Platform,Cloud Operations,E00055,5,5,3,4,4,8
+R001040,2026-H1,2026-04-16,E00058,Technology,Platform,Cloud Operations,E00055,5,3,5,5,5,10
+R001041,2026-H1,2026-04-16,E00059,Technology,Platform,Cloud Operations,E00055,3,4,3,4,4,5
+R001042,2026-H1,2026-04-16,E00060,Technology,Platform,Cloud Operations,E00055,5,3,5,3,4,10
+R001043,2026-H1,2026-04-16,E00062,Technology,Platform,Cloud Operations,E00055,3,4,4,4,5,6
+R001044,2026-H1,2026-04-16,E00063,Technology,Platform,Cloud Operations,E00055,5,4,4,5,4,9
+R001045,2026-H1,2026-04-16,E00064,Technology,Platform,Cloud Operations,E00055,3,3,4,3,3,7
+R001046,2026-H1,2026-04-16,E00065,Technology,Platform,Cloud Operations,E00055,5,3,3,4,5,10
+R001047,2026-H1,2026-04-16,E00066,Technology,Platform,Cloud Operations,E00055,3,5,4,2,4,4
+R001048,2026-H1,2026-04-16,E00071,Technology,Applications,Web App,E00070,4,5,4,3,4,7
+R001049,2026-H1,2026-04-16,E00073,Technology,Applications,Web App,E00071,4,5,4,3,4,8
+R001050,2026-H1,2026-04-16,E00074,Technology,Applications,Web App,E00071,4,5,5,3,4,9
+R001051,2026-H1,2026-04-16,E00075,Technology,Applications,Web App,E00071,5,3,4,5,5,10
+R001052,2026-H1,2026-04-16,E00076,Technology,Applications,Web App,E00071,3,4,3,4,4,5
+R001053,2026-H1,2026-04-16,E00077,Technology,Applications,Web App,E00071,4,5,3,3,4,7
+R001054,2026-H1,2026-04-16,E00078,Technology,Applications,Web App,E00071,3,4,5,5,5,6
+R001055,2026-H1,2026-04-16,E00079,Technology,Applications,Web App,E00071,4,5,5,4,5,7
+R001056,2026-H1,2026-04-16,E00084,Technology,Applications,Web App,E00071,3,5,5,5,5,6
+R001057,2026-H1,2026-04-16,E00085,Technology,Applications,Web App,E00071,2,3,3,3,3,3
+R001058,2026-H1,2026-04-16,E00086,Technology,Applications,Mobile App,E00070,4,4,4,3,3,8
+R001059,2026-H1,2026-04-16,E00088,Technology,Applications,Mobile App,E00086,5,3,5,3,4,9
+R001060,2026-H1,2026-04-16,E00089,Technology,Applications,Mobile App,E00086,2,3,4,3,3,1
+R001061,2026-H1,2026-04-16,E00090,Technology,Applications,Mobile App,E00086,5,4,5,4,5,7
+R001062,2026-H1,2026-04-16,E00091,Technology,Applications,Mobile App,E00086,3,3,3,4,3,4
+R001063,2026-H1,2026-04-16,E00092,Technology,Applications,Mobile App,E00086,4,4,3,5,5,8
+R001064,2026-H1,2026-04-16,E00093,Technology,Applications,Mobile App,E00086,5,4,4,4,5,9
+R001065,2026-H1,2026-04-16,E00094,Technology,Applications,Mobile App,E00086,5,3,2,4,5,9
+R001066,2026-H1,2026-04-16,E00095,Technology,Applications,Mobile App,E00086,5,4,4,4,4,8
+R001067,2026-H1,2026-04-16,E00096,Technology,Applications,Mobile App,E00086,3,2,4,3,4,8
+R001068,2026-H1,2026-04-16,E00101,Technology,Applications,Mobile App,E00086,3,3,4,3,3,4
+R001069,2026-H1,2026-04-16,E00108,Technology,Applications,Classroom Tools,E00070,5,5,4,5,5,10
+R001070,2026-H1,2026-04-16,E00109,Technology,Applications,Classroom Tools,E00108,4,4,5,4,5,7
+R001071,2026-H1,2026-04-16,E00110,Technology,Applications,Classroom Tools,E00108,5,3,4,3,4,10
+R001072,2026-H1,2026-04-16,E00111,Technology,Applications,Classroom Tools,E00108,3,4,4,4,5,6
+R001073,2026-H1,2026-04-16,E00116,Technology,Applications,Classroom Tools,E00108,4,3,5,4,4,9
+R001074,2026-H1,2026-04-16,E00118,Technology,Data,Data Engineering,E00117,5,5,5,4,5,9
+R001075,2026-H1,2026-04-16,E00120,Technology,Data,Data Engineering,E00118,4,4,3,4,2,7
+R001076,2026-H1,2026-04-16,E00121,Technology,Data,Data Engineering,E00118,3,3,4,2,3,4
+R001077,2026-H1,2026-04-16,E00122,Technology,Data,Data Engineering,E00118,3,4,4,4,3,5
+R001078,2026-H1,2026-04-16,E00123,Technology,Data,Data Engineering,E00118,2,4,2,4,4,2
+R001079,2026-H1,2026-04-16,E00124,Technology,Data,Data Engineering,E00118,5,4,4,2,3,10
+R001080,2026-H1,2026-04-16,E00125,Technology,Data,Data Engineering,E00118,4,4,2,3,3,10
+R001081,2026-H1,2026-04-16,E00126,Technology,Data,Data Engineering,E00118,4,5,4,4,3,7
+R001082,2026-H1,2026-04-16,E00127,Technology,Data,Data Engineering,E00118,4,5,5,5,5,9
+R001083,2026-H1,2026-04-16,E00128,Technology,Data,Data Engineering,E00118,5,5,3,3,5,9
+R001084,2026-H1,2026-04-16,E00132,Technology,Data,Data Engineering,E00118,4,4,2,5,2,7
+R001085,2026-H1,2026-04-16,E00135,Technology,Data,Learning Insights,E00117,4,3,3,3,2,10
+R001086,2026-H1,2026-04-16,E00136,Technology,Data,Learning Insights,E00135,4,4,5,4,4,7
+R001087,2026-H1,2026-04-16,E00139,Technology,Data,Learning Insights,E00135,4,4,3,3,3,9
+R001088,2026-H1,2026-04-16,E00141,Technology,Data,Learning Insights,E00135,2,3,3,3,4,3
+R001089,2026-H1,2026-04-16,E00144,Technology,Data,Learning Insights,E00135,4,3,3,4,4,8
+R001090,2026-H1,2026-04-16,E00145,Technology,Data,Learning Insights,E00135,4,5,5,4,5,6
+R001091,2026-H1,2026-04-16,E00161,Learner Success,Coaching,Onboarding Coaches,E00160,4,4,4,5,3,7
+R001092,2026-H1,2026-04-16,E00162,Learner Success,Coaching,Onboarding Coaches,E00161,4,4,5,3,4,9
+R001093,2026-H1,2026-04-16,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,3,4,5,6
+R001094,2026-H1,2026-04-16,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,4,2,3,2
+R001095,2026-H1,2026-04-16,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,4,4,4,6
+R001096,2026-H1,2026-04-16,E00169,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,4,4,5,9
+R001097,2026-H1,2026-04-16,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,3,5,4,4,2,7
+R001098,2026-H1,2026-04-16,E00177,Learner Success,Coaching,Onboarding Coaches,E00161,4,5,4,4,4,9
+R001099,2026-H1,2026-04-16,E00181,Learner Success,Coaching,Study Coaches,E00160,4,4,3,2,3,7
+R001100,2026-H1,2026-04-16,E00182,Learner Success,Coaching,Study Coaches,E00181,5,5,5,4,4,10
+R001101,2026-H1,2026-04-16,E00183,Learner Success,Coaching,Study Coaches,E00181,3,4,4,2,5,5
+R001102,2026-H1,2026-04-16,E00184,Learner Success,Coaching,Study Coaches,E00181,4,5,4,4,4,6
+R001103,2026-H1,2026-04-16,E00185,Learner Success,Coaching,Study Coaches,E00181,4,4,3,4,4,9
+R001104,2026-H1,2026-04-16,E00186,Learner Success,Coaching,Study Coaches,E00181,5,5,3,2,5,7
+R001105,2026-H1,2026-04-16,E00188,Learner Success,Coaching,Study Coaches,E00181,5,5,5,5,4,10
+R001106,2026-H1,2026-04-16,E00190,Learner Success,Coaching,Study Coaches,E00181,4,4,4,4,2,9
+R001107,2026-H1,2026-04-16,E00191,Learner Success,Coaching,Study Coaches,E00181,4,4,4,3,2,8
+R001108,2026-H1,2026-04-16,E00192,Learner Success,Coaching,Study Coaches,E00181,5,4,5,4,5,9
+R001109,2026-H1,2026-04-16,E00193,Learner Success,Coaching,Study Coaches,E00181,5,5,4,5,4,9
+R001110,2026-H1,2026-04-16,E00205,Learner Success,Help Desk,Tier A,E00204,4,4,3,4,3,9
+R001111,2026-H1,2026-04-16,E00206,Learner Success,Help Desk,Tier A,E00205,2,3,3,4,5,3
+R001112,2026-H1,2026-04-16,E00208,Learner Success,Help Desk,Tier A,E00205,4,5,2,1,5,6
+R001113,2026-H1,2026-04-16,E00209,Learner Success,Help Desk,Tier A,E00205,4,4,3,3,4,9
+R001114,2026-H1,2026-04-16,E00210,Learner Success,Help Desk,Tier A,E00205,4,5,3,4,4,9
+R001115,2026-H1,2026-04-16,E00211,Learner Success,Help Desk,Tier A,E00205,2,3,2,4,3,5
+R001116,2026-H1,2026-04-16,E00212,Learner Success,Help Desk,Tier A,E00205,5,4,4,4,4,8
+R001117,2026-H1,2026-04-16,E00217,Learner Success,Help Desk,Tier A,E00205,4,4,2,3,4,7
+R001118,2026-H1,2026-04-16,E00218,Learner Success,Help Desk,Tier A,E00205,2,3,2,3,3,3
+R001119,2026-H1,2026-04-16,E00220,Learner Success,Help Desk,Tier A,E00205,3,1,2,3,3,5
+R001120,2026-H1,2026-04-16,E00250,Learner Success,Help Desk,Tier B,E00204,5,4,3,5,3,7
+R001121,2026-H1,2026-04-16,E00251,Learner Success,Help Desk,Tier B,E00250,3,4,4,4,4,5
+R001122,2026-H1,2026-04-16,E00252,Learner Success,Help Desk,Tier B,E00250,5,3,4,4,4,10
+R001123,2026-H1,2026-04-16,E00253,Learner Success,Help Desk,Tier B,E00250,5,4,5,4,4,9
+R001124,2026-H1,2026-04-16,E00254,Learner Success,Help Desk,Tier B,E00250,3,5,5,5,4,6
+R001125,2026-H1,2026-04-16,E00255,Learner Success,Help Desk,Tier B,E00250,4,3,3,3,4,7
+R001126,2026-H1,2026-04-16,E00256,Learner Success,Help Desk,Tier B,E00250,4,4,3,4,4,9
+R001127,2026-H1,2026-04-16,E00257,Learner Success,Help Desk,Tier B,E00250,5,4,4,3,5,10
+R001128,2026-H1,2026-04-16,E00258,Learner Success,Help Desk,Tier B,E00250,3,4,3,3,3,7
+R001129,2026-H1,2026-04-16,E00259,Learner Success,Help Desk,Tier B,E00250,3,5,2,5,4,5
+R001130,2026-H1,2026-04-16,E00260,Learner Success,Help Desk,Tier B,E00250,5,4,5,4,3,9
+R001131,2026-H1,2026-04-16,E00261,Learner Success,Help Desk,Tier B,E00250,5,4,2,4,3,10
+R001132,2026-H1,2026-04-16,E00264,Learner Success,Help Desk,Tier B,E00250,4,4,5,5,5,9
+R001133,2026-H1,2026-04-16,E00282,Partnerships,Institutions,Universities,E00281,3,3,5,4,5,6
+R001134,2026-H1,2026-04-16,E00283,Partnerships,Institutions,Universities,E00282,4,4,4,3,4,10
+R001135,2026-H1,2026-04-16,E00284,Partnerships,Institutions,Universities,E00282,4,3,3,3,3,8
+R001136,2026-H1,2026-04-16,E00285,Partnerships,Institutions,Universities,E00282,4,5,3,4,4,8
+R001137,2026-H1,2026-04-16,E00290,Partnerships,Institutions,Corporate Programs,E00281,4,4,3,5,3,9
+R001138,2026-H1,2026-04-16,E00291,Partnerships,Institutions,Corporate Programs,E00290,4,2,4,4,4,8
+R001139,2026-H1,2026-04-16,E00292,Partnerships,Institutions,Corporate Programs,E00290,2,4,3,4,4,3
+R001140,2026-H1,2026-04-16,E00295,Partnerships,Community,Alumni Network,E00294,5,5,5,5,5,10
+R001141,2026-H1,2026-04-16,E00297,Partnerships,Community,Alumni Network,E00295,4,5,4,4,4,8
+R001142,2026-H1,2026-04-16,E00298,Partnerships,Community,Alumni Network,E00295,4,5,4,4,3,8
+R001143,2026-H1,2026-04-16,E00299,Partnerships,Community,Alumni Network,E00295,4,5,4,2,4,7
+R001144,2026-H1,2026-04-16,E00300,Partnerships,Community,Ambassadors,E00294,3,3,3,2,4,4
+R001145,2026-H1,2026-04-16,E00301,Partnerships,Community,Ambassadors,E00300,3,4,3,3,4,3
+R001146,2026-H1,2026-04-16,E00302,Partnerships,Community,Ambassadors,E00300,4,4,3,3,4,6
+R001147,2026-H1,2026-04-16,E00303,Partnerships,Community,Ambassadors,E00300,3,4,5,4,4,5
+R001148,2026-H1,2026-04-16,E00304,Partnerships,Community,Ambassadors,E00300,3,4,4,3,5,5
+R001149,2026-H1,2026-04-16,E00306,Partnerships,Community,Ambassadors,E00300,4,4,2,2,2,8
+R001150,2026-H1,2026-04-16,E00318,Partnerships,Community,Ambassadors,E00300,3,3,3,2,3,5
+R001151,2026-H1,2026-04-16,E00322,Outreach,Brand and Content,Editorial,E00321,5,5,3,4,4,10
+R001152,2026-H1,2026-04-16,E00323,Outreach,Brand and Content,Editorial,E00322,5,3,4,1,3,10
+R001153,2026-H1,2026-04-16,E00324,Outreach,Brand and Content,Editorial,E00322,5,3,5,5,4,9
+R001154,2026-H1,2026-04-16,E00325,Outreach,Brand and Content,Editorial,E00322,5,4,3,3,5,10
+R001155,2026-H1,2026-04-16,E00326,Outreach,Brand and Content,Editorial,E00322,5,4,3,4,3,10
+R001156,2026-H1,2026-04-16,E00327,Outreach,Brand and Content,Editorial,E00322,3,5,3,3,3,6
+R001157,2026-H1,2026-04-16,E00332,Outreach,Brand and Content,Campaigns,E00321,5,3,5,5,4,10
+R001158,2026-H1,2026-04-16,E00333,Outreach,Brand and Content,Campaigns,E00332,4,3,4,3,3,8
+R001159,2026-H1,2026-04-16,E00334,Outreach,Brand and Content,Campaigns,E00332,5,4,3,3,5,10
+R001160,2026-H1,2026-04-16,E00336,Outreach,Brand and Content,Campaigns,E00332,5,5,5,5,5,9
+R001161,2026-H1,2026-04-16,E00337,Outreach,Brand and Content,Campaigns,E00332,5,3,5,3,5,9
+R001162,2026-H1,2026-04-16,E00338,Outreach,Brand and Content,Campaigns,E00332,5,4,5,5,3,9
+R001163,2026-H1,2026-04-16,E00344,People and Culture,Talent,Recruiting,E00343,3,4,3,4,4,6
+R001164,2026-H1,2026-04-16,E00345,People and Culture,Talent,Recruiting,E00343,5,5,5,4,2,9
+R001165,2026-H1,2026-04-16,E00347,People and Culture,Talent,Recruiting,E00343,4,4,4,3,5,7
+R001166,2026-H1,2026-04-16,E00350,People and Culture,Workplace,Culture and Events,E00349,3,3,4,4,5,6
+R001167,2026-H1,2026-04-16,E00351,People and Culture,Workplace,Culture and Events,E00350,5,4,4,4,5,9
+R001168,2026-H1,2026-04-16,E00352,People and Culture,Workplace,Culture and Events,E00350,4,4,4,4,4,5
+R001169,2026-H1,2026-04-16,E00353,People and Culture,Workplace,Culture and Events,E00350,3,5,3,4,4,5
+R001170,2026-H1,2026-04-16,E00354,People and Culture,Workplace,Culture and Events,E00350,5,3,3,3,4,8
+R001171,2026-H1,2026-04-16,E00359,People and Culture,Workplace,Workplace Operations,E00349,4,4,4,4,5,7
+R001172,2026-H1,2026-04-16,E00360,People and Culture,Workplace,Workplace Operations,E00359,5,3,4,3,5,10
+R001173,2026-H1,2026-04-16,E00361,People and Culture,Workplace,Workplace Operations,E00359,3,5,5,4,3,4
+R001174,2026-H1,2026-04-16,E00363,People and Culture,Workplace,Workplace Operations,E00359,3,4,4,4,5,5
+R001175,2026-H1,2026-04-16,E00364,People and Culture,Workplace,Workplace Operations,E00359,5,5,3,5,4,10
+R001176,2026-H1,2026-04-16,E00368,Finance and Legal,Finance,Accounting,E00367,5,5,4,4,4,10
+R001177,2026-H1,2026-04-16,E00369,Finance and Legal,Finance,Accounting,E00368,5,4,3,4,3,9
+R001178,2026-H1,2026-04-16,E00370,Finance and Legal,Finance,Accounting,E00368,4,4,3,3,3,6
+R001179,2026-H1,2026-04-16,E00371,Finance and Legal,Finance,Accounting,E00368,4,5,5,4,5,6
+R001180,2026-H1,2026-04-16,E00372,Finance and Legal,Finance,Accounting,E00368,5,4,5,4,5,8
+R001181,2026-H1,2026-04-16,E00376,Finance and Legal,Finance,Planning,E00367,4,4,4,4,4,9
+R001182,2026-H1,2026-04-16,E00377,Finance and Legal,Finance,Planning,E00376,5,4,4,4,4,10
+R001183,2026-H1,2026-04-16,E00378,Finance and Legal,Finance,Planning,E00376,4,3,5,4,3,7
+R001184,2026-H1,2026-04-16,E00379,Finance and Legal,Finance,Planning,E00376,5,3,4,5,5,9
+R001185,2026-H1,2026-04-16,E00380,Finance and Legal,Finance,Planning,E00376,4,4,5,3,4,8
+R001186,2026-H1,2026-04-16,E00381,Finance and Legal,Finance,Planning,E00376,4,5,4,4,5,7
+R001187,2026-H1,2026-04-16,E00384,Finance and Legal,Legal,Contracts,E00383,3,4,5,4,5,4
+R001188,2026-H1,2026-04-16,E00385,Finance and Legal,Legal,Contracts,E00384,5,4,4,5,4,9
+R001189,2026-H1,2026-04-16,E00386,Finance and Legal,Legal,Contracts,E00384,2,4,3,4,3,4
+R001190,2026-H2,2026-10-15,E00004,Learning Experience,Curriculum,Course Design,E00003,5,5,4,4,4,10
+R001191,2026-H2,2026-10-15,E00005,Learning Experience,Curriculum,Course Design,E00004,4,4,3,3,4,8
+R001192,2026-H2,2026-10-15,E00006,Learning Experience,Curriculum,Course Design,E00004,5,5,4,5,5,10
+R001193,2026-H2,2026-10-15,E00007,Learning Experience,Curriculum,Course Design,E00004,4,4,5,4,4,8
+R001194,2026-H2,2026-10-15,E00009,Learning Experience,Curriculum,Course Design,E00004,3,5,5,4,5,7
+R001195,2026-H2,2026-10-15,E00014,Learning Experience,Curriculum,Assessment Design,E00003,5,5,5,5,5,10
+R001196,2026-H2,2026-10-15,E00015,Learning Experience,Curriculum,Assessment Design,E00014,3,3,2,3,2,3
+R001197,2026-H2,2026-10-15,E00016,Learning Experience,Curriculum,Assessment Design,E00014,3,3,3,4,3,6
+R001198,2026-H2,2026-10-15,E00017,Learning Experience,Curriculum,Assessment Design,E00014,3,2,4,4,4,7
+R001199,2026-H2,2026-10-15,E00018,Learning Experience,Curriculum,Assessment Design,E00014,4,4,3,4,4,5
+R001200,2026-H2,2026-10-15,E00019,Learning Experience,Curriculum,Assessment Design,E00014,4,4,4,3,4,9
+R001201,2026-H2,2026-10-15,E00020,Learning Experience,Curriculum,Assessment Design,E00014,4,5,4,4,4,10
+R001202,2026-H2,2026-10-15,E00021,Learning Experience,Curriculum,Assessment Design,E00014,5,5,5,5,5,8
+R001203,2026-H2,2026-10-15,E00022,Learning Experience,Curriculum,Assessment Design,E00014,3,5,4,5,4,5
+R001204,2026-H2,2026-10-15,E00028,Learning Experience,Learning Science,Learner Research,E00027,5,4,4,5,4,9
+R001205,2026-H2,2026-10-15,E00030,Learning Experience,Learning Science,Learner Research,E00028,5,3,5,3,5,9
+R001206,2026-H2,2026-10-15,E00031,Learning Experience,Learning Science,Learner Research,E00028,5,5,4,4,5,10
+R001207,2026-H2,2026-10-15,E00032,Learning Experience,Learning Science,Learner Research,E00028,4,5,5,5,4,9
+R001208,2026-H2,2026-10-15,E00033,Learning Experience,Learning Science,Efficacy Studies,E00027,4,4,5,5,4,6
+R001209,2026-H2,2026-10-15,E00034,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,5,5,10
+R001210,2026-H2,2026-10-15,E00035,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,4,4,4,9
+R001211,2026-H2,2026-10-15,E00036,Learning Experience,Learning Science,Efficacy Studies,E00033,5,4,5,4,5,9
+R001212,2026-H2,2026-10-15,E00037,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,4,4,5,9
+R001213,2026-H2,2026-10-15,E00038,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,4,4,4,10
+R001214,2026-H2,2026-10-15,E00039,Learning Experience,Learning Science,Efficacy Studies,E00033,5,5,5,5,4,10
+R001215,2026-H2,2026-10-15,E00040,Learning Experience,Learning Science,Efficacy Studies,E00033,4,4,5,4,3,5
+R001216,2026-H2,2026-10-15,E00045,Technology,Platform,Core Platform,E00044,5,3,4,4,4,9
+R001217,2026-H2,2026-10-15,E00047,Technology,Platform,Core Platform,E00045,5,5,5,5,5,10
+R001218,2026-H2,2026-10-15,E00048,Technology,Platform,Core Platform,E00045,2,5,4,3,5,2
+R001219,2026-H2,2026-10-15,E00049,Technology,Platform,Core Platform,E00045,4,3,5,4,5,8
+R001220,2026-H2,2026-10-15,E00050,Technology,Platform,Core Platform,E00045,5,3,5,3,4,9
+R001221,2026-H2,2026-10-15,E00051,Technology,Platform,Core Platform,E00045,5,5,5,4,4,10
+R001222,2026-H2,2026-10-15,E00052,Technology,Platform,Core Platform,E00045,5,3,5,2,3,9
+R001223,2026-H2,2026-10-15,E00055,Technology,Platform,Cloud Operations,E00044,5,4,4,3,4,9
+R001224,2026-H2,2026-10-15,E00056,Technology,Platform,Cloud Operations,E00055,5,4,5,4,4,10
+R001225,2026-H2,2026-10-15,E00059,Technology,Platform,Cloud Operations,E00055,4,4,4,4,3,6
+R001226,2026-H2,2026-10-15,E00060,Technology,Platform,Cloud Operations,E00055,5,3,3,5,4,10
+R001227,2026-H2,2026-10-15,E00062,Technology,Platform,Cloud Operations,E00055,5,5,5,5,5,10
+R001228,2026-H2,2026-10-15,E00064,Technology,Platform,Cloud Operations,E00055,4,4,5,3,3,6
+R001229,2026-H2,2026-10-15,E00065,Technology,Platform,Cloud Operations,E00055,4,4,4,3,4,9
+R001230,2026-H2,2026-10-15,E00066,Technology,Platform,Cloud Operations,E00055,5,4,3,3,4,6
+R001231,2026-H2,2026-10-15,E00071,Technology,Applications,Web App,E00070,4,4,4,4,5,8
+R001232,2026-H2,2026-10-15,E00072,Technology,Applications,Web App,E00071,5,3,5,5,3,10
+R001233,2026-H2,2026-10-15,E00073,Technology,Applications,Web App,E00071,3,5,5,4,5,7
+R001234,2026-H2,2026-10-15,E00074,Technology,Applications,Web App,E00071,5,5,5,4,3,9
+R001235,2026-H2,2026-10-15,E00075,Technology,Applications,Web App,E00071,5,3,3,5,4,10
+R001236,2026-H2,2026-10-15,E00076,Technology,Applications,Web App,E00071,5,4,4,5,3,10
+R001237,2026-H2,2026-10-15,E00077,Technology,Applications,Web App,E00071,5,3,4,4,5,9
+R001238,2026-H2,2026-10-15,E00078,Technology,Applications,Web App,E00071,5,5,3,3,4,8
+R001239,2026-H2,2026-10-15,E00079,Technology,Applications,Web App,E00071,5,5,4,4,4,10
+R001240,2026-H2,2026-10-15,E00080,Technology,Applications,Web App,E00071,4,4,4,5,5,9
+R001241,2026-H2,2026-10-15,E00084,Technology,Applications,Web App,E00071,5,4,5,4,4,10
+R001242,2026-H2,2026-10-15,E00086,Technology,Applications,Mobile App,E00070,4,4,4,3,4,9
+R001243,2026-H2,2026-10-15,E00087,Technology,Applications,Mobile App,E00086,3,4,4,2,4,7
+R001244,2026-H2,2026-10-15,E00088,Technology,Applications,Mobile App,E00086,5,4,3,2,5,10
+R001245,2026-H2,2026-10-15,E00089,Technology,Applications,Mobile App,E00086,3,5,3,2,3,5
+R001246,2026-H2,2026-10-15,E00090,Technology,Applications,Mobile App,E00086,4,4,5,4,5,6
+R001247,2026-H2,2026-10-15,E00091,Technology,Applications,Mobile App,E00086,3,3,4,3,3,7
+R001248,2026-H2,2026-10-15,E00092,Technology,Applications,Mobile App,E00086,4,5,4,5,4,9
+R001249,2026-H2,2026-10-15,E00093,Technology,Applications,Mobile App,E00086,5,5,3,4,3,10
+R001250,2026-H2,2026-10-15,E00094,Technology,Applications,Mobile App,E00086,3,2,4,4,3,6
+R001251,2026-H2,2026-10-15,E00095,Technology,Applications,Mobile App,E00086,4,4,4,4,5,9
+R001252,2026-H2,2026-10-15,E00108,Technology,Applications,Classroom Tools,E00070,5,5,5,3,5,10
+R001253,2026-H2,2026-10-15,E00109,Technology,Applications,Classroom Tools,E00108,4,4,4,5,4,6
+R001254,2026-H2,2026-10-15,E00110,Technology,Applications,Classroom Tools,E00108,4,3,4,2,4,6
+R001255,2026-H2,2026-10-15,E00111,Technology,Applications,Classroom Tools,E00108,3,3,3,3,3,6
+R001256,2026-H2,2026-10-15,E00113,Technology,Applications,Classroom Tools,E00108,5,5,5,4,4,9
+R001257,2026-H2,2026-10-15,E00116,Technology,Applications,Classroom Tools,E00108,4,5,3,2,3,7
+R001258,2026-H2,2026-10-15,E00118,Technology,Data,Data Engineering,E00117,5,5,4,5,4,10
+R001259,2026-H2,2026-10-15,E00120,Technology,Data,Data Engineering,E00118,2,2,2,3,4,4
+R001260,2026-H2,2026-10-15,E00122,Technology,Data,Data Engineering,E00118,3,4,4,3,3,8
+R001261,2026-H2,2026-10-15,E00123,Technology,Data,Data Engineering,E00118,3,4,4,4,5,4
+R001262,2026-H2,2026-10-15,E00124,Technology,Data,Data Engineering,E00118,3,3,4,4,4,5
+R001263,2026-H2,2026-10-15,E00125,Technology,Data,Data Engineering,E00118,3,4,3,3,5,6
+R001264,2026-H2,2026-10-15,E00126,Technology,Data,Data Engineering,E00118,5,5,3,4,4,10
+R001265,2026-H2,2026-10-15,E00127,Technology,Data,Data Engineering,E00118,4,5,5,4,3,7
+R001266,2026-H2,2026-10-15,E00128,Technology,Data,Data Engineering,E00118,5,5,4,3,5,10
+R001267,2026-H2,2026-10-15,E00135,Technology,Data,Learning Insights,E00117,1,3,4,3,4,2
+R001268,2026-H2,2026-10-15,E00136,Technology,Data,Learning Insights,E00135,4,4,4,4,4,8
+R001269,2026-H2,2026-10-15,E00138,Technology,Data,Learning Insights,E00135,4,4,4,4,3,9
+R001270,2026-H2,2026-10-15,E00139,Technology,Data,Learning Insights,E00135,4,4,5,4,3,7
+R001271,2026-H2,2026-10-15,E00140,Technology,Data,Learning Insights,E00135,5,2,4,3,3,10
+R001272,2026-H2,2026-10-15,E00141,Technology,Data,Learning Insights,E00135,3,4,4,4,4,5
+R001273,2026-H2,2026-10-15,E00142,Technology,Data,Learning Insights,E00135,4,4,4,4,4,8
+R001274,2026-H2,2026-10-15,E00143,Technology,Data,Learning Insights,E00135,3,5,5,5,5,7
+R001275,2026-H2,2026-10-15,E00144,Technology,Data,Learning Insights,E00135,3,3,3,2,2,4
+R001276,2026-H2,2026-10-15,E00145,Technology,Data,Learning Insights,E00135,4,5,3,4,5,7
+R001277,2026-H2,2026-10-15,E00146,Technology,Data,Learning Insights,E00135,5,4,4,5,4,10
+R001278,2026-H2,2026-10-15,E00147,Technology,Data,Learning Insights,E00135,4,4,4,3,4,10
+R001279,2026-H2,2026-10-15,E00161,Learner Success,Coaching,Onboarding Coaches,E00160,5,4,3,4,4,9
+R001280,2026-H2,2026-10-15,E00162,Learner Success,Coaching,Onboarding Coaches,E00161,3,3,4,4,3,6
+R001281,2026-H2,2026-10-15,E00164,Learner Success,Coaching,Onboarding Coaches,E00161,4,3,3,2,4,7
+R001282,2026-H2,2026-10-15,E00165,Learner Success,Coaching,Onboarding Coaches,E00161,3,5,5,5,5,6
+R001283,2026-H2,2026-10-15,E00167,Learner Success,Coaching,Onboarding Coaches,E00161,5,3,4,3,5,9
+R001284,2026-H2,2026-10-15,E00168,Learner Success,Coaching,Onboarding Coaches,E00161,5,4,5,4,3,9
+R001285,2026-H2,2026-10-15,E00169,Learner Success,Coaching,Onboarding Coaches,E00161,4,5,4,5,4,7
+R001286,2026-H2,2026-10-15,E00170,Learner Success,Coaching,Onboarding Coaches,E00161,5,5,5,3,4,10
+R001287,2026-H2,2026-10-15,E00181,Learner Success,Coaching,Study Coaches,E00160,4,2,3,4,3,8
+R001288,2026-H2,2026-10-15,E00183,Learner Success,Coaching,Study Coaches,E00181,2,3,4,3,4,3
+R001289,2026-H2,2026-10-15,E00184,Learner Success,Coaching,Study Coaches,E00181,5,4,4,4,4,9
+R001290,2026-H2,2026-10-15,E00185,Learner Success,Coaching,Study Coaches,E00181,2,4,5,5,3,4
+R001291,2026-H2,2026-10-15,E00186,Learner Success,Coaching,Study Coaches,E00181,5,4,4,4,4,10
+R001292,2026-H2,2026-10-15,E00187,Learner Success,Coaching,Study Coaches,E00181,4,5,3,3,4,8
+R001293,2026-H2,2026-10-15,E00188,Learner Success,Coaching,Study Coaches,E00181,4,5,5,4,5,6
+R001294,2026-H2,2026-10-15,E00189,Learner Success,Coaching,Study Coaches,E00181,4,5,4,4,4,8
+R001295,2026-H2,2026-10-15,E00190,Learner Success,Coaching,Study Coaches,E00181,3,2,3,4,4,5
+R001296,2026-H2,2026-10-15,E00191,Learner Success,Coaching,Study Coaches,E00181,3,5,4,4,3,3
+R001297,2026-H2,2026-10-15,E00192,Learner Success,Coaching,Study Coaches,E00181,5,4,5,5,5,9
+R001298,2026-H2,2026-10-15,E00193,Learner Success,Coaching,Study Coaches,E00181,4,5,5,3,5,8
+R001299,2026-H2,2026-10-15,E00205,Learner Success,Help Desk,Tier A,E00204,5,4,4,3,4,9
+R001300,2026-H2,2026-10-15,E00206,Learner Success,Help Desk,Tier A,E00205,5,3,4,3,5,9
+R001301,2026-H2,2026-10-15,E00207,Learner Success,Help Desk,Tier A,E00205,2,3,4,3,2,4
+R001302,2026-H2,2026-10-15,E00208,Learner Success,Help Desk,Tier A,E00205,4,4,3,2,3,7
+R001303,2026-H2,2026-10-15,E00209,Learner Success,Help Desk,Tier A,E00205,4,5,5,4,5,8
+R001304,2026-H2,2026-10-15,E00210,Learner Success,Help Desk,Tier A,E00205,5,4,4,4,4,10
+R001305,2026-H2,2026-10-15,E00211,Learner Success,Help Desk,Tier A,E00205,3,3,4,3,4,4
+R001306,2026-H2,2026-10-15,E00212,Learner Success,Help Desk,Tier A,E00205,2,3,4,3,4,3
+R001307,2026-H2,2026-10-15,E00214,Learner Success,Help Desk,Tier A,E00205,2,3,3,3,2,2
+R001308,2026-H2,2026-10-15,E00217,Learner Success,Help Desk,Tier A,E00205,2,2,4,3,3,3
+R001309,2026-H2,2026-10-15,E00218,Learner Success,Help Desk,Tier A,E00205,3,2,2,3,4,5
+R001310,2026-H2,2026-10-15,E00250,Learner Success,Help Desk,Tier B,E00204,5,4,4,3,4,10
+R001311,2026-H2,2026-10-15,E00251,Learner Success,Help Desk,Tier B,E00250,4,3,3,3,4,5
+R001312,2026-H2,2026-10-15,E00252,Learner Success,Help Desk,Tier B,E00250,3,3,3,5,4,5
+R001313,2026-H2,2026-10-15,E00253,Learner Success,Help Desk,Tier B,E00250,5,5,3,4,4,8
+R001314,2026-H2,2026-10-15,E00255,Learner Success,Help Desk,Tier B,E00250,3,4,3,4,3,5
+R001315,2026-H2,2026-10-15,E00256,Learner Success,Help Desk,Tier B,E00250,5,5,5,4,4,9
+R001316,2026-H2,2026-10-15,E00257,Learner Success,Help Desk,Tier B,E00250,5,4,5,3,4,9
+R001317,2026-H2,2026-10-15,E00258,Learner Success,Help Desk,Tier B,E00250,4,3,3,3,4,8
+R001318,2026-H2,2026-10-15,E00259,Learner Success,Help Desk,Tier B,E00250,4,4,5,4,3,7
+R001319,2026-H2,2026-10-15,E00260,Learner Success,Help Desk,Tier B,E00250,3,3,4,2,4,7
+R001320,2026-H2,2026-10-15,E00261,Learner Success,Help Desk,Tier B,E00250,4,3,2,4,4,8
+R001321,2026-H2,2026-10-15,E00262,Learner Success,Help Desk,Tier B,E00250,4,3,3,3,4,9
+R001322,2026-H2,2026-10-15,E00263,Learner Success,Help Desk,Tier B,E00250,5,2,3,4,2,10
+R001323,2026-H2,2026-10-15,E00264,Learner Success,Help Desk,Tier B,E00250,5,5,5,5,5,10
+R001324,2026-H2,2026-10-15,E00282,Partnerships,Institutions,Universities,E00281,3,4,3,3,4,7
+R001325,2026-H2,2026-10-15,E00283,Partnerships,Institutions,Universities,E00282,5,5,4,5,4,8
+R001326,2026-H2,2026-10-15,E00284,Partnerships,Institutions,Universities,E00282,4,4,4,4,4,9
+R001327,2026-H2,2026-10-15,E00285,Partnerships,Institutions,Universities,E00282,5,3,4,2,5,9
+R001328,2026-H2,2026-10-15,E00290,Partnerships,Institutions,Corporate Programs,E00281,4,5,4,4,5,6
+R001329,2026-H2,2026-10-15,E00291,Partnerships,Institutions,Corporate Programs,E00290,4,5,4,4,5,8
+R001330,2026-H2,2026-10-15,E00292,Partnerships,Institutions,Corporate Programs,E00290,5,4,4,4,5,9
+R001331,2026-H2,2026-10-15,E00295,Partnerships,Community,Alumni Network,E00294,5,4,5,5,5,10
+R001332,2026-H2,2026-10-15,E00296,Partnerships,Community,Alumni Network,E00295,3,4,3,4,4,6
+R001333,2026-H2,2026-10-15,E00297,Partnerships,Community,Alumni Network,E00295,5,4,3,5,4,10
+R001334,2026-H2,2026-10-15,E00298,Partnerships,Community,Alumni Network,E00295,4,4,5,4,4,7
+R001335,2026-H2,2026-10-15,E00299,Partnerships,Community,Alumni Network,E00295,5,5,3,5,4,7
+R001336,2026-H2,2026-10-15,E00300,Partnerships,Community,Ambassadors,E00294,4,3,4,3,3,7
+R001337,2026-H2,2026-10-15,E00301,Partnerships,Community,Ambassadors,E00300,3,3,2,3,3,5
+R001338,2026-H2,2026-10-15,E00302,Partnerships,Community,Ambassadors,E00300,4,4,3,4,3,9
+R001339,2026-H2,2026-10-15,E00303,Partnerships,Community,Ambassadors,E00300,3,2,4,4,3,4
+R001340,2026-H2,2026-10-15,E00304,Partnerships,Community,Ambassadors,E00300,4,4,4,3,5,8
+R001341,2026-H2,2026-10-15,E00305,Partnerships,Community,Ambassadors,E00300,3,4,4,4,3,5
+R001342,2026-H2,2026-10-15,E00322,Outreach,Brand and Content,Editorial,E00321,4,4,5,4,4,7
+R001343,2026-H2,2026-10-15,E00323,Outreach,Brand and Content,Editorial,E00322,5,3,3,4,5,10
+R001344,2026-H2,2026-10-15,E00324,Outreach,Brand and Content,Editorial,E00322,3,5,5,4,3,5
+R001345,2026-H2,2026-10-15,E00325,Outreach,Brand and Content,Editorial,E00322,5,5,5,4,5,9
+R001346,2026-H2,2026-10-15,E00326,Outreach,Brand and Content,Editorial,E00322,3,5,3,3,5,6
+R001347,2026-H2,2026-10-15,E00327,Outreach,Brand and Content,Editorial,E00322,2,4,4,4,4,2
+R001348,2026-H2,2026-10-15,E00332,Outreach,Brand and Content,Campaigns,E00321,5,5,5,4,5,10
+R001349,2026-H2,2026-10-15,E00333,Outreach,Brand and Content,Campaigns,E00332,3,3,3,3,5,5
+R001350,2026-H2,2026-10-15,E00334,Outreach,Brand and Content,Campaigns,E00332,4,4,5,5,5,8
+R001351,2026-H2,2026-10-15,E00335,Outreach,Brand and Content,Campaigns,E00332,2,5,4,4,4,4
+R001352,2026-H2,2026-10-15,E00336,Outreach,Brand and Content,Campaigns,E00332,5,5,5,5,5,10
+R001353,2026-H2,2026-10-15,E00337,Outreach,Brand and Content,Campaigns,E00332,4,4,5,3,4,9
+R001354,2026-H2,2026-10-15,E00338,Outreach,Brand and Content,Campaigns,E00332,5,5,5,5,5,10
+R001355,2026-H2,2026-10-15,E00343,People and Culture,Talent,Recruiting,E00342,4,4,4,3,4,9
+R001356,2026-H2,2026-10-15,E00344,People and Culture,Talent,Recruiting,E00343,4,4,5,4,5,9
+R001357,2026-H2,2026-10-15,E00345,People and Culture,Talent,Recruiting,E00343,3,5,4,3,5,6
+R001358,2026-H2,2026-10-15,E00346,People and Culture,Talent,Recruiting,E00343,4,5,3,3,4,8
+R001359,2026-H2,2026-10-15,E00347,People and Culture,Talent,Recruiting,E00343,3,5,4,4,5,4
+R001360,2026-H2,2026-10-15,E00350,People and Culture,Workplace,Culture and Events,E00349,5,5,4,3,5,10
+R001361,2026-H2,2026-10-15,E00351,People and Culture,Workplace,Culture and Events,E00350,4,4,3,4,5,9
+R001362,2026-H2,2026-10-15,E00352,People and Culture,Workplace,Culture and Events,E00350,5,3,2,2,5,10
+R001363,2026-H2,2026-10-15,E00353,People and Culture,Workplace,Culture and Events,E00350,3,3,3,3,4,5
+R001364,2026-H2,2026-10-15,E00354,People and Culture,Workplace,Culture and Events,E00350,3,2,3,2,4,5
+R001365,2026-H2,2026-10-15,E00359,People and Culture,Workplace,Workplace Operations,E00349,5,5,5,3,4,9
+R001366,2026-H2,2026-10-15,E00360,People and Culture,Workplace,Workplace Operations,E00359,4,4,4,4,5,9
+R001367,2026-H2,2026-10-15,E00361,People and Culture,Workplace,Workplace Operations,E00359,4,3,4,3,4,9
+R001368,2026-H2,2026-10-15,E00362,People and Culture,Workplace,Workplace Operations,E00359,5,5,5,4,5,10
+R001369,2026-H2,2026-10-15,E00363,People and Culture,Workplace,Workplace Operations,E00359,3,4,2,5,3,6
+R001370,2026-H2,2026-10-15,E00364,People and Culture,Workplace,Workplace Operations,E00359,5,4,4,5,4,10
+R001371,2026-H2,2026-10-15,E00368,Finance and Legal,Finance,Accounting,E00367,5,5,3,4,3,10
+R001372,2026-H2,2026-10-15,E00369,Finance and Legal,Finance,Accounting,E00368,4,4,5,3,4,8
+R001373,2026-H2,2026-10-15,E00370,Finance and Legal,Finance,Accounting,E00368,5,4,3,4,5,10
+R001374,2026-H2,2026-10-15,E00371,Finance and Legal,Finance,Accounting,E00368,4,4,5,4,5,8
+R001375,2026-H2,2026-10-15,E00372,Finance and Legal,Finance,Accounting,E00368,4,4,4,5,5,6
+R001376,2026-H2,2026-10-15,E00376,Finance and Legal,Finance,Planning,E00367,5,4,3,4,2,8
+R001377,2026-H2,2026-10-15,E00377,Finance and Legal,Finance,Planning,E00376,4,4,3,4,4,9
+R001378,2026-H2,2026-10-15,E00378,Finance and Legal,Finance,Planning,E00376,5,4,4,4,4,10
+R001379,2026-H2,2026-10-15,E00379,Finance and Legal,Finance,Planning,E00376,4,5,4,4,5,7
+R001380,2026-H2,2026-10-15,E00380,Finance and Legal,Finance,Planning,E00376,5,4,3,3,5,9
+R001381,2026-H2,2026-10-15,E00381,Finance and Legal,Finance,Planning,E00376,4,4,5,5,3,8
+R001382,2026-H2,2026-10-15,E00384,Finance and Legal,Legal,Contracts,E00383,5,4,4,5,5,10
+R001383,2026-H2,2026-10-15,E00385,Finance and Legal,Legal,Contracts,E00384,5,5,5,3,5,10
+R001384,2026-H2,2026-10-15,E00386,Finance and Legal,Legal,Contracts,E00384,3,3,5,3,3,6
